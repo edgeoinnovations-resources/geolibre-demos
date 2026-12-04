@@ -587,7 +587,6 @@
     "groupByLayer": false,
     "order": [],
     "overrides": {},
-    "panelPosition": "bottom-right",
-    "panelVisible": true
+    "panelPosition": "bottom-right"
   }
 }

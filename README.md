@@ -1,6 +1,17 @@
 # GeoLibre Demo Maps
 
-Three classroom-ready web maps built with [GeoLibre](https://geolibre.app), the free, open-source browser GIS. Published with GitHub Pages.
+Three classroom-ready web maps built with [GeoLibre](https://geolibre.app), the free, open-source browser GIS.
+
+**Live site:** https://maps.edgeoinnovations.com/ (Cloudflare Pages, auto-deployed from `main`)
+Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pages)
+
+| Map | URL |
+|---|---|
+| Globe | https://maps.edgeoinnovations.com/demo-1-global-perspective |
+| Dubai in 3D | https://maps.edgeoinnovations.com/demo-2-3d-dubai |
+| Silk Roads story | https://maps.edgeoinnovations.com/demo-3-silk-roads-story |
+
+(Cloudflare serves clean URLs, so the `.html` suffix is optional there.)
 
 | Demo | What it shows | Page | Project file |
 |---|---|---|---|
@@ -19,7 +30,7 @@ Three classroom-ready web maps built with [GeoLibre](https://geolibre.app), the 
 
 ## Updating
 
-The projects are authored on a local machine with the [geolibre-mcp](https://github.com/opengeos/geolibre-mcp) server and re-exported with `export_html`. To publish a change, replace the `.html` and `.geolibre.json` files and push; Pages redeploys automatically.
+The projects are authored on a local machine with the [geolibre-mcp](https://github.com/opengeos/geolibre-mcp) server and re-exported with `export_html`. To publish a change, replace the `.html` and `.geolibre.json` files and push to `main`; both Cloudflare Pages and GitHub Pages redeploy automatically.
 
 ## Data and credits
 

@@ -294,88 +294,7 @@
     "mapControlPositions": {
       "maplibre-atmosphere-effects": "top-right"
     },
-    "settings": {
-      "maplibre-gl-components": {
-        "legend": {
-          "title": "Population estimate (quantiles)",
-          "items": [
-            {
-              "label": "Under 2.1 million",
-              "color": "#0d0887",
-              "shape": "square"
-            },
-            {
-              "label": "2.1 \u2013 5.3 million",
-              "color": "#631195",
-              "shape": "square"
-            },
-            {
-              "label": "5.3 \u2013 10.2 million",
-              "color": "#ac2b8f",
-              "shape": "square"
-            },
-            {
-              "label": "10.2 \u2013 19.9 million",
-              "color": "#dd6562",
-              "shape": "square"
-            },
-            {
-              "label": "19.9 \u2013 46.4 million",
-              "color": "#eeac3f",
-              "shape": "square"
-            },
-            {
-              "label": "Over 46.4 million",
-              "color": "#f0f921",
-              "shape": "square"
-            }
-          ],
-          "legendPosition": "bottom-left",
-          "visible": true,
-          "collapsed": false,
-          "hasLegend": true,
-          "selectedLegendIndex": 0,
-          "legends": [
-            {
-              "title": "Population estimate (quantiles)",
-              "items": [
-                {
-                  "label": "Under 2.1 million",
-                  "color": "#0d0887",
-                  "shape": "square"
-                },
-                {
-                  "label": "2.1 \u2013 5.3 million",
-                  "color": "#631195",
-                  "shape": "square"
-                },
-                {
-                  "label": "5.3 \u2013 10.2 million",
-                  "color": "#ac2b8f",
-                  "shape": "square"
-                },
-                {
-                  "label": "10.2 \u2013 19.9 million",
-                  "color": "#dd6562",
-                  "shape": "square"
-                },
-                {
-                  "label": "19.9 \u2013 46.4 million",
-                  "color": "#eeac3f",
-                  "shape": "square"
-                },
-                {
-                  "label": "Over 46.4 million",
-                  "color": "#f0f921",
-                  "shape": "square"
-                }
-              ],
-              "legendPosition": "bottom-left"
-            }
-          ]
-        }
-      }
-    }
+    "settings": {}
   },
   "bookmarks": [
     {
@@ -418,5 +337,13 @@
       "name": "Perspectives",
       "collapsed": false
     }
-  ]
+  ],
+  "legend": {
+    "title": "Population estimate (6 quantile classes)",
+    "groupByLayer": false,
+    "order": [],
+    "overrides": {},
+    "panelPosition": "bottom-left",
+    "panelVisible": true
+  }
 }

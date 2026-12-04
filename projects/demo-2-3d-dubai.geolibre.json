@@ -455,8 +455,7 @@
     "activePluginIds": [
       "maplibre-layer-control",
       "maplibre-deckgl-viz",
-      "maplibre-atmosphere-effects",
-      "geolibre-sun"
+      "maplibre-atmosphere-effects"
     ],
     "mapControlPositions": {
       "geolibre-sun": "top-right"

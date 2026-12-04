@@ -580,47 +580,14 @@
       "maplibre-atmosphere-effects"
     ],
     "mapControlPositions": {},
-    "settings": {
-      "maplibre-gl-components": {
-        "legend": {
-          "title": "Silk Roads, c. 1200\u20131450",
-          "items": [
-            {
-              "label": "Caravan & sea routes (schematic)",
-              "color": "#f2c14e",
-              "shape": "circle"
-            },
-            {
-              "label": "Trade cities",
-              "color": "#ffffff",
-              "shape": "circle"
-            }
-          ],
-          "legendPosition": "top-right",
-          "visible": true,
-          "collapsed": false,
-          "hasLegend": true,
-          "selectedLegendIndex": 0,
-          "legends": [
-            {
-              "title": "Silk Roads, c. 1200\u20131450",
-              "items": [
-                {
-                  "label": "Caravan & sea routes (schematic)",
-                  "color": "#f2c14e",
-                  "shape": "circle"
-                },
-                {
-                  "label": "Trade cities",
-                  "color": "#ffffff",
-                  "shape": "circle"
-                }
-              ],
-              "legendPosition": "top-right"
-            }
-          ]
-        }
-      }
-    }
+    "settings": {}
+  },
+  "legend": {
+    "title": "Silk Roads, c. 1200\u20131450",
+    "groupByLayer": false,
+    "order": [],
+    "overrides": {},
+    "panelPosition": "bottom-right",
+    "panelVisible": true
   }
 }

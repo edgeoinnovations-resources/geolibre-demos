@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GeoLibre Demo Maps · EdGeoInnovations</title>
+<style>
+  :root {
+    --bg: #0f1419; --panel: #171e26; --ink: #e8edf2; --muted: #9aa7b4;
+    --accent: #f2c14e; --line: #263241;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 56px 24px 24px; max-width: 1040px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); max-width: 64ch; }
+  main { max-width: 1040px; margin: 0 auto; padding: 8px 24px 64px;
+         display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+  article { background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+            padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .tag { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  h2 { margin: 0; font-size: 1.2rem; }
+  article p { margin: 0; color: var(--muted); font-size: 0.95rem; flex: 1; }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+  a.btn { text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 0.9rem;
+          border: 1px solid var(--line); color: var(--ink); }
+  a.btn.primary { background: var(--accent); border-color: var(--accent); color: #1a1a1a; font-weight: 600; }
+  a.btn:hover { filter: brightness(1.1); }
+  footer { max-width: 1040px; margin: 0 auto; padding: 0 24px 48px; color: var(--muted); font-size: 0.85rem; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>GeoLibre Demo Maps</h1>
+  <p>Three classroom-ready web maps built with <a href="https://geolibre.app" style="color:var(--accent)">GeoLibre</a>, the open-source browser GIS.
+     Each opens as a standalone page; "Open in GeoLibre" loads the editable project in the web app.</p>
+</header>
+<main>
+  <article>
+    <span class="tag">Demo 1 · Globe</span>
+    <h2>A Global Perspective: World Population</h2>
+    <p>177 countries shaded by estimated population on a 3D globe. Click any country for population, GDP, economy class and income group. Bookmarks re-centre the globe on the Indian Ocean, Atlantic and Pacific worlds.</p>
+    <div class="actions">
+      <a class="btn primary" href="demo-1-global-perspective.html">Open map</a>
+      <a class="btn" data-project="projects/demo-1-global-perspective.geolibre.json" href="#">Open in GeoLibre</a>
+    </div>
+  </article>
+  <article>
+    <span class="tag">Demo 2 · 3D City</span>
+    <h2>Dubai in 3D</h2>
+    <p>OpenStreetMap buildings rendered in 3D over Downtown Dubai, with ten labelled landmarks and a five-stop fly-through from Burj Khalifa to Old Dubai, the Palm and the ASD campus.</p>
+    <div class="actions">
+      <a class="btn primary" href="demo-2-3d-dubai.html">Open map</a>
+      <a class="btn" data-project="projects/demo-2-3d-dubai.geolibre.json" href="#">Open in GeoLibre</a>
+    </div>
+  </article>
+  <article>
+    <span class="tag">Demo 3 · Story Map</span>
+    <h2>Roads Across Afro-Eurasia</h2>
+    <p>A nine-chapter scroll story along the Silk Roads, c. 1200–1450, for AP World History Unit 2: Chang'an to Venice by way of the Mongol moment and the Black Death.</p>
+    <div class="actions">
+      <a class="btn primary" href="demo-3-silk-roads-story.html">Open map</a>
+      <a class="btn" data-project="projects/demo-3-silk-roads-story.geolibre.json" href="#">Open in GeoLibre</a>
+    </div>
+  </article>
+</main>
+<footer>
+  Built by <a href="https://edgeoinnovations.com">EdGeoInnovations</a> · Country data: Natural Earth (public domain) · Buildings: OpenStreetMap contributors via Cesium OSM Buildings · Basemaps: OpenFreeMap.
+</footer>
+<script>
+  // "Open in GeoLibre" deep-links the hosted project file into the GeoLibre web app.
+  document.querySelectorAll('a[data-project]').forEach(function (a) {
+    var abs = new URL(a.getAttribute('data-project'), window.location.href).href;
+    a.href = 'https://web.geolibre.app/?url=' + encodeURIComponent(abs);
+    a.target = '_blank';
+    a.rel = 'noopener';
+  });
+</script>
+</body>
+</html>

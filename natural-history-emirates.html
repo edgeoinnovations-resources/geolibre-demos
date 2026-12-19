@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Natural History of the Emirates · Map Story</title>
+<meta name="description" content="A map story of A Natural History of the Emirates (Burt, ed., 2024): chapters on the history of UAE natural history and on its geography and geology, built with GeoLibre project files and MapLibre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous"></script>
+<link href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" rel="stylesheet" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<style>
+  :root {
+    --ocean: #002244; --ocean-2: #0a2f55; --ocean-3: #123a66; --tq: #00C5CD; --tq-soft: #7fe3e7;
+    --sun: #FFD700; --orange: #FF6600; --ink: #f4f8fb; --muted: #b9cbdc; --line: rgba(255,255,255,.12);
+    --panel-w: 410px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--ocean); color: var(--ink);
+    font-family: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  #map { position: fixed; inset: 0; }
+  a { color: var(--tq-soft); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+
+  /* ---- side panel ---- */
+  #panel { position: fixed; z-index: 3; top: 12px; left: 12px; bottom: 12px; width: var(--panel-w);
+    display: flex; flex-direction: column; background: rgba(0,34,68,.94); backdrop-filter: blur(6px);
+    border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 40px rgba(0,0,0,.45);
+    transition: transform .35s ease; }
+  body.collapsed #panel { transform: translateX(calc(-100% - 24px)); }
+  .p-head { padding: 16px 18px 12px; border-bottom: 1px solid var(--line); }
+  .brand { font-family: "Barlow Condensed", sans-serif; font-weight: 600; letter-spacing: .04em;
+    font-size: 14px; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .brand b { color: #fff; font-weight: 700; } .brand i { color: var(--tq); font-style: normal; font-weight: 700; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--sun); display: inline-block; }
+  h1 { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 30px; line-height: 1.02;
+    margin: 8px 0 4px; letter-spacing: .01em; }
+  .sub { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+  #chapters { flex: 1; overflow-y: auto; padding: 10px 10px 14px; scrollbar-width: thin; scrollbar-color: #35577a transparent; }
+
+  .bk { border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; background: rgba(255,255,255,.03); overflow: hidden; }
+  .bk.open { border-color: rgba(0,197,205,.55); background: rgba(0,197,205,.06); overflow: visible; }
+  .bk.open .bk-head { position: sticky; top: -10px; z-index: 2; background: #06294f; border-radius: 12px 12px 0 0;
+    box-shadow: 0 6px 12px rgba(0,20,40,.45); }
+  .sc { scroll-margin-top: 104px; }
+  .bk-head { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; width: 100%; text-align: left;
+    background: none; border: 0; padding: 13px 14px; cursor: pointer; }
+  .bk-head:hover { background: rgba(255,255,255,.04); }
+  .eyebrow { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .12em;
+    font-size: 13px; font-weight: 600; color: var(--tq); }
+  .bk-title { grid-column: 1; font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 21px; line-height: 1.1; }
+  .bk-meta { grid-column: 1; color: var(--muted); font-size: 13px; }
+  .chev { grid-column: 2; grid-row: 1 / span 3; align-self: center; width: 28px; height: 28px; border-radius: 50%;
+    border: 1px solid var(--line); display: grid; place-items: center; transition: transform .25s; }
+  .chev::before { content: ""; width: 7px; height: 7px; border-right: 2px solid #fff; border-bottom: 2px solid #fff;
+    transform: rotate(45deg) translate(-1px,-1px); }
+  .bk.open .chev { transform: rotate(180deg); background: var(--tq); border-color: var(--tq); }
+  .bk.open .chev::before { border-color: var(--ocean); }
+  .bk-tools { display: flex; gap: 8px; padding: 0 14px 10px; flex-wrap: wrap; }
+  .pill { border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); border-radius: 999px;
+    padding: 5px 12px; font-size: 13px; cursor: pointer; text-decoration: none; color: #fff; }
+  .pill:hover { border-color: var(--tq); }
+  .pill.on { background: var(--sun); color: var(--ocean); border-color: var(--sun); font-weight: 700; }
+
+  ol.scenes { list-style: none; margin: 0; padding: 0 8px 10px; }
+  .sc { border-radius: 10px; margin: 3px 0; }
+  .sc-head { display: flex; gap: 10px; align-items: flex-start; width: 100%; text-align: left; background: none;
+    border: 0; padding: 8px 8px; cursor: pointer; border-radius: 10px; font-size: 15px; line-height: 1.3; }
+  .sc-head:hover { background: rgba(255,255,255,.06); }
+  .num { flex: 0 0 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: 13px;
+    font-weight: 700; background: rgba(255,255,255,.08); color: var(--muted); margin-top: -2px; }
+  .sc.active { background: rgba(0,34,68,.85); box-shadow: inset 3px 0 0 var(--sun); }
+  .sc.active .num { background: var(--sun); color: var(--ocean); }
+  .sc.active .sc-head { font-weight: 700; }
+  .sc-body { padding: 2px 12px 14px 44px; font-size: 15.5px; line-height: 1.55; }
+  .sc-body img { display: block; width: 100%; max-height: 270px; object-fit: cover; border-radius: 8px;
+    margin: 4px 0 10px; background: #0b2a4a; }
+  .sc-body p { margin: 0 0 .7em; } .sc-body ol, .sc-body ul { margin: 0 0 .7em; padding-left: 1.25em; }
+  .sc-body li { margin: .2em 0; } .sc-body b, .sc-body strong { color: #fff; }
+  .sc-body small { color: var(--muted); font-size: 12.5px; line-height: 1.45; display: inline-block; }
+  .sc-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 8px; }
+  .sc-nav button { border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.06); border-radius: 8px;
+    padding: 6px 12px; cursor: pointer; font-size: 14px; }
+  .sc-nav button:hover:not(:disabled) { border-color: var(--tq); } .sc-nav button:disabled { opacity: .35; cursor: default; }
+  .bk-foot { padding: 0 16px 12px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+
+  .p-foot { border-top: 1px solid var(--line); padding: 10px 16px; font-size: 12px; color: var(--muted); line-height: 1.45; }
+  .intro { padding: 4px 8px 2px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+
+  /* ---- map chrome ---- */
+  #toggle { position: fixed; z-index: 4; top: 22px; left: calc(var(--panel-w) + 22px); width: 38px; height: 38px;
+    border-radius: 10px; border: 1px solid var(--line); background: rgba(0,34,68,.9); cursor: pointer;
+    display: grid; place-items: center; transition: left .35s ease; }
+  body.collapsed #toggle { left: 12px; }
+  #toggle span, #toggle span::before, #toggle span::after { display: block; width: 16px; height: 2px; background: #fff; position: relative; content: ""; }
+  #toggle span::before { position: absolute; top: -5px; } #toggle span::after { position: absolute; top: 5px; }
+  #legend { position: fixed; z-index: 2; right: 12px; bottom: 34px; max-width: 280px; background: rgba(0,34,68,.9);
+    border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 13px; display: none; }
+  #legend h4 { margin: 0 0 4px; font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .1em;
+    font-size: 12px; color: var(--tq); font-weight: 600; }
+  #legend div { display: flex; align-items: center; gap: 8px; margin: 3px 0; line-height: 1.25; }
+  #legend i { flex: 0 0 14px; height: 14px; border-radius: 3px; border: 2px solid; }
+  #legend i.pt { border-radius: 50%; }
+  #legend i.ln { height: 0; border-width: 2px 0 0; border-radius: 0; border-style: dashed; }
+  #status { position: fixed; z-index: 2; left: 50%; top: 50%; transform: translate(-50%,-50%); color: var(--muted); font-size: 15px; }
+  .maplibregl-popup-content { background: #fff; color: #10263d; border-radius: 10px; font-size: 13px; line-height: 1.4;
+    padding: 10px 12px; max-width: 300px; font-family: "Atkinson Hyperlegible", system-ui, sans-serif; }
+  .maplibregl-popup-content h5 { margin: 0 0 4px; font-size: 14px; color: var(--ocean); }
+  .maplibregl-popup-content dt { font-weight: 700; color: #3a5670; font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; margin-top: 5px; }
+  .maplibregl-popup-content dd { margin: 0; }
+  .maplibregl-ctrl-attrib { font-size: 11px; }
+
+  @media (max-width: 760px) {
+    :root { --panel-w: auto; }
+    #panel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 56vh; }
+    body.collapsed #panel { transform: translateY(calc(100% + 16px)); }
+    #toggle { top: 12px; left: 12px; } body.collapsed #toggle { left: 12px; }
+    #legend { display: none !important; }
+    h1 { font-size: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { #panel, #toggle, .chev { transition: none; } }
+</style>
+</head>
+<body>
+<div id="map" role="region" aria-label="Map"></div>
+<div id="status">Loading the map story…</div>
+
+<aside id="panel" aria-label="Chapters">
+  <div class="p-head">
+    <div class="brand"><span class="dot"></span><span><b>EdGeo</b><i>Innovations</i> · map story</span></div>
+    <h1>A Natural History of the Emirates</h1>
+    <p class="sub">Choose a chapter to open it, then pick a scene: the map flies there and the details unfold.</p>
+  </div>
+  <nav id="chapters"></nav>
+  <div class="p-foot">
+    Built from GeoLibre project files · keys: ← → change scene ·
+    <a href="./">more maps</a>
+  </div>
+</aside>
+<button id="toggle" aria-label="Hide or show the chapter panel" aria-expanded="true"><span></span></button>
+<div id="legend" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+  var BOOK = [
+    { key: "ch1", eyebrow: "Chapter 1", title: "An Introduction", author: "John A. Burt",
+      blurb: "How the UAE's natural history was discovered, from the first European visitors to today's scientists.",
+      project: "projects/natural-history-emirates-ch1.geolibre.json", geolibre: "natural-history-emirates-ch1.html" },
+    { key: "ch2", eyebrow: "Chapter 2", title: "Geography and Geology: A Naturalist's Introduction", author: "Gary R. Feulner",
+      blurb: "The UAE's four landscapes, its mantle-rock mountains and the plate tectonics behind them.",
+      project: "projects/natural-history-emirates-ch2.geolibre.json", geolibre: "natural-history-emirates-ch2.html" }
+  ];
+  var TERRAIN = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+  var FADE = 1400, FLY = 4200;
+  var projects = {}, styleOf = {}, rasterByUrl = {}, layerInfo = {}, interactive = [];
+  var current = null, spinning = false, playTimer = null, playing = null;
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var map = new maplibregl.Map({
+    container: "map", style: "https://tiles.openfreemap.org/styles/fiord",
+    center: [52, 24], zoom: 1.6, attributionControl: { compact: true }, maxPitch: 85
+  });
+  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "top-right");
+  map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
+
+  map.on("style.load", function () {
+    try { map.setProjection({ type: "globe" }); } catch (e) {}
+    try {
+      map.setSky({ "sky-color": "#0b2b52", "horizon-color": "#3d6f9e", "fog-color": "#163a63",
+        "sky-horizon-blend": 0.6, "horizon-fog-blend": 0.6, "fog-ground-blend": 0.4,
+        "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 6, 1, 9, 0] });
+    } catch (e) {}
+  });
+
+  map.on("load", function () {
+    map.addSource("dem", { type: "raster-dem", tiles: [TERRAIN], tileSize: 256, encoding: "terrarium", maxzoom: 15,
+      attribution: "Terrain: AWS Terrain Tiles (Mapzen)" });
+    Promise.all(BOOK.map(function (b) {
+      return fetch(b.project).then(function (r) { if (!r.ok) throw new Error(b.project + " " + r.status); return r.json(); })
+        .then(function (p) { projects[b.key] = p; });
+    })).then(function () {
+      BOOK.forEach(function (b) { projects[b.key].layers.forEach(function (L) { addLayer(b.key, L); }); });
+      var ex = (projects.ch1.preferences && projects.ch1.preferences.map && projects.ch1.preferences.map.terrainExaggeration) || 1.5;
+      try { map.setTerrain({ source: "dem", exaggeration: ex }); } catch (e) {}
+      buildPanel();
+      document.getElementById("status").remove();
+      setupPopups();
+      route();
+    }).catch(function (err) {
+      document.getElementById("status").textContent = "Could not load the story: " + err.message;
+    });
+  });
+
+  // ---------- layers from GeoLibre projects ----------
+  function geomKinds(fc) {
+    var k = { poly: false, line: false, point: false };
+    (fc.features || []).forEach(function (f) {
+      var t = f.geometry && f.geometry.type;
+      if (t === "Polygon" || t === "MultiPolygon") k.poly = true;
+      else if (t === "LineString" || t === "MultiLineString") k.line = true;
+      else if (t === "Point" || t === "MultiPoint") k.point = true;
+    });
+    return k;
+  }
+  function addLayer(pk, L) {
+    var lid = pk + ":" + L.id, parts = [], s = L.style || {};
+    layerInfo[lid] = { pk: pk, layer: L };
+    if (L.type === "xyz" && L.source && L.source.tiles) {
+      var url = L.source.tiles[0], sid = rasterByUrl[url];
+      if (!sid) {
+        sid = "raster" + Object.keys(rasterByUrl).length;
+        map.addSource(sid, { type: "raster", tiles: [url], tileSize: L.source.tileSize || 256, attribution: L.source.attribution || "" });
+        map.addLayer({ id: sid, type: "raster", source: sid, paint: { "raster-opacity": 0, "raster-fade-duration": 250 } });
+        rasterByUrl[url] = sid;
+      }
+      parts.push({ id: sid, base: { "raster-opacity": 1 }, shared: true });
+    } else if (L.type === "geojson" && L.geojson) {
+      var k = geomKinds(L.geojson);
+      map.addSource(lid, { type: "geojson", data: L.geojson });
+      var polyF = ["match", ["geometry-type"], ["Polygon", "MultiPolygon"], true, false];
+      var lineF = ["match", ["geometry-type"], ["Polygon", "MultiPolygon", "LineString", "MultiLineString"], true, false];
+      var ptF = ["match", ["geometry-type"], ["Point", "MultiPoint"], true, false];
+      if (k.poly) {
+        map.addLayer({ id: lid + ":fill", type: "fill", source: lid, filter: polyF,
+          paint: { "fill-color": s.fillColor || "#3b82f6", "fill-opacity": 0 } });
+        parts.push({ id: lid + ":fill", base: { "fill-opacity": num(s.fillOpacity, 0.6) } });
+        interactive.push(lid + ":fill");
+      }
+      if (k.poly || k.line) {
+        var lp = { "line-color": s.strokeColor || "#1e40af", "line-width": num(s.strokeWidth, 2), "line-opacity": 0 };
+        if (s.strokeDash && s.strokeDash.length) lp["line-dasharray"] = s.strokeDash;
+        map.addLayer({ id: lid + ":line", type: "line", source: lid, filter: lineF, layout: { "line-join": "round", "line-cap": "round" }, paint: lp });
+        parts.push({ id: lid + ":line", base: { "line-opacity": num(s.strokeOpacity, 1) } });
+        if (k.line && !k.poly) interactive.push(lid + ":line");
+      }
+      if (k.point && num(s.circleRadius, 6) > 0) {
+        map.addLayer({ id: lid + ":pt", type: "circle", source: lid, filter: ptF,
+          paint: { "circle-color": s.fillColor || "#3b82f6", "circle-radius": num(s.circleRadius, 6),
+            "circle-stroke-color": s.strokeColor || "#ffffff", "circle-stroke-width": Math.min(num(s.strokeWidth, 2), 3),
+            "circle-opacity": 0, "circle-stroke-opacity": 0, "circle-pitch-alignment": "map" } });
+        parts.push({ id: lid + ":pt", base: { "circle-opacity": 1, "circle-stroke-opacity": 1 } });
+        interactive.push(lid + ":pt");
+      }
+      var lab = s.labels || {};
+      if (lab.enabled && lab.field) {
+        var anchor = lab.anchor || "center", off = num(lab.offsetX, 0);
+        map.addLayer({ id: lid + ":label", type: "symbol", source: lid,
+          filter: ["all", ["has", lab.field], ["match", ["geometry-type"], ["Point", "MultiPoint", "Polygon", "MultiPolygon"], true, false]],
+          layout: { "text-field": ["get", lab.field], "text-size": num(lab.size, 14), "text-font": ["Noto Sans Bold"],
+            "text-anchor": anchor, "text-offset": [anchor === "left" ? Math.max(off, 0.8) : (anchor === "right" ? -Math.max(off, 0.8) : 0), 0],
+            "text-max-width": num(lab.maxWidth, 10), "text-allow-overlap": false, "text-optional": true,
+            "symbol-placement": "point", "text-justify": anchor === "left" ? "left" : "center", "text-letter-spacing": 0.02 },
+          paint: { "text-color": lab.color || "#fff", "text-halo-color": lab.haloColor || "#002244",
+            "text-halo-width": num(lab.haloWidth, 2), "text-opacity": 0 } });
+        parts.push({ id: lid + ":label", base: { "text-opacity": 1 } });
+      }
+    }
+    styleOf[lid] = parts;
+  }
+  function num(v, d) { return typeof v === "number" && isFinite(v) ? v : d; }
+
+  function applyOpacities(targets) {
+    // targets: lid -> opacity. Shared rasters take the highest target among the layers that use them.
+    var perStyle = {};
+    Object.keys(styleOf).forEach(function (lid) {
+      var t = targets[lid] || 0;
+      styleOf[lid].forEach(function (p) {
+        var cur = perStyle[p.id];
+        if (!cur || t > cur.t) perStyle[p.id] = { t: t, base: p.base };
+      });
+    });
+    Object.keys(perStyle).forEach(function (id) {
+      var e = perStyle[id];
+      Object.keys(e.base).forEach(function (prop) {
+        try {
+          map.setPaintProperty(id, prop + "-transition", { duration: reduceMotion ? 0 : FADE, delay: 0 });
+          map.setPaintProperty(id, prop, e.base[prop] * e.t);
+        } catch (err) {}
+      });
+    });
+  }
+
+  // ---------- panel ----------
+  var els = {};
+  function clean(html) { return (html || "").replace(/<\/p>\s*<br\s*\/?>\s*<p>/g, "</p><p>"); }
+  function buildPanel() {
+    var nav = document.getElementById("chapters");
+    var intro = document.createElement("p"); intro.className = "intro";
+    intro.textContent = "Two chapters from A Natural History of the Emirates (J.A. Burt, ed., 2024), told as a map story.";
+    nav.appendChild(intro);
+    BOOK.forEach(function (b) {
+      var sm = projects[b.key].storymap, chs = sm.chapters;
+      var sec = document.createElement("section"); sec.className = "bk"; sec.dataset.ch = b.key;
+      var head = document.createElement("button"); head.className = "bk-head"; head.setAttribute("aria-expanded", "false");
+      head.innerHTML = '<span class="eyebrow"></span><span class="bk-title"></span><span class="bk-meta"></span><span class="chev" aria-hidden="true"></span>';
+      head.querySelector(".eyebrow").textContent = b.eyebrow;
+      head.querySelector(".bk-title").textContent = b.title;
+      head.querySelector(".bk-meta").textContent = b.author + " · " + chs.length + " scenes";
+      head.addEventListener("click", function () { toggleChapter(b.key); });
+      sec.appendChild(head);
+      var body = document.createElement("div"); body.hidden = true; body.className = "bk-body";
+      var tools = document.createElement("div"); tools.className = "bk-tools";
+      var blurb = document.createElement("div"); blurb.className = "bk-foot"; blurb.style.padding = "0 16px 8px"; blurb.textContent = b.blurb;
+      var play = document.createElement("button"); play.className = "pill"; play.textContent = "▶ Play"; play.title = "Play this chapter automatically";
+      play.addEventListener("click", function () { togglePlay(b.key, play); });
+      var gl = document.createElement("a"); gl.className = "pill"; gl.href = b.geolibre; gl.textContent = "GeoLibre player";
+      var ed = document.createElement("a"); ed.className = "pill"; ed.target = "_blank"; ed.rel = "noopener"; ed.textContent = "Open in GeoLibre";
+      ed.href = "https://web.geolibre.app/?url=" + encodeURIComponent(new URL(b.project, location.href).href);
+      tools.appendChild(play); tools.appendChild(gl); tools.appendChild(ed);
+      body.appendChild(blurb); body.appendChild(tools);
+      var ol = document.createElement("ol"); ol.className = "scenes";
+      els[b.key] = { sec: sec, head: head, body: body, items: [], play: play };
+      chs.forEach(function (c, i) {
+        var li = document.createElement("li"); li.className = "sc";
+        var h = document.createElement("button"); h.className = "sc-head"; h.setAttribute("aria-expanded", "false");
+        h.innerHTML = '<span class="num"></span><span class="t"></span>';
+        h.querySelector(".num").textContent = i + 1; h.querySelector(".t").textContent = c.title;
+        h.addEventListener("click", function () { stopPlay(); go(b.key, i); });
+        var d = document.createElement("div"); d.className = "sc-body"; d.hidden = true;
+        li.appendChild(h); li.appendChild(d); ol.appendChild(li);
+        els[b.key].items.push({ li: li, head: h, body: d, built: false });
+      });
+      body.appendChild(ol);
+      if (sm.footer) { var f = document.createElement("div"); f.className = "bk-foot"; f.innerHTML = sm.footer; body.appendChild(f); }
+      sec.appendChild(body); nav.appendChild(sec);
+    });
+  }
+  function fillScene(pk, i) {
+    var it = els[pk].items[i]; if (it.built) return;
+    var c = projects[pk].storymap.chapters[i], n = projects[pk].storymap.chapters.length;
+    var html = "";
+    if (c.image) html += '<img alt="" loading="lazy" src="' + c.image.replace(/"/g, "&quot;") + '">';
+    it.body.innerHTML = html + '<div class="txt">' + clean(c.description) + '</div>' +
+      '<div class="sc-nav"><button class="prev">‹ Previous</button><button class="next">Next ›</button></div>';
+    it.body.querySelector(".prev").disabled = (pk === BOOK[0].key && i === 0);
+    it.body.querySelector(".next").disabled = (pk === BOOK[BOOK.length - 1].key && i === n - 1);
+    it.body.querySelector(".prev").addEventListener("click", function () { stopPlay(); step(-1); });
+    it.body.querySelector(".next").addEventListener("click", function () { stopPlay(); step(1); });
+    it.body.querySelectorAll("a[href^='http']").forEach(function (a) { a.target = "_blank"; a.rel = "noopener"; });
+    it.built = true;
+  }
+  function openChapter(pk, open) {
+    var e = els[pk]; e.sec.classList.toggle("open", open); e.body.hidden = !open; e.head.setAttribute("aria-expanded", String(open));
+  }
+  function toggleChapter(pk) {
+    var isOpen = els[pk].sec.classList.contains("open");
+    BOOK.forEach(function (b) { if (b.key !== pk) openChapter(b.key, false); });
+    if (isOpen) { openChapter(pk, false); return; }
+    openChapter(pk, true);
+    if (!current || current.pk !== pk) go(pk, 0);
+  }
+
+  // ---------- scenes ----------
+  function go(pk, i, noHash) {
+    var chs = projects[pk].storymap.chapters; if (i < 0 || i >= chs.length) return;
+    BOOK.forEach(function (b) { openChapter(b.key, b.key === pk); });
+    if (current) {
+      var old = els[current.pk].items[current.i];
+      old.li.classList.remove("active"); old.body.hidden = true; old.head.setAttribute("aria-expanded", "false");
+    }
+    current = { pk: pk, i: i };
+    var it = els[pk].items[i]; fillScene(pk, i);
+    it.li.classList.add("active"); it.body.hidden = false; it.head.setAttribute("aria-expanded", "true");
+    setTimeout(function () { it.li.scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" }); }, 30);
+    if (!noHash) history.replaceState(null, "", "#" + pk + "/" + (i + 1));
+    var c = chs[i], targets = {};
+    (c.onChapterEnter || []).forEach(function (e) { targets[pk + ":" + e.layerId] = e.opacity; });
+    applyOpacities(targets);
+    legend(pk, targets);
+    stopSpin();
+    var loc = c.location;
+    map.flyTo({ center: loc.center, zoom: loc.zoom, pitch: loc.pitch || 0, bearing: loc.bearing || 0,
+      duration: reduceMotion ? 0 : FLY, essential: true });
+    if (c.rotateAnimation && !reduceMotion) map.once("moveend", function () { if (current && current.pk === pk && current.i === i) startSpin(); });
+  }
+  function step(d) {
+    if (!current) { go(BOOK[0].key, 0); return; }
+    var pk = current.pk, i = current.i + d, n = projects[pk].storymap.chapters.length;
+    var bi = BOOK.findIndex(function (b) { return b.key === pk; });
+    if (i >= n && bi < BOOK.length - 1) { go(BOOK[bi + 1].key, 0); return; }
+    if (i < 0 && bi > 0) { var pb = BOOK[bi - 1].key; go(pb, projects[pb].storymap.chapters.length - 1); return; }
+    go(pk, Math.max(0, Math.min(n - 1, i)));
+  }
+  function startSpin() {
+    spinning = true;
+    (function turn() {
+      if (!spinning) return;
+      map.easeTo({ bearing: map.getBearing() + 30, duration: 12000, easing: function (t) { return t; } });
+      map.once("moveend", function () { if (spinning) turn(); });
+    })();
+  }
+  function stopSpin() { if (spinning) { spinning = false; map.stop(); } }
+  ["mousedown", "touchstart", "wheel"].forEach(function (ev) { map.getCanvas().addEventListener(ev, function () { stopSpin(); stopPlay(); }, { passive: true }); });
+
+  function togglePlay(pk, btn) {
+    if (playing === pk) { stopPlay(); return; }
+    stopPlay(); playing = pk; btn.classList.add("on"); btn.textContent = "❚❚ Pause";
+    if (!current || current.pk !== pk) go(pk, 0);
+    schedule();
+  }
+  function schedule() {
+    clearTimeout(playTimer);
+    if (!playing || !current) return;
+    var c = projects[current.pk].storymap.chapters[current.i];
+    playTimer = setTimeout(function () {
+      var n = projects[current.pk].storymap.chapters.length;
+      if (current.i >= n - 1) { stopPlay(); return; }
+      go(current.pk, current.i + 1); schedule();
+    }, FLY + 1000 * (c.durationSeconds || 15));
+  }
+  function stopPlay() {
+    clearTimeout(playTimer);
+    if (playing && els[playing]) { els[playing].play.classList.remove("on"); els[playing].play.textContent = "▶ Play"; }
+    playing = null;
+  }
+
+  // ---------- legend ----------
+  function legend(pk, targets) {
+    var box = document.getElementById("legend"), rows = [];
+    projects[pk].layers.forEach(function (L) {
+      var t = targets[pk + ":" + L.id] || 0;
+      if (t < 0.05 || L.type !== "geojson" || L.name === "United Arab Emirates") return;
+      var s = L.style || {}, k = geomKinds(L.geojson || {});
+      if (!k.poly && !k.line && !(k.point && num(s.circleRadius, 6) > 0)) return;
+      var cls = k.poly ? "" : (k.point ? "pt" : "ln");
+      var bg = k.poly ? hexA(s.fillColor, Math.max(num(s.fillOpacity, .5), .35)) : (k.point ? s.fillColor : "transparent");
+      var name = L.name.replace(/\s*\((traced|regions|schematic|PB2002)[^)]*\)\s*$/i, "").replace(/^Landscape:\s*/i, "").replace(/^Rock:\s*/i, ""); name = name.charAt(0).toUpperCase() + name.slice(1);
+      rows.push('<div><i class="' + cls + '" style="background:' + bg + ';border-color:' + (s.strokeColor || "#fff") + '"></i><span>' + esc(name) + '</span></div>');
+    });
+    if (!rows.length) { box.style.display = "none"; return; }
+    box.innerHTML = "<h4>On the map</h4>" + rows.join(""); box.style.display = "block";
+  }
+  function hexA(h, a) {
+    if (!/^#[0-9a-f]{6}$/i.test(h || "")) return h || "#999";
+    return "rgba(" + parseInt(h.slice(1, 3), 16) + "," + parseInt(h.slice(3, 5), 16) + "," + parseInt(h.slice(5, 7), 16) + "," + a + ")";
+  }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  // ---------- popups ----------
+  function setupPopups() {
+    var popup = new maplibregl.Popup({ maxWidth: "300px", closeButton: true });
+    function liveLayers() {
+      return interactive.filter(function (id) {
+        try {
+          var prop = /:fill$/.test(id) ? "fill-opacity" : (/:line$/.test(id) ? "line-opacity" : "circle-opacity");
+          var p = map.getLayer(id) && map.getPaintProperty(id, prop); return typeof p === "number" && p > 0.04;
+        } catch (err) { return false; }
+      });
+    }
+    map.on("click", function (e) {
+      var live = liveLayers();
+      if (!live.length) return;
+      var hits = map.queryRenderedFeatures(e.point, { layers: live });
+      if (!hits.length) return;
+      var f = hits[0], lid = f.layer.id.replace(/:(fill|line|pt)$/, ""), info = layerInfo[lid];
+      var cfg = (info && info.layer.popup) || { titleField: "name", fields: [] }, pr = f.properties || {};
+      var html = "<h5>" + esc(pr[cfg.titleField] || info.layer.name) + "</h5><dl>";
+      (cfg.fields || []).forEach(function (fd) {
+        if (fd.hover || pr[fd.field] === undefined || pr[fd.field] === "") return;
+        html += "<dt>" + esc(fd.label || fd.field) + "</dt><dd>" + esc(pr[fd.field]) + "</dd>";
+      });
+      popup.setLngLat(e.lngLat).setHTML(html + "</dl>").addTo(map);
+    });
+    map.on("mousemove", function (e) {
+      var live = liveLayers();
+      var hits = live.length ? map.queryRenderedFeatures(e.point, { layers: live }) : [];
+      map.getCanvas().style.cursor = hits.length ? "pointer" : "";
+    });
+  }
+
+  // ---------- routing, keys, panel toggle ----------
+  function route() {
+    var m = /^#(ch\d)\/(\d+)$/.exec(location.hash || "");
+    if (m && projects[m[1]]) go(m[1], parseInt(m[2], 10) - 1, true);
+    else applyOpacities(initialTargets());
+  }
+  function initialTargets() {
+    var t = {};
+    BOOK.forEach(function (b) { projects[b.key].layers.forEach(function (L) { if (L.type === "xyz" && L.opacity >= 0.5) t[b.key + ":" + L.id] = 1; }); });
+    return t;
+  }
+  window.addEventListener("hashchange", function () {
+    var m = /^#(ch\d)\/(\d+)$/.exec(location.hash || "");
+    if (m && projects[m[1]] && !(current && current.pk === m[1] && current.i === parseInt(m[2], 10) - 1)) go(m[1], parseInt(m[2], 10) - 1, true);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (e.key === "ArrowRight" || e.key === "ArrowDown" || e.key === "PageDown") { e.preventDefault(); stopPlay(); step(1); }
+    if (e.key === "ArrowLeft" || e.key === "ArrowUp" || e.key === "PageUp") { e.preventDefault(); stopPlay(); step(-1); }
+  });
+  var tg = document.getElementById("toggle");
+  tg.addEventListener("click", function () {
+    var c = document.body.classList.toggle("collapsed"); tg.setAttribute("aria-expanded", String(!c));
+  });
+})();
+</script>
+</body>
+</html>

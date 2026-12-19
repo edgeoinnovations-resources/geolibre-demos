@@ -149,7 +149,7 @@
   var BOOK = [];  // filled from assets/nhe/book.json, one entry per chapter
   var TERRAIN = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
   var FADE = 1400, FLY = 4200;
-  var projects = {}, styleOf = {}, rasterByUrl = {}, layerInfo = {}, interactive = [];
+  var projects = {}, styleOf = {}, rasterByUrl = {}, layerInfo = {}, interactive = [], hideTimers = {};
   var current = null, spinning = false, playTimer = null, playing = null;
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -211,7 +211,7 @@
         if (typeof L.source.minzoom === "number") rs.minzoom = L.source.minzoom;
         if (typeof L.source.maxzoom === "number") rs.maxzoom = L.source.maxzoom;
         map.addSource(sid, rs);
-        map.addLayer({ id: sid, type: "raster", source: sid, paint: { "raster-opacity": 0, "raster-fade-duration": 250 } });
+        map.addLayer({ id: sid, type: "raster", source: sid, layout: { visibility: "none" }, paint: { "raster-opacity": 0, "raster-fade-duration": 250 } });
         rasterByUrl[url] = sid;
       }
       parts.push({ id: sid, base: { "raster-opacity": 1 }, shared: true });
@@ -272,6 +272,12 @@
     });
     Object.keys(perStyle).forEach(function (id) {
       var e = perStyle[id];
+      if (/^raster\d+$/.test(id)) {
+        // Hidden rasters are switched off after their fade, so they stop loading tiles and drop out of the credits.
+        clearTimeout(hideTimers[id]);
+        if (e.t > 0) { try { map.setLayoutProperty(id, "visibility", "visible"); } catch (err) {} }
+        else hideTimers[id] = setTimeout(function () { try { map.setLayoutProperty(id, "visibility", "none"); } catch (err) {} }, reduceMotion ? 0 : FADE + 100);
+      }
       Object.keys(e.base).forEach(function (prop) {
         try {
           map.setPaintProperty(id, prop + "-transition", { duration: reduceMotion ? 0 : FADE, delay: 0 });

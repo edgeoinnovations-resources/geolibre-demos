@@ -47,6 +47,15 @@
    "blurb": "From mangroves and white coastal sands to ghaf groves, megadunes and Jebel Jais, and the threats of overgrazing, development and invaders.",
    "project": "projects/natural-history-emirates-ch5.geolibre.json",
    "geolibre": "natural-history-emirates-ch5.html"
+  },
+  {
+   "key": "ch6",
+   "eyebrow": "Chapter 6",
+   "title": "The Mountain Regions: An Ecosystem Perspective",
+   "author": "Gary R. Feulner",
+   "blurb": "A mountain 'reef' in a sea of sand: harzburgite, gabbro and limestone worlds, wadi water and fish, the Olive Highlands, Jebel Jais and Jebel Hafeet.",
+   "project": "projects/natural-history-emirates-ch6.geolibre.json",
+   "geolibre": "natural-history-emirates-ch6.html"
   }
  ]
 }

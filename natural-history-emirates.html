@@ -428,7 +428,8 @@
     projects[pk].layers.forEach(function (L) {
       var t = targets[pk + ":" + L.id] || 0;
       if (t >= 0.05 && L.type === "xyz" && L.metadata && L.metadata.overlay) {
-        rows.push('<div><i class="rs"></i><span>' + esc(L.name) + '</span></div>'); return;
+        var sw = /^#[0-9a-f]{6}$/i.test(L.metadata.legendColor || "") ? ' style="background:' + L.metadata.legendColor + '"' : "";
+        rows.push('<div><i class="rs"' + sw + '></i><span>' + esc(L.name) + '</span></div>'); return;
       }
       if (t < 0.05 || L.type !== "geojson" || L.name === "United Arab Emirates") return;
       var s = L.style || {}, k = geomKinds(L.geojson || {});

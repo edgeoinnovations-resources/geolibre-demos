@@ -56,6 +56,15 @@
    "blurb": "A mountain 'reef' in a sea of sand: harzburgite, gabbro and limestone worlds, wadi water and fish, the Olive Highlands, Jebel Jais and Jebel Hafeet.",
    "project": "projects/natural-history-emirates-ch6.geolibre.json",
    "geolibre": "natural-history-emirates-ch6.html"
+  },
+  {
+   "key": "ch7",
+   "eyebrow": "Chapter 7",
+   "title": "Mangrove Ecosystems",
+   "author": "Guillermo Friis & Mary E. Killilea",
+   "blurb": "The UAE's only evergreen forests: dwarf trees in salty, scorching lagoons, crabs and the Kalba kingfisher, mangroves older than the Gulf, blue carbon and a rare growth story.",
+   "project": "projects/natural-history-emirates-ch7.geolibre.json",
+   "geolibre": "natural-history-emirates-ch7.html"
   }
  ]
 }

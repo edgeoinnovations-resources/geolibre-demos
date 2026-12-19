@@ -13,6 +13,7 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | Natural History of the Emirates (sidebar map story) | https://maps.edgeoinnovations.com/natural-history-emirates |
 | Natural History of the Emirates, Ch. 1 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch1 |
 | Natural History of the Emirates, Ch. 2 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch2 |
+| Natural History of the Emirates, Ch. 3 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch3 |
 
 (Cloudflare serves clean URLs, so the `.html` suffix is optional there.)
 
@@ -21,13 +22,13 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | 1 · Globe | World population choropleth on a 3D globe (Natural Earth 110m, 6 quantile classes) | `demo-1-global-perspective.html` | `projects/demo-1-global-perspective.geolibre.json` |
 | 2 · 3D City | Dubai's OSM buildings in 3D with ten labelled landmarks and a five-stop fly-through | `demo-2-3d-dubai.html` | `projects/demo-2-3d-dubai.geolibre.json` |
 | 3 · Story map | *Roads Across Afro-Eurasia* — nine-chapter Silk Roads scroll story for AP World History Unit 2 | `demo-3-silk-roads-story.html` | `projects/demo-3-silk-roads-story.geolibre.json` |
-| 4 · Story map | *A Natural History of the Emirates* — sidebar map story of Burt (2024) Ch. 1 (21 scenes) and Feulner (2024) Ch. 2 (24 scenes); each chapter also plays in GeoLibre | `natural-history-emirates.html`, `natural-history-emirates-ch1.html`, `natural-history-emirates-ch2.html` | `projects/natural-history-emirates-ch1.geolibre.json`, `projects/natural-history-emirates-ch2.geolibre.json` |
+| 4 · Story map | *A Natural History of the Emirates* — sidebar map story, one GeoLibre project per book chapter (Ch. 1 Burt, Ch. 2 Feulner, Ch. 3 Paparella & Burt so far) | `natural-history-emirates.html`, `natural-history-emirates-ch*.html` | `projects/natural-history-emirates-ch*.geolibre.json` |
 
 `index.html` is a launcher that links all four.
 
 ## How the files work
 
-- **`natural-history-emirates.html`** — a MapLibre page with a chapter sidebar. It loads the two `projects/natural-history-emirates-ch*.geolibre.json` files at run time and replays their GeoLibre story chapters (cameras, layer fades, text and images), so editing a project in GeoLibre and pushing it updates the page too. Images for Ch. 2 live in `assets/nhe/ch2/`.
+- **`natural-history-emirates.html`** — a MapLibre page with a chapter sidebar. It loads the two `projects/natural-history-emirates-ch*.geolibre.json` files at run time and replays their GeoLibre story chapters (cameras, layer fades, text and images), so editing a project in GeoLibre and pushing it updates the page too. The chapter list comes from `assets/nhe/book.json`: to add a chapter, add its project to `projects/`, its images and tiles to `assets/nhe/chN/`, and one entry to `book.json`. Ch. 3's climate maps are the chapter's ERA5 figures fitted to the map and cut into XYZ tiles (`assets/nhe/ch3/tiles/`).
 
 - **`*.html`** — standalone exports. Each page embeds the hosted GeoLibre viewer and carries the whole project inside it, so it opens in any browser with no install and no login.
 - **`projects/*.geolibre.json`** — the editable GeoLibre projects. Open one in GeoLibre Desktop, or deep-link it into the web app:
@@ -44,6 +45,7 @@ The projects are authored on a local machine with the [geolibre-mcp](https://git
 - 3D buildings: OpenStreetMap contributors, via Cesium OSM Buildings (Cesium Ion asset 96188)
 - Basemaps: [OpenFreeMap](https://openfreemap.org/) (Liberty, Dark, Fiord styles)
 - Silk Roads routes are schematic teaching geometry, not historical GPS tracks.
+- Natural History of the Emirates, Ch. 3: text adapted from Paparella, F. & Burt, J.A. (2024), [doi:10.1007/978-3-031-37397-8_3](https://doi.org/10.1007/978-3-031-37397-8_3), CC BY 4.0; climate maps are the chapter's figures from ERA5 (© ECMWF, CC BY 4.0), georeferenced by coastline matching (approximate); Fig. 3.1 NOAA (Public Domain); winds and storm paths schematic.
 - Natural History of the Emirates, Ch. 2: text adapted from Feulner, G.R. (2024), [doi:10.1007/978-3-031-37397-8_2](https://doi.org/10.1007/978-3-031-37397-8_2), CC BY 4.0; photos by Gary Feulner and Binish Roobas, Fig. 2.3 by Gary Brown, Fig. 2.1 from The Met (Open Access); landscape and rock areas traced from Figs. 2.3 and 2.30 (approximate); plate boundaries from Bird (2003) PB2002; terrain from AWS Terrain Tiles.
 - Natural History of the Emirates, Ch. 1: text adapted from Burt, J.A. (2024), [doi:10.1007/978-3-031-37397-8_1](https://doi.org/10.1007/978-3-031-37397-8_1), CC BY 4.0; chapter figures by Falvialoner (CC BY-SA 4.0, cropped), Gary Brown and Simon Nadim; satellite imagery and ocean basemap © Esri and partners; Natural Earth 1:10m regions and marine areas. Places marked approximate are not exact.
 

@@ -1,0 +1,34 @@
+{
+ "title": "A Natural History of the Emirates",
+ "editor": "John A. Burt",
+ "year": 2024,
+ "chapters": [
+  {
+   "key": "ch1",
+   "eyebrow": "Chapter 1",
+   "title": "An Introduction",
+   "author": "John A. Burt",
+   "blurb": "How the UAE's natural history was discovered, from the first European visitors to today's scientists.",
+   "project": "projects/natural-history-emirates-ch1.geolibre.json",
+   "geolibre": "natural-history-emirates-ch1.html"
+  },
+  {
+   "key": "ch2",
+   "eyebrow": "Chapter 2",
+   "title": "Geography and Geology: A Naturalist's Introduction",
+   "author": "Gary R. Feulner",
+   "blurb": "The UAE's four landscapes, its mantle-rock mountains and the plate tectonics behind them.",
+   "project": "projects/natural-history-emirates-ch2.geolibre.json",
+   "geolibre": "natural-history-emirates-ch2.html"
+  },
+  {
+   "key": "ch3",
+   "eyebrow": "Chapter 3",
+   "title": "Climate: Present, Past and Impacts on Life",
+   "author": "Francesco Paparella & John A. Burt",
+   "blurb": "Why the UAE is a desert, how its winds and rare storms work, the green Arabia of the past, and a climate already changing.",
+   "project": "projects/natural-history-emirates-ch3.geolibre.json",
+   "geolibre": "natural-history-emirates-ch3.html"
+  }
+ ]
+}

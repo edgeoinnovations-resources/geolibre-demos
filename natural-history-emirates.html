@@ -96,13 +96,14 @@
   body.collapsed #toggle { left: 12px; }
   #toggle span, #toggle span::before, #toggle span::after { display: block; width: 16px; height: 2px; background: #fff; position: relative; content: ""; }
   #toggle span::before { position: absolute; top: -5px; } #toggle span::after { position: absolute; top: 5px; }
-  #legend { position: fixed; z-index: 2; right: 12px; bottom: 34px; max-width: 280px; background: rgba(0,34,68,.9);
+  #legend { position: fixed; z-index: 2; right: 12px; bottom: 34px; max-width: 320px; background: rgba(0,34,68,.9);
     border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 13px; display: none; }
   #legend h4 { margin: 0 0 4px; font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .1em;
     font-size: 12px; color: var(--tq); font-weight: 600; }
   #legend div { display: flex; align-items: center; gap: 8px; margin: 3px 0; line-height: 1.25; }
   #legend i { flex: 0 0 14px; height: 14px; border-radius: 3px; border: 2px solid; }
   #legend i.pt { border-radius: 50%; }
+  #legend i.rs { border: 0; background: linear-gradient(90deg, #2c1a6b, #b4367a, #f58b3c, #fbe96f); }
   #legend i.ln { height: 0; border-width: 2px 0 0; border-radius: 0; border-style: dashed; }
   #status { position: fixed; z-index: 2; left: 50%; top: 50%; transform: translate(-50%,-50%); color: var(--muted); font-size: 15px; }
   .maplibregl-popup-content { background: #fff; color: #10263d; border-radius: 10px; font-size: 13px; line-height: 1.4;
@@ -145,14 +146,7 @@
 <script>
 (function () {
   "use strict";
-  var BOOK = [
-    { key: "ch1", eyebrow: "Chapter 1", title: "An Introduction", author: "John A. Burt",
-      blurb: "How the UAE's natural history was discovered, from the first European visitors to today's scientists.",
-      project: "projects/natural-history-emirates-ch1.geolibre.json", geolibre: "natural-history-emirates-ch1.html" },
-    { key: "ch2", eyebrow: "Chapter 2", title: "Geography and Geology: A Naturalist's Introduction", author: "Gary R. Feulner",
-      blurb: "The UAE's four landscapes, its mantle-rock mountains and the plate tectonics behind them.",
-      project: "projects/natural-history-emirates-ch2.geolibre.json", geolibre: "natural-history-emirates-ch2.html" }
-  ];
+  var BOOK = [];  // filled from assets/nhe/book.json, one entry per chapter
   var TERRAIN = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
   var FADE = 1400, FLY = 4200;
   var projects = {}, styleOf = {}, rasterByUrl = {}, layerInfo = {}, interactive = [];
@@ -178,10 +172,11 @@
   map.on("load", function () {
     map.addSource("dem", { type: "raster-dem", tiles: [TERRAIN], tileSize: 256, encoding: "terrarium", maxzoom: 15,
       attribution: "Terrain: AWS Terrain Tiles (Mapzen)" });
-    Promise.all(BOOK.map(function (b) {
+    fetch("assets/nhe/book.json").then(function (r) { if (!r.ok) throw new Error("book.json " + r.status); return r.json(); })
+    .then(function (book) { BOOK = book.chapters; return Promise.all(BOOK.map(function (b) {
       return fetch(b.project).then(function (r) { if (!r.ok) throw new Error(b.project + " " + r.status); return r.json(); })
         .then(function (p) { projects[b.key] = p; });
-    })).then(function () {
+    })); }).then(function () {
       BOOK.forEach(function (b) { projects[b.key].layers.forEach(function (L) { addLayer(b.key, L); }); });
       var ex = (projects.ch1.preferences && projects.ch1.preferences.map && projects.ch1.preferences.map.terrainExaggeration) || 1.5;
       try { map.setTerrain({ source: "dem", exaggeration: ex }); } catch (e) {}
@@ -212,7 +207,10 @@
       var url = L.source.tiles[0], sid = rasterByUrl[url];
       if (!sid) {
         sid = "raster" + Object.keys(rasterByUrl).length;
-        map.addSource(sid, { type: "raster", tiles: [url], tileSize: L.source.tileSize || 256, attribution: L.source.attribution || "" });
+        var rs = { type: "raster", tiles: [url], tileSize: L.source.tileSize || 256, attribution: L.source.attribution || "" };
+        if (typeof L.source.minzoom === "number") rs.minzoom = L.source.minzoom;
+        if (typeof L.source.maxzoom === "number") rs.maxzoom = L.source.maxzoom;
+        map.addSource(sid, rs);
         map.addLayer({ id: sid, type: "raster", source: sid, paint: { "raster-opacity": 0, "raster-fade-duration": 250 } });
         rasterByUrl[url] = sid;
       }
@@ -289,7 +287,7 @@
   function buildPanel() {
     var nav = document.getElementById("chapters");
     var intro = document.createElement("p"); intro.className = "intro";
-    intro.textContent = "Two chapters from A Natural History of the Emirates (J.A. Burt, ed., 2024), told as a map story.";
+    intro.textContent = BOOK.length + " chapters from A Natural History of the Emirates (J.A. Burt, ed., 2024), told as a map story.";
     nav.appendChild(intro);
     BOOK.forEach(function (b) {
       var sm = projects[b.key].storymap, chs = sm.chapters;
@@ -422,6 +420,9 @@
     var box = document.getElementById("legend"), rows = [];
     projects[pk].layers.forEach(function (L) {
       var t = targets[pk + ":" + L.id] || 0;
+      if (t >= 0.05 && L.type === "xyz" && L.metadata && L.metadata.overlay) {
+        rows.push('<div><i class="rs"></i><span>' + esc(L.name) + '</span></div>'); return;
+      }
       if (t < 0.05 || L.type !== "geojson" || L.name === "United Arab Emirates") return;
       var s = L.style || {}, k = geomKinds(L.geojson || {});
       if (!k.poly && !k.line && !(k.point && num(s.circleRadius, 6) > 0)) return;
@@ -473,7 +474,7 @@
 
   // ---------- routing, keys, panel toggle ----------
   function route() {
-    var m = /^#(ch\d)\/(\d+)$/.exec(location.hash || "");
+    var m = /^#(ch\d+)\/(\d+)$/.exec(location.hash || "");
     if (m && projects[m[1]]) go(m[1], parseInt(m[2], 10) - 1, true);
     else applyOpacities(initialTargets());
   }
@@ -483,7 +484,7 @@
     return t;
   }
   window.addEventListener("hashchange", function () {
-    var m = /^#(ch\d)\/(\d+)$/.exec(location.hash || "");
+    var m = /^#(ch\d+)\/(\d+)$/.exec(location.hash || "");
     if (m && projects[m[1]] && !(current && current.pk === m[1] && current.i === parseInt(m[2], 10) - 1)) go(m[1], parseInt(m[2], 10) - 1, true);
   });
   document.addEventListener("keydown", function (e) {

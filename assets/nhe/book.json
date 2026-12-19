@@ -65,6 +65,15 @@
    "blurb": "The UAE's only evergreen forests: dwarf trees in salty, scorching lagoons, crabs and the Kalba kingfisher, mangroves older than the Gulf, blue carbon and a rare growth story.",
    "project": "projects/natural-history-emirates-ch7.geolibre.json",
    "geolibre": "natural-history-emirates-ch7.html"
+  },
+  {
+   "key": "ch8",
+   "eyebrow": "Chapter 8",
+   "title": "Coastal Lagoons (Khors)",
+   "author": "Daniel Mateos-Molina and colleagues",
+   "blurb": "Lagoons shaped by the shamal: leaky, restricted and choked khors, a habitat mosaic rich in blue carbon, the Socotra cormorants of Siniya, and the pressures of a growing coast.",
+   "project": "projects/natural-history-emirates-ch8.geolibre.json",
+   "geolibre": "natural-history-emirates-ch8.html"
   }
  ]
 }

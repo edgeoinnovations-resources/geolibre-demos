@@ -29,6 +29,15 @@
    "blurb": "Why the UAE is a desert, how its winds and rare storms work, the green Arabia of the past, and a climate already changing.",
    "project": "projects/natural-history-emirates-ch3.geolibre.json",
    "geolibre": "natural-history-emirates-ch3.html"
+  },
+  {
+   "key": "ch4",
+   "eyebrow": "Chapter 4",
+   "title": "The Marine Environment",
+   "author": "John A. Burt & Francesco Paparella",
+   "blurb": "Two seas: the shallow, extreme Gulf and the deep Sea of Oman. Ice-age flooding, coasts, heat, salt, currents, winds and tides.",
+   "project": "projects/natural-history-emirates-ch4.geolibre.json",
+   "geolibre": "natural-history-emirates-ch4.html"
   }
  ]
 }

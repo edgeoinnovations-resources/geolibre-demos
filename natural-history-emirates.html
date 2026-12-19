@@ -240,7 +240,7 @@
         map.addLayer({ id: lid + ":pt", type: "circle", source: lid, filter: ptF,
           paint: { "circle-color": s.fillColor || "#3b82f6", "circle-radius": num(s.circleRadius, 6),
             "circle-stroke-color": s.strokeColor || "#ffffff", "circle-stroke-width": Math.min(num(s.strokeWidth, 2), 3),
-            "circle-opacity": 0, "circle-stroke-opacity": 0, "circle-pitch-alignment": "map" } });
+            "circle-opacity": 0, "circle-stroke-opacity": 0, "circle-pitch-alignment": "viewport" } });
         parts.push({ id: lid + ":pt", base: { "circle-opacity": 1, "circle-stroke-opacity": 1 } });
         interactive.push(lid + ":pt");
       }

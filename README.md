@@ -15,6 +15,7 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | Natural History of the Emirates, Ch. 2 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch2 |
 | Natural History of the Emirates, Ch. 3 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch3 |
 | Natural History of the Emirates, Ch. 4 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch4 |
+| Natural History of the Emirates, Ch. 5 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch5 |
 
 (Cloudflare serves clean URLs, so the `.html` suffix is optional there.)
 
@@ -23,7 +24,7 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | 1 · Globe | World population choropleth on a 3D globe (Natural Earth 110m, 6 quantile classes) | `demo-1-global-perspective.html` | `projects/demo-1-global-perspective.geolibre.json` |
 | 2 · 3D City | Dubai's OSM buildings in 3D with ten labelled landmarks and a five-stop fly-through | `demo-2-3d-dubai.html` | `projects/demo-2-3d-dubai.geolibre.json` |
 | 3 · Story map | *Roads Across Afro-Eurasia* — nine-chapter Silk Roads scroll story for AP World History Unit 2 | `demo-3-silk-roads-story.html` | `projects/demo-3-silk-roads-story.geolibre.json` |
-| 4 · Story map | *A Natural History of the Emirates* — sidebar map story, one GeoLibre project per book chapter (Ch. 1 Burt, Ch. 2 Feulner, Ch. 3 Paparella & Burt, Ch. 4 Burt & Paparella so far) | `natural-history-emirates.html`, `natural-history-emirates-ch*.html` | `projects/natural-history-emirates-ch*.geolibre.json` |
+| 4 · Story map | *A Natural History of the Emirates* — sidebar map story, one GeoLibre project per book chapter (Ch. 1 Burt, Ch. 2 Feulner, Ch. 3 Paparella & Burt, Ch. 4 Burt & Paparella, Ch. 5 Brown & Feulner so far) | `natural-history-emirates.html`, `natural-history-emirates-ch*.html` | `projects/natural-history-emirates-ch*.geolibre.json` |
 
 `index.html` is a launcher that links all four.
 
@@ -48,6 +49,7 @@ The projects are authored on a local machine with the [geolibre-mcp](https://git
 - Silk Roads routes are schematic teaching geometry, not historical GPS tracks.
 - Natural History of the Emirates, Ch. 3: text adapted from Paparella, F. & Burt, J.A. (2024), [doi:10.1007/978-3-031-37397-8_3](https://doi.org/10.1007/978-3-031-37397-8_3), CC BY 4.0; climate maps are the chapter's figures from ERA5 (© ECMWF, CC BY 4.0), georeferenced by coastline matching (approximate); Fig. 3.1 NOAA (Public Domain); winds and storm paths schematic.
 - Natural History of the Emirates, Ch. 4: text adapted from Burt, J.A. & Paparella, F. (2024), [doi:10.1007/978-3-031-37397-8_4](https://doi.org/10.1007/978-3-031-37397-8_4), CC BY 4.0; map overlays are the chapter's figures, georeferenced by coastline matching (approximate): Fig. 4.1 GEBCO 2022 (public domain), Fig. 4.2 modified from Smith et al. (2022) CC BY 4.0, Figs. 4.7/4.10 GHRSST MUR and SMAP (NASA PO.DAAC), Figs. 4.14–4.15 TPXO (Egbert & Erofeeva 2002); photos John Burt; graphs de Verneil et al. (2021) and Paparella et al. (2019), CC BY 4.0; currents, eddies and winds schematic.
+- Natural History of the Emirates, Ch. 5: text adapted from Brown, G. & Feulner, G.R. (2024), [doi:10.1007/978-3-031-37397-8_5](https://doi.org/10.1007/978-3-031-37397-8_5), CC BY 4.0; photos Gary Brown (CC BY 4.0); places approximate and plant-community belts schematic; land cover ESA WorldCover 2021 (CC BY 4.0).
 - Natural History of the Emirates, Ch. 2: text adapted from Feulner, G.R. (2024), [doi:10.1007/978-3-031-37397-8_2](https://doi.org/10.1007/978-3-031-37397-8_2), CC BY 4.0; photos by Gary Feulner and Binish Roobas, Fig. 2.3 by Gary Brown, Fig. 2.1 from The Met (Open Access); landscape and rock areas traced from Figs. 2.3 and 2.30 (approximate); plate boundaries from Bird (2003) PB2002; terrain from AWS Terrain Tiles.
 - Natural History of the Emirates, Ch. 1: text adapted from Burt, J.A. (2024), [doi:10.1007/978-3-031-37397-8_1](https://doi.org/10.1007/978-3-031-37397-8_1), CC BY 4.0; chapter figures by Falvialoner (CC BY-SA 4.0, cropped), Gary Brown and Simon Nadim; satellite imagery and ocean basemap © Esri and partners; Natural Earth 1:10m regions and marine areas. Places marked approximate are not exact.
 

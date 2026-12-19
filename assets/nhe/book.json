@@ -38,6 +38,15 @@
    "blurb": "Two seas: the shallow, extreme Gulf and the deep Sea of Oman. Ice-age flooding, coasts, heat, salt, currents, winds and tides.",
    "project": "projects/natural-history-emirates-ch4.geolibre.json",
    "geolibre": "natural-history-emirates-ch4.html"
+  },
+  {
+   "key": "ch5",
+   "eyebrow": "Chapter 5",
+   "title": "Vegetation and Ecosystem Management",
+   "author": "Gary Brown & Gary R. Feulner",
+   "blurb": "From mangroves and white coastal sands to ghaf groves, megadunes and Jebel Jais, and the threats of overgrazing, development and invaders.",
+   "project": "projects/natural-history-emirates-ch5.geolibre.json",
+   "geolibre": "natural-history-emirates-ch5.html"
   }
  ]
 }

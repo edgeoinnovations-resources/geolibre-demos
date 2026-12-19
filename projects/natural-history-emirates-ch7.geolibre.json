@@ -49,7 +49,7 @@
   "metadata": {},
   "layers": [
     {
-      "id": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+      "id": "5280c967-f225-4cc9-9faf-875213b260b0",
       "name": "Satellite imagery",
       "type": "xyz",
       "visible": true,
@@ -203,7 +203,7 @@
       }
     },
     {
-      "id": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+      "id": "dde99621-5242-4135-8249-fe5295cbb29f",
       "name": "United Arab Emirates",
       "type": "geojson",
       "visible": true,
@@ -350,7 +350,7 @@
       "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[56.2791,25.6274],[56.3003,25.6162],[56.34,25.6046],[56.348,25.5931],[56.37,25.5257],[56.3638,25.4333],[56.3683,25.3963],[56.3592,25.3764],[56.3602,25.3673],[56.3825,25.3269],[56.3836,25.3135],[56.366,25.2092],[56.362,25.0573],[56.3833,24.9782],[56.329,24.9727],[56.3193,24.9625],[56.3136,24.9051],[56.3083,24.8952],[56.2803,24.877],[56.2417,24.8424],[56.2237,24.8345],[56.1863,24.8302],[56.1712,24.824],[56.1548,24.7867],[56.1333,24.7628],[56.1273,24.7457],[56.1183,24.7354],[56.0991,24.7305],[56.0621,24.7318],[56.0315,24.7541],[56.0021,24.823],[55.9648,24.8539],[55.9576,24.8687],[55.9609,24.8812],[55.9784,24.8861],[56.0053,24.877],[56.0293,24.8612],[56.017,24.9266],[56.0056,24.9562],[55.9784,24.9718],[55.9354,24.9777],[55.897,24.9686],[55.8622,24.9485],[55.8294,24.9212],[55.7991,24.8861],[55.7887,24.8552],[55.797,24.7784],[55.7927,24.7223],[55.7948,24.7039],[55.8149,24.6627],[55.8182,24.6434],[55.7902,24.6199],[55.784,24.5863],[55.7598,24.5585],[55.7612,24.5374],[55.7737,24.4952],[55.7746,24.4259],[55.8011,24.4065],[55.8109,24.3892],[55.8074,24.3408],[55.7621,24.263],[55.7541,24.2455],[55.7557,24.2303],[55.8303,24.2123],[55.8472,24.2114],[55.9032,24.2322],[55.9332,24.2207],[55.9607,24.1424],[55.9979,24.0813],[55.9868,24.0654],[55.9235,24.0511],[55.8071,24.0075],[55.7885,24.0096],[55.7624,24.0281],[55.728,24.0196],[55.6469,24.025],[55.6183,24.0201],[55.4998,23.9706],[55.4568,23.9632],[55.4528,23.9486],[55.4616,23.9306],[55.5146,23.8966],[55.5306,23.8747],[55.5383,23.77],[55.5341,23.7568],[55.4783,23.6764],[55.4453,23.5523],[55.3753,23.4693],[55.3641,23.436],[55.3432,23.3363],[55.3211,23.2751],[55.2259,23.1213],[55.1948,23.0251],[55.1913,22.9955],[55.1976,22.8495],[55.1868,22.7036],[55.1204,22.6234],[55.1053,22.6209],[53.0218,22.8771],[52.5831,22.9311],[52.5585,22.9386],[52.5385,22.9548],[52.4848,23.0183],[51.5935,24.0783],[51.5785,24.1018],[51.5732,24.1278],[51.5755,24.2177],[51.5693,24.2562],[51.5907,24.2844],[51.5916,24.3286],[51.574,24.3644],[51.5938,24.3849],[51.6238,24.3393],[51.6279,24.3197],[51.6279,24.262],[51.6345,24.2269],[51.6487,24.2186],[51.6629,24.2328],[51.6726,24.2781],[51.6893,24.2347],[51.7007,24.2219],[51.7183,24.2231],[51.7236,24.2278],[51.7209,24.2347],[51.7401,24.2775],[51.7588,24.2905],[51.7795,24.262],[51.7822,24.2404],[51.772,24.1763],[51.7734,24.1532],[51.7857,24.1037],[51.7878,24.0486],[51.8094,24.0007],[51.8936,23.9904],[51.9287,23.9647],[51.9391,23.9692],[51.9314,23.988],[51.9529,23.9909],[52.0169,23.9897],[52.0674,23.9634],[52.1179,23.9709],[52.1356,23.9665],[52.1455,23.972],[52.1555,23.9665],[52.1711,23.9734],[52.2244,23.974],[52.2791,24.0014],[52.3411,24.0075],[52.3781,24.038],[52.4281,24.0526],[52.4442,24.0627],[52.4566,24.0847],[52.487,24.0966],[52.5325,24.1318],[52.5746,24.1521],[52.5807,24.1994],[52.6003,24.2095],[52.6184,24.2037],[52.6701,24.1447],[52.6813,24.1408],[52.6974,24.1522],[52.7201,24.1515],[52.7827,24.1379],[52.8276,24.1522],[52.862,24.1447],[52.9471,24.1379],[52.9922,24.1522],[52.9998,24.1657],[53.0059,24.1658],[53.0488,24.13],[53.0672,24.1219],[53.1072,24.1379],[53.1465,24.1213],[53.1634,24.1248],[53.1497,24.1322],[53.1424,24.1658],[53.1653,24.1703],[53.1916,24.1594],[53.2156,24.1415],[53.2538,24.0988],[53.3091,24.0958],[53.4458,24.1198],[53.4788,24.0937],[53.5078,24.0915],[53.5193,24.0969],[53.5574,24.0764],[53.5744,24.0544],[53.5896,24.0471],[53.6121,24.049],[53.6292,24.057],[53.657,24.0485],[53.7028,24.0705],[53.7321,24.0627],[53.8789,24.0648],[53.9512,24.1037],[54.0143,24.1133],[54.0816,24.1379],[54.1226,24.1447],[54.1537,24.1653],[54.187,24.2036],[54.2528,24.2211],[54.3059,24.2568],[54.315,24.2582],[54.323,24.2707],[54.342,24.2698],[54.3826,24.2546],[54.3901,24.2659],[54.4273,24.2921],[54.446,24.3161],[54.4856,24.3883],[54.48,24.4134],[54.4832,24.4251],[54.4993,24.4327],[54.4856,24.4395],[54.4856,24.447],[54.5403,24.4327],[54.5169,24.4624],[54.5134,24.4743],[54.5586,24.4577],[54.5681,24.447],[54.5744,24.447],[54.5713,24.4733],[54.5525,24.4816],[54.4993,24.4879],[54.4407,24.5239],[54.4173,24.529],[54.4173,24.5351],[54.4417,24.5457],[54.4519,24.5565],[54.457,24.5419],[54.4651,24.5351],[54.4624,24.5454],[54.4658,24.5543],[54.4788,24.5699],[54.4856,24.5699],[54.4935,24.5423],[54.5129,24.5153],[54.5374,24.4984],[54.5613,24.5016],[54.5403,24.5159],[54.5818,24.5084],[54.5989,24.529],[54.6364,24.5978],[54.6198,24.6043],[54.6122,24.6132],[54.6159,24.6212],[54.6434,24.6306],[54.6521,24.6584],[54.6706,24.6661],[54.6706,24.6723],[54.6619,24.6781],[54.6502,24.7139],[54.6555,24.7211],[54.6405,24.7326],[54.6433,24.7487],[54.6917,24.7822],[54.707,24.8039],[54.7394,24.7896],[54.7542,24.7924],[54.7686,24.8015],[54.7736,24.8148],[54.76,24.8306],[54.8688,24.8887],[54.9681,24.9586],[55.0059,24.9699],[55.05,24.9934],[55.0446,25.0139],[55.0776,25.0203],[55.0823,25.0168],[55.259,25.2153],[55.2634,25.2449],[55.2824,25.2607],[55.2983,25.2585],[55.3184,25.2253],[55.3011,25.1937],[55.3289,25.2015],[55.3342,25.2192],[55.3037,25.283],[55.3394,25.3214],[55.3633,25.324],[55.3594,25.3486],[55.3655,25.3586],[55.377,25.365],[55.3871,25.3571],[55.4072,25.3727],[55.439,25.4128],[55.4452,25.4128],[55.4496,25.4006],[55.4553,25.3999],[55.4657,25.4196],[55.4725,25.4128],[55.4861,25.4499],[55.5066,25.4748],[55.4942,25.4808],[55.5134,25.5089],[55.5357,25.5624],[55.551,25.5786],[55.5681,25.5847],[55.5422,25.5425],[55.5482,25.5295],[55.5637,25.5237],[55.6263,25.5363],[55.6569,25.5977],[55.6834,25.6235],[55.6995,25.6347],[55.7339,25.6468],[55.7595,25.6797],[55.7705,25.6872],[55.7922,25.692],[55.8128,25.7065],[55.8425,25.7138],[55.8781,25.7401],[55.9325,25.8026],[55.9597,25.8237],[55.9372,25.7767],[55.9413,25.7707],[55.9523,25.7721],[55.966,25.8342],[56.0144,25.8789],[56.0308,25.9009],[56.041,25.9335],[56.0342,25.9335],[56.0247,25.9164],[56.0076,25.9069],[56.0553,25.9888],[56.0774,26.061],[56.1627,26.0736],[56.1835,26.0145],[56.1747,25.9665],[56.1706,25.8768],[56.1445,25.8379],[56.1397,25.823],[56.1441,25.8059],[56.1674,25.7777],[56.172,25.7653],[56.1649,25.7522],[56.1412,25.7327],[56.1451,25.6708],[56.1508,25.6588],[56.1799,25.6521],[56.1888,25.6454],[56.2058,25.6178],[56.2215,25.6138],[56.2791,25.6274]],[[56.2606,25.3311],[56.2336,25.3125],[56.2389,25.2862],[56.2449,25.278],[56.2351,25.2675],[56.2084,25.2554],[56.2076,25.2208],[56.22,25.2153],[56.2358,25.2112],[56.2522,25.2176],[56.2931,25.2458],[56.3444,25.2665],[56.3491,25.294],[56.3094,25.3013],[56.2907,25.3275],[56.2606,25.3311]]],[[[56.263,25.2492],[56.2596,25.276],[56.2651,25.2812],[56.2738,25.2813],[56.2883,25.2719],[56.283,25.2555],[56.263,25.2492]]],[[[53.6843,24.1567],[53.6282,24.1642],[53.6278,24.1719],[53.6433,24.1863],[53.6912,24.2067],[53.7228,24.2299],[53.7483,24.2344],[53.7703,24.2272],[53.801,24.2477],[53.8396,24.2644],[53.8482,24.2751],[53.8535,24.2627],[53.8482,24.2546],[53.863,24.2347],[53.8923,24.2178],[53.9546,24.201],[53.9649,24.1726],[53.951,24.1497],[53.9204,24.1398],[53.8846,24.1412],[53.855,24.1522],[53.8571,24.1614],[53.8494,24.1742],[53.8374,24.1774],[53.827,24.1584],[53.8345,24.1522],[53.8073,24.136],[53.7747,24.1301],[53.7415,24.1335],[53.6843,24.1567]]],[[[54.1908,24.2272],[54.1808,24.2451],[54.1126,24.2717],[54.1016,24.2978],[54.1152,24.3185],[54.137,24.3269],[54.1883,24.2775],[54.1989,24.2531],[54.1908,24.2272]]],[[[52.5582,24.3268],[52.5872,24.3605],[52.6111,24.3732],[52.6345,24.3666],[52.6454,24.3507],[52.6509,24.3249],[52.6488,24.3095],[52.6272,24.2836],[52.5922,24.2534],[52.5791,24.2663],[52.5561,24.3069],[52.5582,24.3268]]],[[[53.3228,24.2627],[53.3087,24.2786],[53.2945,24.2797],[53.276,24.2887],[53.2661,24.2738],[53.2138,24.2809],[53.1865,24.2759],[53.1846,24.287],[53.1943,24.303],[53.2318,24.2956],[53.2419,24.2978],[53.3296,24.3361],[53.3383,24.3361],[53.3481,24.3202],[53.3578,24.3152],[53.3667,24.3192],[53.3677,24.3409],[53.3616,24.3507],[53.3991,24.4014],[53.4168,24.4128],[53.4236,24.3917],[53.447,24.3798],[53.4404,24.3413],[53.4276,24.3288],[53.3698,24.3012],[53.3458,24.2983],[53.3316,24.2885],[53.3315,24.2775],[53.3228,24.2627]]],[[[54.4567,24.4208],[54.3348,24.4532],[54.3348,24.4689],[54.3753,24.5036],[54.3894,24.5227],[54.3963,24.5227],[54.3894,24.5016],[54.3967,24.4835],[54.4514,24.4532],[54.4697,24.4365],[54.4706,24.425],[54.4567,24.4208]]],[[[54.2664,24.2945],[54.2393,24.2812],[54.2222,24.2845],[54.2051,24.3029],[54.1831,24.315],[54.1795,24.3214],[54.1846,24.3371],[54.2038,24.3537],[54.2324,24.3576],[54.2512,24.3266],[54.2734,24.3029],[54.2664,24.2945]]],[[[54.3049,24.3859],[54.3353,24.364],[54.3361,24.3503],[54.3254,24.3213],[54.3089,24.3139],[54.2791,24.3644],[54.2972,24.3629],[54.3114,24.3553],[54.3099,24.3652],[54.2952,24.3752],[54.292,24.3845],[54.3049,24.3859]]],[[[52.3097,24.5395],[52.3326,24.5254],[52.3392,24.5016],[52.3262,24.4806],[52.3142,24.4757],[52.2832,24.497],[52.2823,24.5104],[52.2986,24.5333],[52.3097,24.5395]]]]},"properties":{"name":"United Arab Emirates","note":"Formed in 1971.","source":"Natural Earth 1:10m"}}]}
     },
     {
-      "id": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+      "id": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
       "name": "Mangroves (green), from the chapter's map (Fig. 7.1)",
       "type": "xyz",
       "visible": true,
@@ -508,7 +508,7 @@
       }
     },
     {
-      "id": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+      "id": "44445ae4-562f-4a5c-8938-f41accd54793",
       "name": "Flooding of the Gulf after the last ice age (years before present)",
       "type": "xyz",
       "visible": true,
@@ -665,7 +665,7 @@
       }
     },
     {
-      "id": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+      "id": "7d4de452-4b5f-4606-8758-14310049b53d",
       "name": "Where the mangroves grow",
       "type": "geojson",
       "visible": true,
@@ -809,7 +809,7 @@
       "source": {
         "type": "geojson"
       },
-      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[52.72,24.12]},"properties":{"name":"Mangroves near Al Ruwais","label":"Al Ruwais \u00b7 westernmost","what":"The westernmost mangroves of the UAE.","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[54.43,24.44]},"properties":{"name":"Abu Dhabi mangroves","label":"Abu Dhabi \u00b7 lagoons & islands","what":"Most of the UAE's mangroves, in sheltered lagoons and around islands.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.34,25.19]},"properties":{"name":"Ras Al Khor","label":"Ras Al Khor \u00b7 Dubai (planted)","what":"Dubai's single mangrove population, planted in the 1980s; a Ramsar Site.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.66,25.56]},"properties":{"name":"Khor Al Beida, Umm Al Quwain","label":"Umm Al Quwain","what":"Mangroves in the large Khor Al Beida lagoon.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.96,25.77]},"properties":{"name":"Ras Al Khaimah mangroves","label":"Ras Al Khaimah","what":"Linear stands fringing mudflats and inland tidal creeks (Fig. 7.2).","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.365,24.99]},"properties":{"name":"Khor Kalba","label":"Khor Kalba \u00b7 east coast","what":"The only mangrove forest on the UAE's east coast, near the Oman border.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
+      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[52.72,24.12]},"properties":{"name":"Mangroves near Al Ruwais","label":"Al Ruwais \u00b7 westernmost","what":"The westernmost mangroves of the UAE.","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[54.43,24.44]},"properties":{"name":"Abu Dhabi mangroves","label":"Abu Dhabi \u00b7 lagoons & islands","what":"Most of the UAE's mangroves, in sheltered lagoons and around islands.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.34,25.19]},"properties":{"name":"Ras Al Khor","label":"Ras Al Khor","what":"Dubai's single mangrove population, planted in the 1980s; a Ramsar Site.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.66,25.56]},"properties":{"name":"Khor Al Beida, Umm Al Quwain","label":"Umm Al Quwain","what":"Mangroves in the large Khor Al Beida lagoon.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.96,25.77]},"properties":{"name":"Ras Al Khaimah mangroves","label":"Ras Al Khaimah","what":"Linear stands fringing mudflats and inland tidal creeks (Fig. 7.2).","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.3625,24.998]},"properties":{"name":"Khor Kalba","label":"Khor Kalba \u00b7 east coast","what":"The only mangrove forest on the UAE's east coast, near the Oman border.","location":"Ramsar listing (24\u00b059\u203254\u2033N 56\u00b021\u203245\u2033E)","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
       "popup": {
         "titleField": "name",
         "showFeatureId": false,
@@ -831,7 +831,7 @@
       }
     },
     {
-      "id": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+      "id": "14aec842-311b-4713-9cc9-c9231751ec1c",
       "name": "Ras Ghurab temperature loggers",
       "type": "geojson",
       "visible": true,
@@ -997,7 +997,7 @@
       }
     },
     {
-      "id": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+      "id": "da549e60-5b17-4f09-9daa-e66a29766db8",
       "name": "Salinity in mangrove stands",
       "type": "geojson",
       "visible": true,
@@ -1141,7 +1141,7 @@
       "source": {
         "type": "geojson"
       },
-      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[54.1,24.36]},"properties":{"name":"Al Dabbiya","label":"Al Dabbiya \u00b7 65\u201370 ppm","what":"Salinity maxima recorded in mangrove stands.","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.03,25.95]},"properties":{"name":"Khor Al Khuwair","label":"Khor Al Khuwair \u00b7 65\u201370 ppm","what":"Salinity maxima recorded in mangrove stands.","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.66,25.56]},"properties":{"name":"Umm Al Quwain","label":"Umm Al Quwain \u00b7 65\u201370 ppm","what":"Salinity maxima recorded in mangrove stands.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.365,24.99]},"properties":{"name":"Khor Kalba","label":"Khor Kalba \u00b7 normal salinity","what":"On the Sea of Oman: normal salinity and milder summers.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
+      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[54.1,24.36]},"properties":{"name":"Al Dabbiya","label":"Al Dabbiya \u00b7 65\u201370 ppm","what":"Salinity maxima recorded in mangrove stands.","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.03,25.95]},"properties":{"name":"Khor Al Khuwair","label":"Khor Al Khuwair \u00b7 65\u201370 ppm","what":"Salinity maxima recorded in mangrove stands.","location":"general area","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.66,25.56]},"properties":{"name":"Umm Al Quwain","label":"Umm Al Quwain \u00b7 65\u201370 ppm","what":"Salinity maxima recorded in mangrove stands.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.3625,24.998]},"properties":{"name":"Khor Kalba","label":"Khor Kalba \u00b7 normal salinity","what":"On the Sea of Oman: normal salinity and milder summers.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
       "popup": {
         "titleField": "name",
         "showFeatureId": false,
@@ -1163,7 +1163,7 @@
       }
     },
     {
-      "id": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+      "id": "c803dae2-fbcc-4867-8e20-3c61e8200203",
       "name": "Mangrove populations studied genetically",
       "type": "geojson",
       "visible": true,
@@ -1307,7 +1307,7 @@
       "source": {
         "type": "geojson"
       },
-      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[52.72,24.12]},"properties":{"name":"Al Ruwais population","label":"Al Ruwais","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[54.6,24.6]},"properties":{"name":"Ras Ghurab population","label":"Ras Ghurab","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.66,25.56]},"properties":{"name":"Umm Al Quwain population","label":"Umm Al Quwain \u00b7 Ras Al Khaimah","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.96,25.77]},"properties":{"name":"Ras Al Khaimah population","label":"","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.365,24.99]},"properties":{"name":"Kalba population","label":"Kalba \u00b7 most diverse","what":"East-coast population, outside the Gulf (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
+      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[52.72,24.12]},"properties":{"name":"Al Ruwais population","label":"Al Ruwais","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[54.6,24.6]},"properties":{"name":"Ras Ghurab population","label":"Ras Ghurab","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.66,25.56]},"properties":{"name":"Umm Al Quwain population","label":"Umm Al Quwain","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[55.96,25.77]},"properties":{"name":"Ras Al Khaimah population","label":"","what":"Sampled population (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[56.3625,24.998]},"properties":{"name":"Kalba population","label":"Kalba \u00b7 most diverse","what":"East-coast population, outside the Gulf (Fig. 7.B1.1).","location":"approximate, read from Fig. 7.B1.1","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
       "popup": {
         "titleField": "name",
         "showFeatureId": false,
@@ -1329,7 +1329,7 @@
       }
     },
     {
-      "id": "70318d72-7037-4c8d-aa98-86346f66b1de",
+      "id": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
       "name": "Khor Al Beida",
       "type": "geojson",
       "visible": true,
@@ -1495,7 +1495,7 @@
       }
     },
     {
-      "id": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+      "id": "88e852dd-6652-4de3-8653-862d5e798d0c",
       "name": "Khor Kalba",
       "type": "geojson",
       "visible": true,
@@ -1639,7 +1639,7 @@
       "source": {
         "type": "geojson"
       },
-      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[56.365,24.99]},"properties":{"name":"Khor Kalba","label":"Khor Kalba","what":"Giant mudcreeper, Kalba white-collared kingfisher, Sykes's warbler.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
+      "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[56.3625,24.998]},"properties":{"name":"Khor Kalba","label":"Khor Kalba","what":"Giant mudcreeper, Kalba white-collared kingfisher, Sykes's warbler.","location":"approximate location","source":"Friis, G. & Killilea, M.E. (2024) Mangrove Ecosystems of the United Arab Emirates. Ch. 7 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]},
       "popup": {
         "titleField": "name",
         "showFeatureId": false,
@@ -1661,7 +1661,7 @@
       }
     },
     {
-      "id": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+      "id": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
       "name": "Bird sites",
       "type": "geojson",
       "visible": true,
@@ -1827,7 +1827,7 @@
       }
     },
     {
-      "id": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+      "id": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
       "name": "Archaeological sites",
       "type": "geojson",
       "visible": true,
@@ -1993,7 +1993,7 @@
       }
     },
     {
-      "id": "f100070e-dab7-4340-b935-6b628ae77e3b",
+      "id": "83ef105d-c349-4a27-96fc-3aee0d33c406",
       "name": "Mangrove parks and planting",
       "type": "geojson",
       "visible": true,
@@ -2159,7 +2159,7 @@
       }
     },
     {
-      "id": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+      "id": "a92f7792-e22e-4570-944a-5f1b657b40f1",
       "name": "Dubai's coastline",
       "type": "geojson",
       "visible": true,
@@ -2325,7 +2325,7 @@
       }
     },
     {
-      "id": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+      "id": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
       "name": "Sea-level rise",
       "type": "geojson",
       "visible": true,
@@ -2506,7 +2506,7 @@
     "endSlide": "global",
     "chapters": [
       {
-        "id": "2f94b137-251a-4db9-9c61-9d13ca17072e",
+        "id": "76521d66-e27f-4893-9696-5ef518fa3ac4",
         "title": "Forests between the tides",
         "description": "<p><b>Mangroves</b> are salt-tolerant trees and shrubs that grow between high and low tide on tropical and subtropical coasts: a harsh place of floods and drying, little oxygen in the mud, salty water and great heat. They act as <b>ecosystem engineers</b>, holding the mud together and creating homes for many other living things.</p><br><p>Around the world there are about <b>70</b> mangrove species from up to 20 plant families. They didn't evolve from one ancestor: the mangrove way of life evolved at least <b>16 times</b>. Only one species grows naturally in the UAE, the <b>gray mangrove</b>, <i>Avicennia marina</i>, named after the scholar Ibn S\u012bn\u0101 (Avicenna) and known locally as '<b>Al Qurum</b>'.</p><br><p><small>Photo: Vidhyaa Chandramohan, Fig. 7.2a in Friis &amp; Killilea (2024), CC BY 4.0. A line of mangroves fringing mudflats at low tide, Ras Al Khaimah.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-02a.jpg",
@@ -2526,92 +2526,92 @@
         "durationSeconds": 54,
         "onChapterEnter": [
           {
-            "id": "55486c10-771e-421c-9201-726edf8bbf97",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "a939dc6d-980c-4e09-96f4-2407395a5aef",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "2e7303ee-53a2-4a16-aa0c-4ffee632c710",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "36e5281a-0c65-4a79-a255-e44c484c60ac",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "d4599bb5-1f0b-414d-abeb-83853ec706a7",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "e5434e5a-0fb9-4495-95af-e18d0a95f6e7",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "4a1d868c-f674-4597-94a0-7a1f9d10efc3",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "5fa12383-9b79-4232-aac7-c69df3d1399c",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "04c39b9e-afa2-447f-a0ce-8f751b0ecee6",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "28a80709-87e5-46ff-82b1-4d4bf713da9f",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5fe6e702-7e3a-4312-896c-96fb95e81cd2",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "66f3c6f5-be06-4185-9eba-a6e20cfe12b4",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "aceebf88-1ab9-4e6a-ad41-dcdae99e8af3",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "68e24801-e974-4434-9a22-7450886fd864",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e6a0fe93-18f9-46f1-950e-0eda65f84a11",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "ae95c68d-813c-4ecd-ade4-5602fb177c5b",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ff2a5bf8-6adf-45fe-b35d-9e8443f03482",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "f51a5435-ff72-4f28-bca6-5d28704d929d",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bd5c81f0-3500-4369-88a6-dc468b0c8556",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "2f8c6af4-3a74-45be-974b-2e3e8284cdf1",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b14843cc-0667-480f-a5f7-276946e3afc3",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "8ebc7ac1-9093-48e4-aeea-7008c74cfe8e",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b4ba47ed-c9af-440a-885a-cb450ec90b50",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "d82a7ecc-9557-4461-9686-116d6199d52c",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d4993001-bfef-43d2-9b09-86931fa83726",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "781365bd-5932-43d4-acd0-3171c5b5f8ad",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "24a96d71-99a2-4fb4-8fa7-233ee5765e84",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "36441b23-623c-4dda-84b5-df60ac1dd941",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4ae8eeec-9ee6-4c05-b382-0f861d7dc0ec",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "646dd7a3-0f4e-46d7-8571-97e7c0c95bac",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -2619,7 +2619,7 @@
         "onChapterExit": []
       },
       {
-        "id": "e81d5a96-f014-4e5b-89d4-bc39abfb46f6",
+        "id": "2c88f5f4-d4ec-421f-9eb4-469a864082be",
         "title": "At the edge of the range",
         "description": "<p>Mangroves can survive air as cold as 5 \u00b0C but not frost, and they rarely grow where average daily sea temperatures fall below 20 \u00b0C. The gray mangrove has the widest range of any mangrove, across the whole Indian Ocean and into the West Pacific as far as <b>Japan</b> and <b>New Zealand</b>.</p><br><p>Arabia is one of the <b>northernmost edges</b> of that range, and one of its most stressful places: extreme heat, dryness and often extreme salinity, all of which limit how mangroves grow.</p>",
         "alignment": "left",
@@ -2638,92 +2638,92 @@
         "durationSeconds": 32,
         "onChapterEnter": [
           {
-            "id": "868d49be-fd02-4cf2-b14b-551ac857f240",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "c6ac3d9a-6dbe-441f-934b-e1de2d21eae1",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "403daec5-cb9b-4909-822f-b811bbbb73f8",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "13cec51b-f54d-4f7f-82f9-3b5aeb934f11",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "0554065b-dae7-4249-ad2f-fec826c36182",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "9800a399-688a-4e9c-a4cf-c65fe8bbee56",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "8bb3e25c-5fd3-45af-abf0-02ce7089a39a",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "f1c7f519-8324-4ec4-9ece-ec85da58dd0e",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1925a28f-5268-4159-804b-42f16b9a524a",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "04068da7-9733-4095-baa8-a80e0b348a2e",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1d7a0b13-430b-4ded-96e7-cb8b5ce153b1",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "6a53c863-9a23-4738-946f-0cc2383fae50",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9369f333-1bfd-4fe1-927e-4c5b4764dc95",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "f31f1199-b841-44f0-a784-f561c6d279a1",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "70ae1d30-460f-4c94-885b-7f2c8dc48c37",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "8f552bb8-05cd-4e04-a533-f7eabe009db8",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bec0e002-1a78-4da7-8868-5dd8138d2612",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "c957d694-e4a8-4152-a184-487895f7bf5e",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6370cefa-476c-4465-9aeb-eb02ba3efa40",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "c9684f88-bd70-4dcb-8e88-bce36ad70e15",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bd02c4e1-6dba-4704-ab16-f01670d2776d",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "99a9736f-cd71-40aa-a8fa-d57ba38154f8",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "65108746-685c-4089-b36f-f756c867b549",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "ff37525d-c829-4e1a-8079-6a75b8b456e7",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "136019a3-bcb9-458c-b0ff-491c1f227098",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "5e17974d-ecd5-48c6-9321-c7b82f620868",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "de346de1-edaa-4fa8-80e1-9e9ce2acd41c",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "980b895d-b730-4f3a-8aa0-9cca2bc55f8f",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7f3e97fb-46d4-400d-88c0-13b7d69363f0",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "6b0330e3-4abf-40de-bf52-231a9760fa51",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -2731,7 +2731,7 @@
         "onChapterExit": []
       },
       {
-        "id": "cfb37ee3-b7b1-4ee1-8b95-3806bbe36620",
+        "id": "7a2f562a-3ae5-4163-8e85-998a1fc6307b",
         "title": "156 km\u00b2 of evergreen forest",
         "description": "<p>Mangroves are the UAE's <b>only evergreen forests</b>, covering about <b>156 km\u00b2</b> of coast (green on the map). About half grow in sheltered <b>lagoons</b>; the rest form narrow bands along bays, islands and tidal creeks, from near <b>Al Ruwais</b> in the west, along the Abu Dhabi coast, to <b>Umm Al Quwain</b> and <b>Ras Al Khaimah</b> in the north.</p><br><p>Dubai's only stand is the planted one at <b>Ras Al Khor</b>. On the east coast, the only mangrove forest is at <b>Khor Kalba</b>, near the border with Oman.</p><br><p><small>Map: Fig. 7.1 in Friis &amp; Killilea (2024), CC BY 4.0, mapped from Landsat imagery 2020\u20132022 (basemap: Esri World Imagery). Green: mangroves from the chapter's map (Fig. 7.1), fitted to the globe; positions approximate.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-01.jpg",
@@ -2751,92 +2751,92 @@
         "durationSeconds": 47,
         "onChapterEnter": [
           {
-            "id": "f9a81cd8-16ee-4617-9271-7cbd4710bbdf",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "34f1a054-bc49-4203-b1fd-1beda00d25cb",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "dc26bd50-ef33-4d28-a448-187db9fe58bb",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "785e6965-340f-4f0e-b3bf-6741b8fb8e57",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "98505499-9364-4261-a145-00159a1bfe79",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "1063e29b-a785-419d-bac4-539d54aa38dd",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "477b88d9-534c-4b75-9d06-2dd1e280d99f",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "9c011059-baa2-43f6-92df-9f77ece837fc",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4e1905ed-b1b0-40df-951e-06847a27f50d",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "898aa701-8e5c-4080-adb6-7264dcdcdda7",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "d594ee2b-448f-4e90-85a7-bfbdf4dc4fc0",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "87ace9fb-2fcd-45f9-b35f-975e7a6d9927",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9018a8f8-74b9-4826-b5e0-7924dbbeea2e",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "cd03e9bd-ef72-4a90-8454-1366e6462e41",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "47f01bec-861c-4029-84af-2b13a02e12f1",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "e6e3ec26-1a45-4629-900f-c8e004e07a30",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8196d81e-3abd-4c6e-8416-a47cb97bf464",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "d917ed19-5a5c-4de6-abe1-3200ca643ebd",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0eb6bc98-6736-4fa9-97cb-857eb794ba40",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "4058f60d-3101-4308-a75b-90a0c64d1f7b",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "61f04625-f670-4682-b957-021965d0aade",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "9cfc35e1-c479-4d03-8d3a-f9e7abe7ed1d",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "000cab52-9cef-4f05-add0-1862d8ed1cc0",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "cd49faf7-b370-431b-8224-b8ef7f250fa4",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "50607562-3219-4106-8888-13b3f35fcc5a",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "b7b38b96-a577-4550-b08a-a961f9fa31aa",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e0c6d3d5-586e-4308-b66f-7d51cd206b79",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "beb0b3ba-3960-4234-b8bc-e0059d886f00",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c2941516-d62f-4b22-bd94-45012ae5616f",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "177a45bb-9f45-445b-841d-fa8f7ecc65db",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -2844,7 +2844,7 @@
         "onChapterExit": []
       },
       {
-        "id": "77795c51-13c8-4283-a333-ac129b51c187",
+        "id": "a04c40d2-064b-4e54-9ec4-88d2c3e85b0e",
         "title": "Heat, cold and dry air",
         "description": "<p>Three things limit where mangroves grow here: huge swings in <b>temperature</b>, very <b>salty</b> seawater, and <b>poor soils</b>. Rain is under 150 mm a year almost everywhere. With few clouds, summer ground temperatures can pass 50 \u00b0C, while winter nights fall below 8 \u00b0C.</p><br><p>Loggers on ten mangrove trees on <b>Ras Ghurab Island</b>, Abu Dhabi, recorded temperatures from <b>8 to 45 \u00b0C</b> over two years. The yearly range was 37 \u00b0C in the canopy, 30 \u00b0C at ground level and 25 \u00b0C about 15 cm underground (graph).</p><br><p><small>Graph: Fig. 7.3 in Friis &amp; Killilea (2024), CC BY 4.0 (G. Friis, unpublished data).</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-03.jpg",
@@ -2864,92 +2864,92 @@
         "durationSeconds": 40,
         "onChapterEnter": [
           {
-            "id": "1a86e52b-d6fa-4f88-993e-0e5df559e8b5",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "9ebabfa4-02f9-489b-a73e-8ab660648399",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "9a69ff32-5700-4129-a341-5ff0093a6656",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "480eec5f-8fce-4e80-b757-72651e8ca109",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c08eed2f-349c-41ed-a888-704b3b4421d6",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "8b55b4fd-d7f6-45d6-a1d3-5797fd36edcb",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "46a42963-4920-4c68-a4c2-4fc5a5d0aa65",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "a3bd865d-d9a5-4ad6-8fea-be2b65a4b4fe",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f2fbc39d-bf3c-4d37-ac4a-b10989eac0bf",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "cf960cb8-8863-4207-96ae-2b9820eac2df",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9bd3158d-bf3a-45fe-9a16-2b32ac605c7a",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "4ebb523f-ba13-46c4-ad16-67175393328b",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "33bab599-53b4-46cf-a23a-7fd31bed661f",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "af23fca2-6cae-4f3e-b65a-d2b92b36090a",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c7db9c19-713f-4213-acc0-d3b1c41d1736",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "5dba9552-ea34-4ea6-ab93-e2cb882e9a0a",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "750b0ee9-ca82-443e-b56c-33ae3253eeaa",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "af24f610-bf45-47e0-a937-2ce4b20fe2e6",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1995455d-8463-46ba-bdd4-113477763a67",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "afe7b1f2-7d71-4f00-9cf1-16f18f6c7bdd",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "61628b50-8a7a-4257-8e1f-1855530be9f2",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "d288762e-c6e8-4e74-b357-c40a006fcc29",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "98d37d52-d9ba-4e65-962e-f6b6578a784b",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "479909f8-c16c-4e5a-a832-84072db8c521",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fb92755f-238f-462d-bf18-0a2cfcbf0329",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "25874155-5e50-428b-83fa-7f87a3e86813",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "eb6c9a04-21fa-4286-acd1-33e6ee07f7a4",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "5b98d520-e492-4d55-983e-05a7688c44cf",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f45334d4-5e42-4ce6-be21-478311a449a7",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "bffe5238-389b-4457-86e5-10f5d39d3082",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -2957,7 +2957,7 @@
         "onChapterExit": []
       },
       {
-        "id": "3e688179-d2a9-4747-983b-35e4c7243b94",
+        "id": "1e0f1856-fbb7-47f1-a8bb-0456f14efa8c",
         "title": "Salty water, dwarf trees",
         "description": "<p>Mangroves generally grow where salt stays below about <b>45\u201350 ppm</b>. In UAE stands such as <b>Al Dabbiya</b>, <b>Khor Al Khuwair</b> and <b>Umm Al Quwain</b>, salinity has reached <b>65\u201370 ppm</b>. That is why UAE gray mangroves are stunted 'dwarfs', rarely over <b>5\u20137 m</b> tall, when they can reach 14 m in the tropics.</p><br><p>Only <b>Khor Kalba</b>, on the Sea of Oman, partly escapes: normal ocean salinity and summers cooled by monsoon upwelling. Mangroves here also need the right ground: fine sand with a little silt and clay, never rock or pure beach sand, and the soils are short of nitrogen, phosphorus and iron.</p>",
         "alignment": "left",
@@ -2976,92 +2976,92 @@
         "durationSeconds": 41,
         "onChapterEnter": [
           {
-            "id": "dacbd9f5-cfff-42cd-884b-835447055ff0",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "20670274-6a71-450b-aacd-54f07bcc9fa0",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "1ba675ce-c82b-4c8d-a599-33e85a5dfecd",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "624d2a0e-c779-4fb1-a7ed-22dffc784023",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "4ff2d72e-3d4a-4c12-ac21-945e3d5d8a04",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "f6aef2ff-1c30-4838-a42f-3315bc1b51ac",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "01958bc1-7b4a-4045-92f9-e5755bc5815d",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "a0b38f3d-d747-4858-9788-51047c203b15",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8f999d1d-cbde-49d8-ae95-b629e2ef102d",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "c30711cb-81ca-486e-bb8e-8e20974225ea",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4f1f6c2e-4260-4cfc-b475-1b0c63cc7a43",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "aa606835-7952-44b0-90df-22d79c0116ca",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5388fbcd-d7cc-44a7-8d03-137ea06f7bc1",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "7c5e7555-ec8e-4751-9800-ec221c11a2a4",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "db8abc82-0d13-4ec8-b2f7-6a71a57416d4",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "11fed628-dfd2-4a8d-b007-3aac26179483",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a6b0b61c-a886-4227-a5f2-e8b64b96341e",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "0a6f87e2-1415-4ba7-a7a6-4a6350eefa82",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d4ab581a-1762-4f56-bbd3-3062036fc4f1",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "102c1e78-7b6f-42ef-8ea2-2cd801cd050b",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0f57a3e8-b754-475e-87fe-6c115690f282",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "95511abb-cafb-4b33-b3e0-c6b4004895b2",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "812647a2-f754-4052-9c64-3f076c92af63",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "b9f057c4-6fd1-4243-8083-0288200e6707",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "326dac23-09e3-4122-8409-ed307ec9afa3",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "a83ab900-b754-4d3e-a167-314a9e67262f",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f325b44d-ebf5-4f2b-8e55-51711f3c02d7",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "762f11f9-fbd5-4057-9780-f33b8c37c4a0",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7b43e4ad-9e19-45a3-bec5-a0fe96fab30d",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "e73cbc78-2b2f-4a00-8193-6fd6ad7902f3",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3069,7 +3069,7 @@
         "onChapterExit": []
       },
       {
-        "id": "58da4bdb-6a3d-4d20-8540-6ded497230ea",
+        "id": "486976a4-b99c-44a1-96c7-e0edaf1513d8",
         "title": "How a mangrove survives",
         "description": "<p>Gray mangroves pump out salt through special <b>glands</b> under their leaves. Pencil-like roots about <b>20 cm</b> tall, called <b>pneumatophores</b>, stick up out of the mud so the roots can breathe in airless soil (photo). Shallow roots spread several metres sideways, holding the ground together, and the floating seeds can stay dormant for up to a year until they find a good spot.</p><br><p>Gulf mangroves also seem to have their own local adaptations, such as thicker waxy coatings on their leaves against water loss, and genetic changes for coping with drought, heat and salt.</p><br><p><small>Photo: Vidhyaa Chandramohan, Fig. 7.2b in Friis &amp; Killilea (2024), CC BY 4.0. Mangroves along an inland tidal creek, Ras Al Khaimah, with pneumatophores in the mud.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-02b.jpg",
@@ -3089,92 +3089,92 @@
         "durationSeconds": 47,
         "onChapterEnter": [
           {
-            "id": "469efca5-4878-4bdd-bf7c-640d769d7a64",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "44285082-e516-4083-b369-344897f9ca2e",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "9987925a-a976-4f5b-9cb5-6273e7bac39b",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "34c85b85-6fba-44b1-858b-923cf11feccb",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e050202d-543d-4397-9fe7-cd16e5518e4c",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "3e41ee93-91dc-4e96-8af5-9c222da63880",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "469b26e0-7223-4257-b67c-d56fadb9901b",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "8b5a4838-4599-4cf7-82bb-6bbd2eeb6343",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6caa5400-f5d6-4255-abc2-b090f41d6f01",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "3214a1e2-e907-48c3-a476-29aa8e599119",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "73a6aff2-8e9d-4e56-b0df-da5980d1f9bb",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "5ee0340c-116e-4dc6-80c0-d4845027a2e7",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "98062941-d9d7-476a-8897-6482bba82630",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "22b226ed-0c62-488c-b4dc-2e5feb1c9c1f",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "41c70c03-3ea2-4a37-bddf-aa465b459285",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "4828c8d4-d82b-4552-b0ab-df7049d41cfe",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "62f44057-2260-4b15-b2bb-3da0fa27be49",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "da51f17d-5a6c-4474-a242-c6f3f7c36f8d",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dcf0cf60-8628-4086-8cad-e8b4dd6ec541",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "2fc1f27c-7dff-4e14-911c-932b8383b401",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a2edf30b-8c08-4b9a-aade-239b011755fd",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "2e663d24-5a04-49c8-9f51-8c3128cd8014",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "208dd498-55f9-417f-b09e-20f45c8775b7",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "9067798b-f23a-44a7-9fa1-0c8d251258f7",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "53e8efc9-712a-49b6-80a5-2a287e79ecac",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "eb25ddb6-314b-4e88-a688-c1d714dda1c5",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1dd0cb19-586b-442f-8873-1e6c7076f053",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "e71935fc-23a4-4e8b-b3fb-d31aebbb90e3",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4b51374c-b89a-4b45-99c3-9e58f972d2d6",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "ddcea076-53fd-4764-b954-c45d185439af",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3182,7 +3182,7 @@
         "onChapterExit": []
       },
       {
-        "id": "e7bba88d-f38b-4ef6-b93d-1459ecd0b37d",
+        "id": "c5f0e29e-17c6-4b8d-bc7e-ed757e725cc4",
         "title": "Older than the Gulf",
         "description": "<p>The Gulf is very young. It drained completely in the last ice age, began to refill about <b>12,500 years ago</b> and reached today's shores only about <b>6,000 years ago</b> (map). So scientists assumed Gulf mangroves had arrived since then.</p><br><p>Genetics tells a different story. Gulf and east-coast mangroves are clearly different, and they started to split about <b>32,000 years ago</b>, before the ice age peak. Gulf mangroves are <b>older than the Gulf itself</b>: they seem to have survived in leftover coastal swamps, never seen before for any sea life in the region. East-coast trees have more genetic diversity; Gulf populations show signs of expanding as the sea returned.</p><br><p><small>Figure: Fig. 7.B1.1 in Friis &amp; Killilea (2024), CC BY 4.0 (G. Friis, unpublished data). Flooding map: Fig. 4.2 of Chapter 4.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-B1.jpg",
@@ -3202,92 +3202,92 @@
         "durationSeconds": 51,
         "onChapterEnter": [
           {
-            "id": "0a05261e-58fa-4ca8-a104-e1cf313677ae",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "e5290a38-4166-4a72-a9e7-845406efcc5c",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "7d33bdf9-90f8-40a3-89d3-15ebfc84c4a0",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "3bb58ffd-45f4-49ae-9c92-fd31b7c0b277",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "7476b93b-ba27-446f-a099-5b8c44f887e9",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "1be29602-76dc-465f-a0f7-1c014e42e37d",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "50bba159-e61a-4ea1-9456-c4bd3d8fe4f9",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "fb7a5e9a-d3bf-4ec2-b110-370f714ec0db",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0.8,
             "duration": 1400
           },
           {
-            "id": "6c68f3df-1674-4f91-b7b4-c317228de14b",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "31f6620b-4a8b-48b0-b7f0-13d1be65672b",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "367a7fee-fb7e-429f-8d6f-b7e999a1c09c",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "77676512-dee0-405f-a1d5-198ace0aebfb",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ea5f7a75-9835-4086-8966-f2cbd4796d69",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "aef34901-4231-44f6-8372-398fe9061ce2",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "332e60c6-5f4b-41db-9722-16acd5034ea7",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "6f45deda-8a62-4a0a-99ab-4f75e6b8e56d",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "4128c546-ce7d-47e7-bf90-ae67b87ab9e8",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "ad558d6b-d01e-442b-b7f9-2ce550af2a72",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d28016af-8d87-45cb-8205-46a2a10f5351",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "54e7f7da-de6d-4c34-adb6-0d46713d09c0",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8d1ca08f-6e53-4ded-8297-6239db70e9e8",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "70d6913d-d47b-4da7-af9a-e40e25fedb58",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "de66189d-7e2d-42af-a807-fc5e82a85451",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "87075002-5a57-4efb-8f02-6312a22403c6",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "af57148a-72a0-4bd0-b492-99aba40b5387",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "00ec26f8-e76f-478a-bedf-8eaf0caa15b3",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8c84fbbc-def8-4e40-98c8-92de05cac04d",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "2d74bd69-41a8-4cb4-acd6-a90b36ff4f86",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cc4bea21-4de2-4eaf-b717-c8a8a7619e1e",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "e9785db4-2ef3-49f8-987c-6c9fafa68bfc",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3295,7 +3295,7 @@
         "onChapterExit": []
       },
       {
-        "id": "644dece2-116c-4455-8aa7-497c7ebe68b2",
+        "id": "65f12761-947f-4707-a411-187e3df70ee2",
         "title": "Engineers of the shore",
         "description": "<p>Mangrove roots give hard surfaces to cling to in soft mud, and fallen leaves feed <b>food webs</b> built on decaying plant matter. Mangroves offer shelter, nurseries, feeding grounds and nesting sites to life on land and sea. Fish surveys in Abu Dhabi, Umm Al Quwain and Ras Al Khaimah found the <b>Arabian toothcarp</b> and <b>common silver-biddy</b>, with many young fish of valuable species, gobies and blennies.</p><br><p>For such a harsh place, UAE mangroves are surprisingly productive: up to <b>110 tonnes</b> of living plant matter per hectare in dense stands, dropping 5.1\u20138.5 tonnes of leaves per hectare a year. Much is still unknown, even which insects pollinate them here.</p><br><p><small>Photo: Vidhyaa Chandramohan, Fig. 7.4c in Friis &amp; Killilea (2024), CC BY 4.0. Barnacles on a dead mangrove branch, Eastern Mangroves Park.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-04c.jpg",
@@ -3315,92 +3315,92 @@
         "durationSeconds": 50,
         "onChapterEnter": [
           {
-            "id": "2b10126e-06f5-4970-a6f5-654c0186fcb2",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "e5c890bb-693d-4091-a3e9-99dbf946f40c",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "827d2d81-2890-4141-b68f-81fb42fe0119",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "1cda8172-785b-4002-be52-1acdc552a0c9",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d1a1785c-c374-4ed0-9174-6c4718628d68",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "8bfa7bb6-6c18-4cba-81a7-393d873c77fd",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4e1d8915-15bd-439e-94b0-7a466d47c16e",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "37eae3a9-3209-4030-a213-db82dda3f9d1",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3b17daeb-4775-44f1-877d-642475913c7c",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "964cfc04-8b1b-48c1-8faf-b1ce4b31dba0",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "1778baa8-91c3-4f79-8d45-5218160fd224",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "20e92fc3-dc89-49b8-9de0-214c108fac15",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b8f0810c-1ea5-4d98-9f83-61b8d9a043ed",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "e70b6b85-3887-48a6-b9c1-03290e80db56",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "64f8b2a6-26b7-4b55-bbd8-6b0b4ffc4ff9",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "d40d4e7d-157d-4878-b1eb-c5d17698541c",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1d5bceef-d7d1-475e-8a6d-5c338e12f6fd",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "d05d78b0-f40b-47cd-9ced-b3a06cc395f5",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "40bd66d7-0e03-4589-95dd-68f78e5e660d",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "5e7ac958-ee07-4105-a1a9-09b1bee58f86",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2b30a6bc-9ce8-47d9-bc39-8d3c72232676",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "9491ad7b-9980-422b-9795-77ae3f55cf56",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7542afb0-9bc8-4857-bb0b-8b9e74dab296",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "9e7e50ba-fc03-4e7e-aa30-297d319a60ae",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6902bfb5-3036-4d0b-8525-827c42ffb927",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "8b1ef9bd-8ef6-43a7-b64e-f7242133eefc",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1f80b8d7-8d6e-41ea-9aa3-6e4bb3790bc5",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "1c5b8d23-8b1e-4c49-a42c-65e3cfac8a27",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bd91e45a-9307-4328-800c-fedde73dc46c",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "697ce25e-bdb7-4463-a4fe-8876efb814ce",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3408,7 +3408,7 @@
         "onChapterExit": []
       },
       {
-        "id": "22ab6d84-fef1-41e0-b084-02ccc280b42e",
+        "id": "776035fa-8f1a-406c-aaa8-f360a2ca4897",
         "title": "Crabs: the mud movers",
         "description": "<p><b>Crabs</b> dominate the animal life of Gulf mudflats and mangroves. By digging burrows, shredding leaves and changing the mud's microbes, they recycle nutrients and shape the forest itself. Along the Gulf coast, most belong to two families, with 16 and 4 species; the commonest are <b>Metopograpsus messor</b> and <b>Ilyograpsus paludicola</b> (photo).</p><br><p>Crab diversity seems higher in the north-east, because <b>fiddler crabs</b> are missing from the southern and western Gulf. At <b>Khor Kalba</b>, surveys found two more species absent from the Gulf: <b>Clibanarius longitarsus</b> and <b>Perisesarma guttatum</b>.</p><br><p><small>Photo: Vidhyaa Chandramohan, Fig. 7.4a in Friis &amp; Killilea (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-04a.jpg",
@@ -3428,92 +3428,92 @@
         "durationSeconds": 39,
         "onChapterEnter": [
           {
-            "id": "5e75206b-079c-4502-868a-5cf9d50ec8ad",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "198a545e-82b3-450b-8cfb-05be06b32a85",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "e59c3615-25ff-4697-ac63-11c2a499a8d5",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "9d66ca1f-2624-4fd3-ab23-3f64ef618719",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d84e51ee-d3b4-4432-9c3f-644cbd2c820c",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "db7ca84e-7fca-49c0-b2f1-93ae00c52f0e",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "89ad9416-08c4-417f-a76a-f895ce7f39fb",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "31713d2e-e9c1-46f9-b761-f64c0dc4308d",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e2536248-6ea3-496b-9ea3-2249015e91ba",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "d335840b-2e7d-450d-b416-45c03f58a164",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "29d8d2b4-29af-406e-9ae5-1c9564f210a7",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "0550fe77-a994-418d-95b4-b94f5cd91fef",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "91e01139-c9b0-4c4d-88e3-a2d0f0b107eb",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "a3f66472-fce0-46b1-b86a-9c30935c5828",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1bf84ce7-cb7c-4de4-aaaf-fa4ef2adb440",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "c1352f20-16f6-4831-922b-0961fa2e1fd3",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "de33efd8-8967-4894-aeec-bdd9a1cb5cf4",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "c35be007-ae33-4faf-b744-89717a3c3245",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "59ee76de-8817-4661-a15b-4ba66739644a",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "c9740013-9df0-4adc-819c-9f4d7ade4c82",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d75d3a2f-664d-4e9e-a19b-d4064ca038f0",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "efc1a5c1-3edb-4dee-811d-1a1ed39c1ff0",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "455448aa-c7b8-48b7-8566-4d3214ed947f",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "ab7becd7-48ba-4171-a7f6-4375f93202c7",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c4d1ff24-90d9-45c3-8740-74284689a760",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "82482110-f498-4753-b2b4-b8b26e38e745",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "36e80b6b-9852-4dff-acee-8bd8ce5f1043",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "30834bc3-4ed8-4fce-badc-d02a75f5e495",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2cd6ef99-6a20-4a7e-a420-c77cee4e69d9",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "16c466b8-b085-4150-8df5-fde84bae92ab",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3521,7 +3521,7 @@
         "onChapterExit": []
       },
       {
-        "id": "26f3eb73-1c10-4f58-9d2d-5349461dc742",
+        "id": "048970b1-463e-4a6a-a6b1-cc6397f19e3a",
         "title": "Snails, oysters and a lost giant",
         "description": "<p>Shellfish live in the mud too: hooded oysters, Venus clams, crown turban snails, mud snails and barnacles on the pneumatophores. Their spread depends only partly on the trees.</p><br><p>The <b>giant mudcreeper</b> (<i>Terebralia palustris</i>, photo) is now found in the UAE only at <b>Khor Kalba</b>. It was once common on the west coast too, and an important food for people: its shells fill prehistoric middens. Habitat destruction and other pressures probably drove it <b>extinct in the southern Gulf</b>.</p><br><p><small>Photo: Fig. 7.4d in Friis &amp; Killilea (2024), from Fig. 7.2 in Lieb et al. (2010), CC BY 2.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-04d.jpg",
@@ -3529,8 +3529,8 @@
         "hidden": false,
         "location": {
           "center": [
-            56.3444,
-            24.9792
+            56.3419,
+            24.9872
           ],
           "zoom": 12.6,
           "pitch": 45,
@@ -3541,92 +3541,92 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "dfaa323b-c522-4c65-b338-618a33e50633",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "00c3db01-3642-4963-817a-1aba2e143d9a",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "eb4eed33-330c-407d-8cbd-21ff31bb2b97",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "6ae94acb-9903-4067-ad45-6638b79680a9",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "06586693-1b24-4745-a79f-1729cec195e3",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "a5a4375a-066e-4c57-9473-66ee8d7490d4",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "53d5aa04-083a-4f50-80fd-8c3f2e790948",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "abf7bd1f-5350-4f40-958d-de0589e373b4",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8522da15-ca20-4492-81ea-fb078cb0f6c6",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "5642ba6c-06c2-4efa-9a59-0c1630f15424",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d242bf51-939a-4001-9a3c-2b3f0946a54a",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "8cc5d24d-0376-4e67-8b45-f3df847e2874",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "214a449f-04bb-4771-8ace-4eb540b41df4",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "55363202-592c-4f83-b21e-3c296a4298e9",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e9df302f-faac-4ce9-921f-876ad5acd449",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "7bf0ee97-ee2f-42fe-af08-18ee3c268a2b",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "33c37d6f-7e21-4151-a43c-fbb30ee36513",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "aa0bea60-7a49-4fb0-b374-fd89881122bd",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fcdd1ac4-78e4-424f-ab87-73113b397059",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "613cefa8-7c8a-46bb-b036-d7aa1a88e18c",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "d2038d1e-b8f2-4eb2-a9a1-febe0236b3cc",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "2f94f1b1-4a6f-4941-91f2-7807eae306f8",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "867ca76e-1184-471e-8ece-ad7c698cea96",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "c51dbae3-39bd-4d75-a919-8f3c53e172f7",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9ac248d8-907a-4516-aec9-f15a8c21e46e",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "3f0b515c-9149-400e-9431-d9d1bf3b592f",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fc4c1d5b-4e97-4ff3-9053-e64d2e8cb45e",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "a29cdb97-0cf2-408a-9666-9fae0549f2c7",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "60db92bd-f7b5-425c-96bb-0fd31ac6ac2c",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "81b7cf5e-436d-45b4-9d88-1b567f06b9d8",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3634,7 +3634,7 @@
         "onChapterExit": []
       },
       {
-        "id": "2c03c593-3686-43c7-8cad-73a010da3649",
+        "id": "5b4882de-f06b-45b3-8026-38e4f9217849",
         "title": "Herons and the Kalba kingfisher",
         "description": "<p>Two resident herons rely heavily on mangroves for feeding and nesting: the <b>western reef heron</b> and the <b>striated heron</b>.</p><br><p>The mangroves and mudflats of <b>Khor Kalba</b> are vital to the <b>Kalba white-collared kingfisher</b> (photo), a subspecies that breeds <b>nowhere else in the world</b>. It nests in holes in mangrove trees and hunts crabs among the pneumatophores at low tide. Khor Kalba is also the only UAE home of <b>Sykes's warbler</b>.</p><br><p><small>Photo: Oscar Campbell, Fig. 7.5b in Friis &amp; Killilea (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-05b.jpg",
@@ -3642,8 +3642,8 @@
         "hidden": false,
         "location": {
           "center": [
-            56.3355,
-            24.9997
+            56.333,
+            25.0077
           ],
           "zoom": 12.2,
           "pitch": 50,
@@ -3654,92 +3654,92 @@
         "durationSeconds": 33,
         "onChapterEnter": [
           {
-            "id": "29791d41-5f4d-4b02-83f5-d578cda71ba4",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "30146fba-065b-4642-9bb0-7afb81811647",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "66a500a6-85d6-4fa5-a7c6-431198d5c930",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "df8c531a-d058-4eb1-aac2-3f54582bea3a",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "88e22550-d591-47eb-befd-bba25813e718",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "ffeefc42-2561-4cc0-a6f9-5296680902db",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "88b6aab1-258d-4db4-8ab1-f8569c8af92a",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "ee1f3f5e-c44c-491f-bdbc-4dcc3625b288",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f6d28cd5-3eda-4977-8815-ea5b03f06f98",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "8c18b20a-43bb-48f8-9af8-cc023539250f",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "65e4a7de-b087-45c1-977b-62ac92f05362",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "5a2271d3-495c-476b-8ffa-c9d3f158ca6d",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cfa37fbe-325b-48d7-aa00-e0c55c0f1e59",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "607e30f6-4962-4679-8234-1b4050c05fc2",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "04542818-594a-4a68-9a42-f50eaf8a5456",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "f91e83aa-bae4-42db-9476-ae9c0bbdaff4",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d8207186-3d9e-486e-a9ff-a23da4e02787",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "69eacace-4f14-4b0f-b729-f372b26b8408",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4b761161-003a-4f67-841e-fdf83bc1fa8b",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "45419e45-c998-4104-b854-dd1a423ae781",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "b0f2b8f7-2522-4fde-b7a1-ccabc0dfde46",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "15c63064-7cc3-4915-9966-4d9777539567",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6a3855aa-885d-4864-994a-f21811b445d6",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "7e87468f-d2c1-41eb-b83b-192cff2d464d",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f8c7e7d0-dbf2-4e32-9da0-7356e4eef9a7",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "7bcc9ddd-b69a-4fc8-ab59-a063a573a43c",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6b273673-6379-4204-834a-79b9d4806767",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "98db9c9f-b0b7-4551-8707-685ab9d76159",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a1e6e42a-0cbc-4e76-8b47-ffd01d214380",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "90b3d53f-e741-4586-91b3-6da8906612b7",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3747,7 +3747,7 @@
         "onChapterExit": []
       },
       {
-        "id": "bf39668d-0bd0-4fa1-a71d-81bd011885e5",
+        "id": "2b70ce41-e59b-4323-bfb1-71d61e341b27",
         "title": "Flamingos and eagles",
         "description": "<p>The <b>greater flamingo</b>, usually a winter visitor, began breeding in Abu Dhabi only about three decades ago. Since 2009 it has bred regularly at <b>Bul Syayeef</b>, a marine area of wide mudflats, mangroves and salt marshes (photo).</p><br><p>Winter brings the Western Marsh Harrier from Central Asia and the <b>Greater Spotted Eagle</b>, a species of global conservation concern; up to 20 are seen each winter at <b>Ras Al Khor</b> in Dubai. Western cattle egrets fly to the mangroves every night to roost, and the Purple Sunbird and doves use them too.</p><br><p><small>Photo: Oscar Campbell, Fig. 7.5c in Friis &amp; Killilea (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-05c.jpg",
@@ -3767,92 +3767,92 @@
         "durationSeconds": 41,
         "onChapterEnter": [
           {
-            "id": "2295cf71-d820-4f8a-a266-6b8f48598880",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "b3edb026-7cd8-401c-b079-263ecab15b0f",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "426f106b-bde2-42e9-93b3-ba079329de9b",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "bfe6750a-0261-4c17-ae1e-c757fdf852ae",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7bb3711c-041b-4a0d-8818-7a07a9a468ac",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "957adbe1-44f7-45df-b1ec-e6f5997c5e0b",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cd6f1c6b-7842-4e95-a878-6006dadebad6",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "9482e232-8850-4a5b-966a-27b574a982e9",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "48a7d0ea-759d-4ac5-bd0b-88d102de66b4",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "62350d95-4129-4292-949d-efb0ccfc74df",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ae8b7cbe-c6f5-414a-8b2a-d91f170a25d4",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "904dbf0c-9ade-48f6-a8fa-7d60e1baa89c",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4e6af812-cee8-4213-a540-cfeb56a3d26a",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "4d8078c3-6ca0-4ea2-8b94-83ece6ed0aad",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a8252020-63db-4054-bbdc-d1794ca0a87b",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "452d71c1-e3bc-4881-93ae-636b5a5a87ba",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d01d00b5-bc1d-4064-8925-026092069a51",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "5c9a4093-5d09-4490-ba06-8a55dcd62990",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5d94bf62-a432-497b-83f8-db7a9cca054c",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "2be69e8d-0aac-47a2-a29a-2e8b5139f600",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "40011c1d-4741-4017-88b6-a285de5baf09",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "29a01cc1-34ef-48bc-9a11-82ef9856cf0e",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "ccba1aa3-bab7-4785-a750-144ed9cfbc4d",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "bd93ec90-9ea2-4a88-a452-a03252f6ce48",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b77a7b3e-045e-4f45-8ca2-61f575e71f41",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "ed536281-ec44-44b5-839d-cc6a0c7ba49c",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2fb221d4-af01-42b7-9a8a-3cd35a5bd853",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "1d9d8044-c8a0-4e7b-826c-7d356bd8b6b1",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ce3ebbc1-d0a3-431b-900f-d82dd453cab7",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "7824efff-09eb-4f3f-a707-afd07b14311d",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3860,7 +3860,7 @@
         "onChapterExit": []
       },
       {
-        "id": "9b456a9e-601d-4412-badb-7bc211d0a891",
+        "id": "0898e89b-2e70-4eb1-a0e8-c1b495cdcc26",
         "title": "Plants of the mangrove",
         "description": "<p>Few other plants can live alongside the gray mangrove (flower, photo). The commonest is the shrub <b>Arthrocnemum macrostachyum</b>, along the landward edge of mangrove bands. The parasitic <b>desert hyacinth</b> (<i>Cistanche tubulosa</i>) is easy to spot when it flowers in March and April.</p><br><p><b>Salicornia europaea</b>, grown elsewhere for oilseed and fodder, grows with the mangroves at the edge of <b>Khor Al Beida</b> in Umm Al Quwain. In places, curtains of green filamentous <b>algae</b> hang from the pneumatophores.</p><br><p><small>Photo: Vidhyaa Chandramohan, Fig. 7.6a in Friis &amp; Killilea (2024), CC BY 4.0. Mangrove flowers, Ras Al Khaimah.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-06a.jpg",
@@ -3880,92 +3880,92 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "9e39b733-4a20-47b0-a96c-cd67b17bc224",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "7dd6132a-2bc9-4513-b7a2-a8717d6d7361",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "57af0ea7-64ca-4783-9d95-bb415113b781",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "8affd48b-ecb6-47c2-a258-1baa76fba56a",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "97e6ecdf-8f10-47c0-8f8f-929c591db992",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "b0650405-468e-4eda-8f79-2441e999a7e9",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d0197279-29b8-4856-a57b-4e3c33713bc6",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "216a4c18-0aa6-4980-9cc0-a4532ba842df",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f3ba78fc-ac83-4f08-b5ae-e42525fcef88",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "7e61af81-6af8-4221-a365-8a847808290c",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "122be28c-1cf9-42e7-be19-e80f0b9d5640",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "73a6843e-46f7-4759-9342-eb00d9aa6140",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e3b400d8-30d8-4b7e-973a-f4274ae8d241",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "1f592366-f7a8-4e2f-b901-77b7e8d4529e",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "44b59876-0bf3-4471-bc3a-09f22f3a902a",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "fd9111a8-f778-403e-9ea4-67204aac5e21",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a0d24119-614c-429b-89a8-a427c505fab1",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "74006335-91c9-4556-af5d-1d1a1e3516bf",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "e96e5c11-4c76-45e2-8ac0-61e4ca0be902",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "b4f90a80-8cff-4e0e-b2cc-8ebc6301ba20",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "703a957c-9c52-4f56-8cfb-dc1361405936",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "fdb5104b-6a68-4ad4-a320-3b1ea0fc6ee9",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8887e7b7-24d5-4e58-9156-73c22642c087",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "59e10b19-dd12-4dfd-b87c-bca1c16b704d",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b1f4352b-25f5-4b07-b8ec-8a1ca5589f7b",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "7862e9d1-4e44-427a-9229-a3baf5763d03",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "39cee6e3-8d10-4127-97f0-25722fb2f4ca",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "da1026a8-7b81-46f1-aa52-9d36d9e8ae29",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "39d3ec83-3b89-4b94-a664-dff692dd291b",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "a3f3bbac-2818-4caa-bd23-4017fdb0b7f9",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -3973,7 +3973,7 @@
         "onChapterExit": []
       },
       {
-        "id": "ed7a6875-c87e-419f-a606-6f16acdf6f05",
+        "id": "f132c878-54fd-4910-8aeb-7ceba2d8135e",
         "title": "Shell middens and boat timber",
         "description": "<p>Mangroves have long fed people here. <b>Giant mudcreeper</b> shells lie in Stone Age middens in Ras Al Khaimah, such as at <b>Jazirat Al Hamra</b>, and in Bronze Age middens at <b>Kalba</b>. Mangrove crab remains turn up at three more sites, and 6,000-year-old oyster shells from Ras Al Khaimah still carry the imprints of mangrove roots.</p><br><p>Mangrove wood was used to build <b>homes and boats</b>, tree stumps show old harvesting, and camels eat the leaves, so mangroves may have been used as camel fodder.</p>",
         "alignment": "left",
@@ -3992,92 +3992,92 @@
         "durationSeconds": 33,
         "onChapterEnter": [
           {
-            "id": "ee0a5d77-abf9-4e59-a927-29d67e57ffee",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "f25fbfb6-0c3d-4b4e-96da-5734e47ac476",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "34a6c770-0ec9-460d-aeef-3cb2973d16bc",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "fc1ece89-9d8e-429d-8b04-701aff814446",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1c6cfb8f-c54c-4bbb-aed4-92b092007bef",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "cdc68daf-14ec-4481-abe7-6106f520b618",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dbf3b1a3-9e8a-468a-b19a-5df8a125ede0",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "3da5ed09-22f4-4819-a7a5-bf3a3c7fedf2",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2b6b8f2e-9a60-4326-ab63-683f06c7ce3d",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "8641fd0f-bf85-43d1-bc8c-14d1c85625ba",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2ea34f7f-0381-4584-8003-28e2ae50b273",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "a41bc69b-7760-49b6-b6f0-414325656299",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0c4aff64-e2aa-4361-902b-4dd7e6234bc4",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "0098d46e-c647-4575-917e-4355e3a1cb98",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cf643a1f-1fc7-4822-9c12-87e8d615a76f",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "3c236efc-f665-49a1-a980-d8175e2b346a",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2253e128-f3cd-46a1-ba0c-8a896d0fd45f",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "fd39ac08-081c-4658-84fa-83f6947a7c09",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "22a2cc16-16bd-49e7-be01-6b0abeed077d",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "40a0bc43-4363-4785-a4a7-6361658a39a6",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d5b5758d-e276-4f04-86f6-91ac10d6d010",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "bcf89680-3ed9-4074-b629-dad81feb25e2",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "51ac2e5c-7625-4348-b47b-abc11792f193",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "8a037bd2-b5f4-41ad-a0be-d20950be5349",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "33f26bff-2ce8-469b-9a08-7660ef465806",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "d7228487-acf0-4ee4-9ef6-55945119fa9f",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e1741693-dd7a-4517-87de-71e1058b7f2b",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "bafdf223-360b-4aa5-aad1-728ab29a393a",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ae9d0c2d-1795-4d2b-ba6f-51a63254fec7",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "bfbd32f8-ce45-4fed-ae57-7626a8e433f3",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -4085,7 +4085,7 @@
         "onChapterExit": []
       },
       {
-        "id": "48a8dde7-66d3-4ac0-a46c-4cbd32e8afe2",
+        "id": "b6bd5ffb-c3eb-4a4e-a05d-682b6303e56a",
         "title": "From timber to treasure",
         "description": "<p>After oil, people relied less on the coast, but development pressure grew. In the late 1970s <b>Sheikh Zayed bin Sultan Al Nahyan</b> began planting mangroves, both native and introduced species, and restricted harvesting. Only the native gray mangrove took hold. Protection and planting have since roughly <b>doubled</b> the UAE's mangrove area.</p><br><p>Today mangroves are valued for nature and recreation: kayaking in Abu Dhabi's <b>Mangrove National Park</b> and in Ras Al Khaimah, bird hides at Ras Al Khor, and school visits. <b>Jubail Mangrove Park</b> opened in January 2020, and Prince William planted mangroves there in 2022 (photo: a planting event and young trees).</p><br><p><small>Photo: Vidhyaa Chandramohan, Fig. 7.B2.1 in Friis &amp; Killilea (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-B2.jpg",
@@ -4105,92 +4105,92 @@
         "durationSeconds": 44,
         "onChapterEnter": [
           {
-            "id": "7b16b48c-0b7a-403c-802b-4df5382451fa",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "4f44f793-077b-4fcb-9e16-9052851881db",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "7f078c56-e7aa-4fe8-a34d-809125a30ce1",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "746cf20a-4a36-4025-ad58-b2f727efcc17",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "513f4db4-f9c7-47d1-86b0-a2adbf7498d7",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "01aa2d73-6d1a-4872-aa93-7e46623f8694",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0887ed76-80f3-481d-8d5a-16a65f013ed9",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "00f36871-b01d-4d65-a013-dfec50e6a337",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f3b259f9-2baa-4bc5-b7b8-ec45880e66e6",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "62f12495-eb46-45af-bec4-1c681a16fc6a",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3ac3ae2a-71cd-473d-89f6-1115ef385e82",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "b5e700a9-d274-41a8-a7ca-63d1e1f8f723",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "23b7a3fb-ce1a-4193-9bfa-f9d327b01fe9",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "7f432907-cee9-4cf5-a8c5-8831d28cbf1b",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c69b8f16-5dd7-41d6-a2b1-a4521118f02e",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "ad7ecda6-a54f-4481-b522-3dd20ae7aa69",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "637748d6-74bc-476a-b61d-332b27ea0a3b",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "ae5f9b1b-d032-4360-b575-ff0daca94a64",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "17d28c84-2864-40fe-85c9-f88dff0b3ccc",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "aaa40dca-dc38-4c32-b70b-8db581a79815",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dd93f22c-b642-43d6-a8cb-7e4ce6fbe16a",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "2792f8f6-7caa-4ee2-9978-3d1c5ed11996",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "aafe8656-adcb-4a5e-8242-02a9a790a80e",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "bbe0dde0-3c87-42c1-93c2-068ea00e256f",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4c66bfd3-5e59-46b0-b432-58c8dc2ca3fb",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "0dd5710f-90c1-4b9e-a31a-fe7607ba5627",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "3ef4307f-70fd-4817-85a8-e5331e6e89ba",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "0f30161f-13a4-47b3-b95d-1ca9e79631be",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "56e42e60-9cd9-4aa0-877f-b980597ccfa3",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "4de9a7ff-fad6-4941-8ce2-5e55fb7c84b7",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -4198,7 +4198,7 @@
         "onChapterExit": []
       },
       {
-        "id": "5b9b747f-ad56-42d5-961e-38b83a8f6b09",
+        "id": "6a9966fa-38c7-4cf7-9920-eef4b1cc7988",
         "title": "Blue carbon",
         "description": "<p>In May 2022, carbon dioxide in the air passed <b>420 ppm</b>, about 50% above pre-industrial levels. Coastal ecosystems that lock carbon away in plants and mud are called '<b>blue carbon</b>' ecosystems, and mangroves are among the most carbon-rich forests in the tropics.</p><br><p>A UAE study found natural mangroves hold about <b>218 tonnes of carbon per hectare</b>: 64% more than the next-best local habitat (microbial mats) and <b>106% more than planted mangroves</b>. So planting doesn't always produce a mature forest, and protecting natural mangroves matters for the UAE's climate goals, such as net-zero emissions by 2050.</p><br><p><small>Green: mangroves from the chapter's map (Fig. 7.1), fitted to the globe; positions approximate.</small></p>",
         "alignment": "left",
@@ -4217,92 +4217,92 @@
         "durationSeconds": 44,
         "onChapterEnter": [
           {
-            "id": "11586478-12a1-495e-9135-d137b9b6667b",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "92198391-c837-4a2a-92bc-1a0bee534f7e",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "18ff37a4-813c-461a-9341-cfacad4d59fa",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "585772d7-07cc-474b-a74f-1c8b17fe8d51",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2dfc1dad-1592-4f3e-812f-8e3e53e59ee0",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "025a354b-182b-4fc9-98bd-7ffa21beb64d",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "bbf70bfe-227c-4b7a-b496-bc084f4a9436",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "1fb8e354-b3bb-4e79-84f4-4beb718304d6",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f6aa0f86-9833-422c-b93c-9cfcd69919ed",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "0e266990-e187-4159-96e0-799e36670211",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bdded449-d425-405b-abfe-22807648778f",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "5a5ec659-3ddf-4ecf-ac80-28ff087dfd31",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1ebd3389-fbf3-4f18-b3a9-2ab2e049e460",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "d625dd8a-4378-43c2-a57f-df954598f8fd",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4546c891-7ce7-44f2-87b4-20db0049adbe",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "be7f51c1-a865-450d-afef-b062c971dd85",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "66d0948f-6086-43bb-869d-87d032c4b544",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "fe3111ea-14ee-4e65-85cb-df838c41fd26",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e133d0bb-6c58-4a1d-b6ab-2418ed0ea24b",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "03d27ad3-5c82-4992-8e23-c7a4be49ccd3",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bdc5d7d6-5ea3-4d36-8bd8-2314f97cc955",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "01e33b6a-db93-430c-80b1-216e184996db",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "af4c51c8-354e-4b58-8d1e-49117268c323",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "a8e8e2b8-af6b-4d3f-860b-b91e48903e14",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b7d44d48-4f38-4ad0-9c68-285498c8fe23",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "56e26756-e170-4a8e-abe5-fe5d6c352fa2",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "cd7f3cc5-e0a2-4f7c-be36-eb273dd40a99",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "6ae2e4e4-1a9b-41d7-a24f-378f9922796d",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f78cfae9-de8e-4e42-813d-81b44814c669",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "f90ff5a8-fb47-4e80-9fa2-53e888aac227",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -4310,7 +4310,7 @@
         "onChapterExit": []
       },
       {
-        "id": "23e608f3-9ee4-4f8b-8268-2dc493da8e85",
+        "id": "dd37d8a3-f6d8-4b0e-92db-8e00f22406a6",
         "title": "Losing ground to the city",
         "description": "<p>Worldwide, mangrove area has shrunk by <b>25\u201350%</b> since 1980. In the UAE, the oil boom brought mega-cities to the coast, and since the early 2000s land has been reclaimed from the sea for waterfront property. Dubai's <b>50 km</b> of natural coast now measures over <b>250 km</b> including man-made islands.</p><br><p>Between 1972 and 2000, some sites lost between 49 and 618 hectares of mangroves, about <b>20%</b> of their area, to land reclamation, while untouched sites grew. Untreated wastewater, structures that block water and sediment, and falling fresh groundwater have also harmed mangroves.</p>",
         "alignment": "left",
@@ -4329,92 +4329,92 @@
         "durationSeconds": 35,
         "onChapterEnter": [
           {
-            "id": "80c08796-5fc8-455c-bf5e-1cef017b4b84",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "5e66ac9b-352d-43a0-888e-638265eb448a",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "dca776ad-8d85-4d02-b00f-c44a21a80ad0",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "8bee9f10-1c48-4353-b9fb-75f126408358",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8b8986d0-6de5-4c23-bb09-3d0d7bba1d86",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "3564518d-8413-498d-9b93-e8087303403a",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bdef0557-682d-4bf7-8b5c-4052a955f62e",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "cda7ec29-c203-42bf-8f12-ba3da133095d",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "728adec6-bb12-4db4-803a-e3e0e98af380",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "7e5177f8-aa9b-48ae-be8b-58d68900f0c5",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "692b8134-9426-457e-9593-1426c5c506e4",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "649237e7-720d-4fcc-aa85-ad0140430b57",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e3d1ae5f-3aa4-430f-9bf7-ef643fb94515",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "54e55d2d-fe06-4970-9d4a-da089015e004",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "08603177-749d-4b44-bbaf-2fb1a54824b1",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "10986a0e-1a03-4270-a508-5c12d9b0683a",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "507a50a8-263e-41aa-937b-7d58de7e6a24",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "b0d511b8-55a6-467f-a14c-d19172883922",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fe0acf2f-4d6d-402f-adae-65cff87c29d2",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "68cb63d5-ea7d-4989-8b46-51ba7f248553",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1d814f31-9504-4ae9-b4bf-1f8c003a413f",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "b9e45047-2029-4612-86aa-b381e47afea3",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c0e1ed5f-1693-42b4-845e-fd84042a205c",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "e1edc366-3633-492c-abe2-88a2b98ae12d",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1ad55e61-4f36-4dd9-b5cd-d1c7a5ee01a7",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "1c3e2f17-a628-4ba7-aa79-1839a61dda57",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "358caab5-06fc-45d9-b8d4-1789628ae243",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "4fd72530-40c9-4338-b028-2d7b9bdf815f",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "8767b402-f3f6-4d51-8a0c-efc3bb8e83a0",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "4f4f8644-0507-4d44-85a9-08d68772a002",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -4422,7 +4422,7 @@
         "onChapterExit": []
       },
       {
-        "id": "40a5c128-b923-4661-b7ed-a52b9cd92910",
+        "id": "961a9918-6085-48c5-98cb-3f05f74a0bad",
         "title": "Rising seas, rising heat",
         "description": "<p>Mangroves could move inland as the sea rises, but only if the mud builds up fast enough, and <b>seawalls and roads</b> can block their retreat. Near Khor Qantur in Abu Dhabi, scientists watched new sand bars cut off and bury mangrove stands. One projection suggests sea-level rise could flood <b>all of today's mangrove area by 2100</b>.</p><br><p>Heat is a threat too. Above <b>35 \u00b0C</b>, flowering, fruiting and root growth suffer, and photosynthesis largely stops when leaves reach <b>38\u201340 \u00b0C</b>. Less rain and saltier water would cut growth and seedling survival further. Genes show that summer heat, rainfall and salinity are what local mangroves are most adapted to.</p><br><p><small>Green: mangroves from the chapter's map (Fig. 7.1), fitted to the globe; positions approximate.</small></p>",
         "alignment": "left",
@@ -4441,92 +4441,92 @@
         "durationSeconds": 48,
         "onChapterEnter": [
           {
-            "id": "87109b82-49d3-476b-824f-158804bcc09a",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "89a70fd8-b454-4f47-8296-90cfbec0eb22",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "c2b0f5a7-7d4b-4fe4-bc24-dfc8817e9461",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "84580dbb-c63b-4a11-a5fd-10b70eb482e1",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6354c0d3-8ca5-4f13-bd41-c583709a3d50",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "43176862-fed0-4eeb-8473-60c5c523a4d4",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "239e809e-61f5-4f79-9ee8-46ff275a0208",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "e9e67551-bc27-4040-bd45-7105660744c8",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "02bce5d3-bfda-42af-93cb-d5b2cbbfd4fb",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "686223f4-6e40-46be-834e-441b0fd6ee69",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fd4907d0-b5fa-4e06-881d-23ee44a586e1",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "e5530133-4393-40f2-84b7-739c46ae1e4d",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "666ad809-5b6a-441e-a419-4d1e7232a539",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "213ca593-6c10-4283-ab27-8cf720b34a06",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e3cbea6e-a583-4575-8734-f37e77f4226b",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "a76b0644-a74c-4ca2-8f3d-df548dc3cb30",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "00a2c8f3-6f81-46f3-98df-daf845ff860d",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "7b5fc45a-5cc9-4cab-ac68-242fdbfd2535",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c1fd220a-7055-431e-a908-fda8699b59be",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "da7c0fc9-c4fc-4ff7-a5ef-7596786500ac",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9c16e706-1c83-4238-ae73-444d6ed39ab3",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "75f93ebd-1f3b-456c-8da5-cdff75f1e2da",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "324aa359-f38f-4700-b830-0497779581c4",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "7fc73433-5d11-4b69-a6ee-84fd2d4e859a",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "90e877e0-b676-42c8-9136-525ff2574589",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "e8456a16-ea15-478f-ad4b-c662edc41d93",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d521d769-d745-4010-b4e1-8a64ea0402cb",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "e946a7b9-c6c4-4812-a5cb-96be66361822",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ee8ac147-c43d-4c4f-9e50-4568ee8e1799",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "18b303c5-a36d-4df1-a008-06685f579a55",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 1,
             "duration": 1400
           }
@@ -4534,7 +4534,7 @@
         "onChapterExit": []
       },
       {
-        "id": "192468f6-7e18-4861-ae4e-54def3e47955",
+        "id": "df64a93d-decc-4d31-8082-9b1e2517693b",
         "title": "A rare success story",
         "description": "<p>Unusually, UAE mangroves have <b>grown</b> in area, especially over the past 20 years (graph). In the late 1980s, 17 stands were mapped. <b>Ras Al Khor</b>, planted in the 1980s, is now a Ramsar Site, and five UAE wetlands with mangroves are internationally important <b>Ramsar Sites</b>.</p><br><p>In 2020 the Ministry of Climate Change and Environment began growing <b>100,000</b> mangrove seedlings, and Abu Dhabi has planted <b>750,000</b> saplings on Saadiyat Island. Formal protection is still limited, but the resources going into planting and protection are having a positive impact.</p><br><p><small>Graph: Fig. 7.7 in Friis &amp; Killilea (2024), CC BY 4.0, compiled from published surveys.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch7/fig7-07.jpg",
@@ -4554,92 +4554,92 @@
         "durationSeconds": 40,
         "onChapterEnter": [
           {
-            "id": "9f5de899-e5b0-422b-a484-ca19c4904250",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "cb718058-171f-456c-8a2b-c1c88a3e08b1",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "6b2ffc67-155f-404f-ba76-10a7dcb39374",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "45c3b431-c19d-401a-9863-c0ea94e67be3",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "b1005274-57d1-4f90-9a6c-4a33b7b14890",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "e64807a9-8b16-455a-8659-54ad6c9a111c",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "0ecae6a2-0779-4f61-8824-6f285d4d85d8",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "f70a9c7b-03a6-4141-8bcb-6a1b640e9e67",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "57b50374-214f-4cd1-92ad-aae0d159aac2",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "4880d540-c812-4ee1-be50-3110f09d6e86",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "e68b2b2d-b66e-462f-8616-113e0e298647",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "6681d685-53e7-4604-be19-51d282ddb17a",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "297970fb-8529-417d-aa94-e6335685f0fd",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "6c867db8-3cdd-4bf6-8603-87052dffbe51",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "006fea68-3ba5-4273-8630-55897bf73f0e",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "51c99dc3-f675-4358-a0c1-e55a75da0a3b",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3e02b846-f10e-4d70-86e6-becc6b03ed38",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "6cfd5b0c-adb5-4866-9f61-1e122a3170fb",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f53be6d7-df9b-406c-bf55-2b4c9a430fa8",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "d7c4bb73-78cf-4fc0-a688-02f8d3c4c404",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d20bfa37-3e21-4199-8fcf-885594fece8a",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "92c9d996-2745-46f0-9940-5f5226d348f1",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dc0d1b8d-d7d2-41f9-9a33-219849b3d7f9",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "4f486a45-8276-4616-bcde-f263e728b26b",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2b4389ba-b3bf-4d3f-bc35-7ac5d7a8417b",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "d51ef105-d47b-45eb-b382-898e5a508bc8",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f3d65ef0-9a3a-4254-aa04-484717c920cb",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "341c9635-e844-4b09-a850-d8e172b1f0e0",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "94b80985-96bd-4023-aee8-2571de197cf7",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "a611b51a-2fa7-41f1-a7b7-fb13f114476d",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }
@@ -4647,9 +4647,9 @@
         "onChapterExit": []
       },
       {
-        "id": "dfe04082-8e82-4e4e-acfd-c7bf1aade172",
+        "id": "885c1a96-18d9-48fe-b12d-859afe9f19a4",
         "title": "Your turn: read the mangroves",
-        "description": "<p>The UAE's mangroves live at the edge of what the species can bear, yet they shelter crabs, fish, birds and carbon, and they may even be older than the Gulf.</p><ol><li>Why are UAE mangroves 'dwarfs' compared with tropical ones?</li><li>Natural mangroves store far more carbon than planted ones. What does this mean for conservation?</li><li>How could seawalls and rising seas together threaten the mangroves?</li></ol><p><small><b>Sources and credits.</b> Text adapted for students from Friis, G. &amp; Killilea, M.E. (2024), Mangrove Ecosystems of the United Arab Emirates, in J.A. Burt (ed.), <i>A Natural History of the Emirates</i>, pp. 217\u2013240, Springer, <a href='https://doi.org/10.1007/978-3-031-37397-8_7' target='_blank' rel='noopener'>doi:10.1007/978-3-031-37397-8_7</a>, open access under <a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noopener'>CC BY 4.0</a>. Photos: Vidhyaa Chandramohan and Oscar Campbell, as credited in the chapter (CC BY 4.0); giant mudcreeper from Lieb et al. (2010), CC BY 2.0; panels cropped. Green mangrove layer traced from Fig. 7.1 and fitted to the map by coastline matching; flooding layer from Chapter 4 (Fig. 4.2). Places are approximate; Bul Syayeef from its Ramsar listing. Coastline: Natural Earth. Satellite imagery: Esri and partners.</small></p>",
+        "description": "<p>The UAE's mangroves live at the edge of what the species can bear, yet they shelter crabs, fish, birds and carbon, and they may even be older than the Gulf.</p><ol><li>Why are UAE mangroves 'dwarfs' compared with tropical ones?</li><li>Natural mangroves store far more carbon than planted ones. What does this mean for conservation?</li><li>How could seawalls and rising seas together threaten the mangroves?</li></ol><p><small><b>Sources and credits.</b> Text adapted for students from Friis, G. &amp; Killilea, M.E. (2024), Mangrove Ecosystems of the United Arab Emirates, in J.A. Burt (ed.), <i>A Natural History of the Emirates</i>, pp. 217\u2013240, Springer, <a href='https://doi.org/10.1007/978-3-031-37397-8_7' target='_blank' rel='noopener'>doi:10.1007/978-3-031-37397-8_7</a>, open access under <a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noopener'>CC BY 4.0</a>. Photos: Vidhyaa Chandramohan and Oscar Campbell, as credited in the chapter (CC BY 4.0); giant mudcreeper from Lieb et al. (2010), CC BY 2.0; panels cropped. Green mangrove layer traced from Fig. 7.1 and fitted to the map by coastline matching; flooding layer from Chapter 4 (Fig. 4.2). Places are approximate; Bul Syayeef and Khor Kalba from their Ramsar listings. Coastline: Natural Earth. Satellite imagery: Esri and partners.</small></p>",
         "alignment": "left",
         "hidden": false,
         "location": {
@@ -4663,95 +4663,95 @@
         },
         "mapAnimation": "flyTo",
         "rotateAnimation": false,
-        "durationSeconds": 67,
+        "durationSeconds": 68,
         "onChapterEnter": [
           {
-            "id": "21155bd0-2ca1-41f5-a4bf-36c5fc85c5c9",
-            "layerId": "1808fd5d-8c83-4e5f-8250-991fc1db1e04",
+            "id": "f06b7f8c-a297-4dd8-86af-2b599c14ce4a",
+            "layerId": "5280c967-f225-4cc9-9faf-875213b260b0",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "bc4fc814-6925-40b3-8a21-197ea7b7b34b",
-            "layerId": "b7eb2c5e-c879-4aab-a076-492c7da054f0",
+            "id": "7b7f2c4f-708e-4bee-a623-b2d55b7f59ac",
+            "layerId": "dde99621-5242-4135-8249-fe5295cbb29f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "abce5cef-ee9e-4b5c-b608-87359aabd811",
-            "layerId": "dfc068dd-80bb-4ca2-a32d-71464bec801a",
+            "id": "a5994501-9774-47f8-a95f-b9b159ef1c6d",
+            "layerId": "29eee144-5547-42c6-a0bb-9ede5ffe706b",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "11ec0cbd-60b7-43cc-99af-00df783b2ce6",
-            "layerId": "dc528079-7bf8-4f0e-8300-08924ae82e4b",
+            "id": "0f66f9c8-dc4c-4d94-9916-b6362344124e",
+            "layerId": "44445ae4-562f-4a5c-8938-f41accd54793",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3b639ec9-8555-4842-a924-ba853e3c41ac",
-            "layerId": "5e87d99e-5f1b-4ba3-a3d5-141bde767c00",
+            "id": "aa35ebbe-2561-420d-8b2f-e846f27988c7",
+            "layerId": "7d4de452-4b5f-4606-8758-14310049b53d",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "f2b65568-207a-4948-9daa-877b63caaded",
-            "layerId": "6b4b3a11-d3fb-4714-a679-d50ef366298e",
+            "id": "33b10a01-76b6-427e-9f31-90706e37871f",
+            "layerId": "14aec842-311b-4713-9cc9-c9231751ec1c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "03f99125-f0e1-433f-a8db-af5752b5a3f9",
-            "layerId": "8dfd1397-03a1-46b3-a4e8-44763ebdbbb1",
+            "id": "7ef927b7-1663-4488-af30-7255f9b7e03b",
+            "layerId": "da549e60-5b17-4f09-9daa-e66a29766db8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8748073d-ee22-42d1-98d9-62b51dc26c3b",
-            "layerId": "d87391a6-cc41-4ef6-a46d-70a49bf6432c",
+            "id": "589888df-50f4-42e6-8fec-d29910a6e408",
+            "layerId": "c803dae2-fbcc-4867-8e20-3c61e8200203",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "72038ecf-5a57-4e19-a755-8647e1e1c526",
-            "layerId": "70318d72-7037-4c8d-aa98-86346f66b1de",
+            "id": "bc9b2d53-7fa6-4722-bfa7-3c36dbb02c20",
+            "layerId": "1bed7c33-8e96-4b8a-86d5-dd64976c6c76",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fbad3f58-f391-4e98-b8b9-097bdcb43b36",
-            "layerId": "a4bea6d4-457e-4d92-a595-da13430fe01c",
+            "id": "dbdfce8a-c637-4b96-b82a-1dad95006c7c",
+            "layerId": "88e852dd-6652-4de3-8653-862d5e798d0c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5cb8b603-f531-4713-8766-215288c9c961",
-            "layerId": "5f45114f-d82e-4a8e-9182-f5b5a5167422",
+            "id": "be1a269b-ecbf-4ea5-8a8d-bf9485f4c3c5",
+            "layerId": "3e2339e6-bd38-4adf-a898-6344db6bcf64",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4cf12d47-ada4-4602-b786-c1d10cc624d7",
-            "layerId": "99bba233-2821-40b1-8f0d-6bb5cf964d8a",
+            "id": "54b2e454-3010-443b-a828-aa27f8a49ac1",
+            "layerId": "df2b4a49-258a-4dab-af06-e6295dfa9e16",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "15ad042b-d0b7-401e-8015-14163bafbf09",
-            "layerId": "f100070e-dab7-4340-b935-6b628ae77e3b",
+            "id": "b8ebab54-9d91-4226-948a-4e08a5589afd",
+            "layerId": "83ef105d-c349-4a27-96fc-3aee0d33c406",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4e2d4cd1-8372-4f91-9183-648d26dd19a2",
-            "layerId": "0ecab1c6-b51e-46b3-92ab-ae0f4b80c3ab",
+            "id": "c72ae27d-1c20-4809-8e2d-f9b0ce04c030",
+            "layerId": "a92f7792-e22e-4570-944a-5f1b657b40f1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "57a5b6b2-56cc-4e8e-99a0-107794ce2494",
-            "layerId": "835ec1c1-2eb2-4467-93de-9e34b329ade8",
+            "id": "77b1c15c-51db-45ec-a14b-ee84cd8b008f",
+            "layerId": "3327c744-a08a-48cf-bbb9-0533ba9954bf",
             "opacity": 0,
             "duration": 1400
           }

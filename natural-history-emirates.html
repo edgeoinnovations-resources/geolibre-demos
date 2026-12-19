@@ -247,7 +247,7 @@
         var anchor = lab.anchor || "center", off = num(lab.offsetX, 0);
         map.addLayer({ id: lid + ":label", type: "symbol", source: lid,
           filter: ["all", ["has", lab.field], ["match", ["geometry-type"], ["Point", "MultiPoint", "Polygon", "MultiPolygon"], true, false]],
-          layout: { "text-field": ["get", lab.field], "text-size": num(lab.size, 14), "text-font": ["Noto Sans Bold"],
+          layout: { visibility: "none", "text-field": ["get", lab.field], "text-size": num(lab.size, 14), "text-font": ["Noto Sans Bold"],
             "text-anchor": anchor, "text-offset": [anchor === "left" ? Math.max(off, 0.8) : (anchor === "right" ? -Math.max(off, 0.8) : 0), 0],
             "text-max-width": num(lab.maxWidth, 10), "text-allow-overlap": false, "text-optional": true,
             "symbol-placement": "point", "text-justify": anchor === "left" ? "left" : "center", "text-letter-spacing": 0.02 },
@@ -272,8 +272,9 @@
     });
     Object.keys(perStyle).forEach(function (id) {
       var e = perStyle[id];
-      if (/^raster\d+$/.test(id)) {
-        // Hidden rasters are switched off after their fade, so they stop loading tiles and drop out of the credits.
+      if (/^raster\d+$/.test(id) || /:label$/.test(id)) {
+        // Hidden rasters and labels are switched off after their fade: rasters stop loading tiles and drop out of the credits,
+        // and invisible labels stop taking space from the labels that are shown.
         clearTimeout(hideTimers[id]);
         if (e.t > 0) { try { map.setLayoutProperty(id, "visibility", "visible"); } catch (err) {} }
         else hideTimers[id] = setTimeout(function () { try { map.setLayoutProperty(id, "visibility", "none"); } catch (err) {} }, reduceMotion ? 0 : FADE + 100);

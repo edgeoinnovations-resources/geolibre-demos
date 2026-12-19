@@ -83,6 +83,15 @@
    "blurb": "Hidden underwater grasslands: three hardy species, Abu Dhabi's vast meadows, summer die-back, blue carbon, and food for the world's second-largest dugong population.",
    "project": "projects/natural-history-emirates-ch9.geolibre.json",
    "geolibre": "natural-history-emirates-ch9.html"
+  },
+  {
+   "key": "ch10",
+   "eyebrow": "Chapter 10",
+   "title": "Seaweeds",
+   "author": "David M. John",
+   "blurb": "Seasonal underwater forests: rocky shores and tidepools, living mats of the sabkha, the shift from corals to seaweeds, summer die-back and a stowaway Caulerpa.",
+   "project": "projects/natural-history-emirates-ch10.geolibre.json",
+   "geolibre": "natural-history-emirates-ch10.html"
   }
  ]
 }

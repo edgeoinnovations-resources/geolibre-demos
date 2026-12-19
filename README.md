@@ -19,6 +19,7 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | Natural History of the Emirates, Ch. 6 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch6 |
 | Natural History of the Emirates, Ch. 7 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch7 |
 | Natural History of the Emirates, Ch. 8 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch8 |
+| Natural History of the Emirates, Ch. 9 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch9 |
 
 (Cloudflare serves clean URLs, so the `.html` suffix is optional there.)
 
@@ -27,7 +28,7 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | 1 · Globe | World population choropleth on a 3D globe (Natural Earth 110m, 6 quantile classes) | `demo-1-global-perspective.html` | `projects/demo-1-global-perspective.geolibre.json` |
 | 2 · 3D City | Dubai's OSM buildings in 3D with ten labelled landmarks and a five-stop fly-through | `demo-2-3d-dubai.html` | `projects/demo-2-3d-dubai.geolibre.json` |
 | 3 · Story map | *Roads Across Afro-Eurasia* — nine-chapter Silk Roads scroll story for AP World History Unit 2 | `demo-3-silk-roads-story.html` | `projects/demo-3-silk-roads-story.geolibre.json` |
-| 4 · Story map | *A Natural History of the Emirates* — sidebar map story, one GeoLibre project per book chapter (Ch. 1 Burt, Ch. 2 Feulner, Ch. 3 Paparella & Burt, Ch. 4 Burt & Paparella, Ch. 5 Brown & Feulner, Ch. 6 Feulner, Ch. 7 Friis & Killilea, Ch. 8 Mateos-Molina et al. so far) | `natural-history-emirates.html`, `natural-history-emirates-ch*.html` | `projects/natural-history-emirates-ch*.geolibre.json` |
+| 4 · Story map | *A Natural History of the Emirates* — sidebar map story, one GeoLibre project per book chapter (Ch. 1 Burt, Ch. 2 Feulner, Ch. 3 Paparella & Burt, Ch. 4 Burt & Paparella, Ch. 5 Brown & Feulner, Ch. 6 Feulner, Ch. 7 Friis & Killilea, Ch. 8 Mateos-Molina et al., Ch. 9 Al-Mansoori & Das so far) | `natural-history-emirates.html`, `natural-history-emirates-ch*.html` | `projects/natural-history-emirates-ch*.geolibre.json` |
 
 `index.html` is a launcher that links all four.
 
@@ -56,6 +57,7 @@ The projects are authored on a local machine with the [geolibre-mcp](https://git
 - Natural History of the Emirates, Ch. 6: text adapted from Feulner, G.R. (2024), [doi:10.1007/978-3-031-37397-8_6](https://doi.org/10.1007/978-3-031-37397-8_6), CC BY 4.0; photos as credited in the chapter (mainly Gary Feulner), CC BY 4.0; places approximate, region labels and wadi lines schematic.
 - Natural History of the Emirates, Ch. 7: text adapted from Friis, G. & Killilea, M.E. (2024), [doi:10.1007/978-3-031-37397-8_7](https://doi.org/10.1007/978-3-031-37397-8_7), CC BY 4.0; photos Vidhyaa Chandramohan and Oscar Campbell as credited in the chapter (CC BY 4.0), giant mudcreeper from Lieb et al. (2010), CC BY 2.0; mangrove layer traced from Fig. 7.1 and fitted to the map (approximate); places approximate.
 - Natural History of the Emirates, Ch. 8: text adapted from Mateos-Molina, D. et al. (2024), [doi:10.1007/978-3-031-37397-8_8](https://doi.org/10.1007/978-3-031-37397-8_8), CC BY 4.0; photos Daniel Mateos-Molina and Sabir Muzaffar as credited in the chapter (CC BY 4.0); ecosystem services diagram after Pittman et al. (2022), CC BY 4.0; vessel map Global Fishing Watch, CC BY 4.0; lagoon circles from the chapter's maps (Figs. 8.2–8.3), fitted to the coastline; places approximate.
+- Natural History of the Emirates, Ch. 9: text adapted from Al-Mansoori, N. & Das, H.S. (2024), [doi:10.1007/978-3-031-37397-8_9](https://doi.org/10.1007/978-3-031-37397-8_9), CC BY 4.0; photos Noura Al-Mansoori, Himansu Das and Shamsa Al-Hameli as credited in the chapter (CC BY 4.0); seagrass areas shown as equal-area circles from Table 9.1 (the chapter's maps are not reused); places approximate.
 - Natural History of the Emirates, Ch. 2: text adapted from Feulner, G.R. (2024), [doi:10.1007/978-3-031-37397-8_2](https://doi.org/10.1007/978-3-031-37397-8_2), CC BY 4.0; photos by Gary Feulner and Binish Roobas, Fig. 2.3 by Gary Brown, Fig. 2.1 from The Met (Open Access); landscape and rock areas traced from Figs. 2.3 and 2.30 (approximate); plate boundaries from Bird (2003) PB2002; terrain from AWS Terrain Tiles.
 - Natural History of the Emirates, Ch. 1: text adapted from Burt, J.A. (2024), [doi:10.1007/978-3-031-37397-8_1](https://doi.org/10.1007/978-3-031-37397-8_1), CC BY 4.0; chapter figures by Falvialoner (CC BY-SA 4.0, cropped), Gary Brown and Simon Nadim; satellite imagery and ocean basemap © Esri and partners; Natural Earth 1:10m regions and marine areas. Places marked approximate are not exact.
 

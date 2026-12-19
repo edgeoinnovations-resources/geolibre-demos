@@ -74,6 +74,15 @@
    "blurb": "Lagoons shaped by the shamal: leaky, restricted and choked khors, a habitat mosaic rich in blue carbon, the Socotra cormorants of Siniya, and the pressures of a growing coast.",
    "project": "projects/natural-history-emirates-ch8.geolibre.json",
    "geolibre": "natural-history-emirates-ch8.html"
+  },
+  {
+   "key": "ch9",
+   "eyebrow": "Chapter 9",
+   "title": "Seagrasses",
+   "author": "Noura Al-Mansoori & Himansu Sekhar Das",
+   "blurb": "Hidden underwater grasslands: three hardy species, Abu Dhabi's vast meadows, summer die-back, blue carbon, and food for the world's second-largest dugong population.",
+   "project": "projects/natural-history-emirates-ch9.geolibre.json",
+   "geolibre": "natural-history-emirates-ch9.html"
   }
  ]
 }

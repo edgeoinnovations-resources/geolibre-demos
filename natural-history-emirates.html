@@ -172,9 +172,9 @@
   map.on("load", function () {
     map.addSource("dem", { type: "raster-dem", tiles: [TERRAIN], tileSize: 256, encoding: "terrarium", maxzoom: 15,
       attribution: "Terrain: AWS Terrain Tiles (Mapzen)" });
-    fetch("assets/nhe/book.json").then(function (r) { if (!r.ok) throw new Error("book.json " + r.status); return r.json(); })
+    fetch("assets/nhe/book.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error("book.json " + r.status); return r.json(); })
     .then(function (book) { BOOK = book.chapters; return Promise.all(BOOK.map(function (b) {
-      return fetch(b.project).then(function (r) { if (!r.ok) throw new Error(b.project + " " + r.status); return r.json(); })
+      return fetch(b.project, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(b.project + " " + r.status); return r.json(); })
         .then(function (p) { projects[b.key] = p; });
     })); }).then(function () {
       BOOK.forEach(function (b) { projects[b.key].layers.forEach(function (L) { addLayer(b.key, L); }); });

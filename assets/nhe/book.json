@@ -209,6 +209,15 @@
    "blurb": "From under 100,000 people to nearly 10 million; cities that grow into the sea; shade, water and parks as refuges; invaders and losses; birds and bats that moved to town; night lights; coral on breakwaters; nature next door.",
    "project": "projects/natural-history-emirates-ch23.geolibre.json",
    "geolibre": "natural-history-emirates-ch23.html"
+  },
+  {
+   "key": "ch24",
+   "eyebrow": "Chapter 24",
+   "title": "The Emirates at 2050",
+   "author": "John A. Burt and 16 co-authors",
+   "blurb": "The book's closing chapter: valuable but vulnerable nature; building, grazing, water, warming seas and rising tides; 28% of species at risk; a roadmap of policies for living in harmony with nature by 2050.",
+   "project": "projects/natural-history-emirates-ch24.geolibre.json",
+   "geolibre": "natural-history-emirates-ch24.html"
   }
  ]
 }

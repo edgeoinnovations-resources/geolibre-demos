@@ -200,6 +200,15 @@
    "blurb": "Six landscapes and how people lived in them; 200,000 years from Jebel Faya to the fertile coast; herders, the first farms, aflaj and oases; camels and caravans; pearls, dates and the slavery behind them; refuges and booms.",
    "project": "projects/natural-history-emirates-ch22.geolibre.json",
    "geolibre": "natural-history-emirates-ch22.html"
+  },
+  {
+   "key": "ch23",
+   "eyebrow": "Chapter 23",
+   "title": "Cities as Ecosystems",
+   "author": "John A. Burt, Oscar Campbell & Jacky Judas",
+   "blurb": "From under 100,000 people to nearly 10 million; cities that grow into the sea; shade, water and parks as refuges; invaders and losses; birds and bats that moved to town; night lights; coral on breakwaters; nature next door.",
+   "project": "projects/natural-history-emirates-ch23.geolibre.json",
+   "geolibre": "natural-history-emirates-ch23.html"
   }
  ]
 }

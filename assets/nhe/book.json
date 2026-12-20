@@ -182,6 +182,15 @@
    "blurb": "Skin of tiny teeth, mermaid's purses and nurseries; reef sharks, rays and cryptic species; whale sharks and tagged lemon sharks on the move; Emirati fishing traditions, the fin trade, lost sawfish and new rules.",
    "project": "projects/natural-history-emirates-ch20.geolibre.json",
    "geolibre": "natural-history-emirates-ch20.html"
+  },
+  {
+   "key": "ch21",
+   "eyebrow": "Chapter 21",
+   "title": "Fishes",
+   "author": "Matthew D. Mitchell, Johannes Els & Marie Seraphim",
+   "blurb": "Nearly 500 species, from gobies to sunfish; why the Gulf of Oman is richer; fishes of mountain pools; mangroves, seagrass, reefs and oil rigs; smaller fish on the world's hottest reefs; 8,000 years of fishing, threats and protection.",
+   "project": "projects/natural-history-emirates-ch21.geolibre.json",
+   "geolibre": "natural-history-emirates-ch21.html"
   }
  ]
 }

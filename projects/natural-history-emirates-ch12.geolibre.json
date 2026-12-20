@@ -49,7 +49,7 @@
   "metadata": {},
   "layers": [
     {
-      "id": "562f9c45-f84e-4f13-809b-f8202d494e94",
+      "id": "0899c55e-df49-40d1-b08c-4e6dc9142146",
       "name": "Satellite imagery",
       "type": "xyz",
       "visible": true,
@@ -203,7 +203,7 @@
       }
     },
     {
-      "id": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+      "id": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
       "name": "United Arab Emirates",
       "type": "geojson",
       "visible": true,
@@ -350,7 +350,7 @@
       "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[56.2791,25.6274],[56.3003,25.6162],[56.34,25.6046],[56.348,25.5931],[56.37,25.5257],[56.3638,25.4333],[56.3683,25.3963],[56.3592,25.3764],[56.3602,25.3673],[56.3825,25.3269],[56.3836,25.3135],[56.366,25.2092],[56.362,25.0573],[56.3833,24.9782],[56.329,24.9727],[56.3193,24.9625],[56.3136,24.9051],[56.3083,24.8952],[56.2803,24.877],[56.2417,24.8424],[56.2237,24.8345],[56.1863,24.8302],[56.1712,24.824],[56.1548,24.7867],[56.1333,24.7628],[56.1273,24.7457],[56.1183,24.7354],[56.0991,24.7305],[56.0621,24.7318],[56.0315,24.7541],[56.0021,24.823],[55.9648,24.8539],[55.9576,24.8687],[55.9609,24.8812],[55.9784,24.8861],[56.0053,24.877],[56.0293,24.8612],[56.017,24.9266],[56.0056,24.9562],[55.9784,24.9718],[55.9354,24.9777],[55.897,24.9686],[55.8622,24.9485],[55.8294,24.9212],[55.7991,24.8861],[55.7887,24.8552],[55.797,24.7784],[55.7927,24.7223],[55.7948,24.7039],[55.8149,24.6627],[55.8182,24.6434],[55.7902,24.6199],[55.784,24.5863],[55.7598,24.5585],[55.7612,24.5374],[55.7737,24.4952],[55.7746,24.4259],[55.8011,24.4065],[55.8109,24.3892],[55.8074,24.3408],[55.7621,24.263],[55.7541,24.2455],[55.7557,24.2303],[55.8303,24.2123],[55.8472,24.2114],[55.9032,24.2322],[55.9332,24.2207],[55.9607,24.1424],[55.9979,24.0813],[55.9868,24.0654],[55.9235,24.0511],[55.8071,24.0075],[55.7885,24.0096],[55.7624,24.0281],[55.728,24.0196],[55.6469,24.025],[55.6183,24.0201],[55.4998,23.9706],[55.4568,23.9632],[55.4528,23.9486],[55.4616,23.9306],[55.5146,23.8966],[55.5306,23.8747],[55.5383,23.77],[55.5341,23.7568],[55.4783,23.6764],[55.4453,23.5523],[55.3753,23.4693],[55.3641,23.436],[55.3432,23.3363],[55.3211,23.2751],[55.2259,23.1213],[55.1948,23.0251],[55.1913,22.9955],[55.1976,22.8495],[55.1868,22.7036],[55.1204,22.6234],[55.1053,22.6209],[53.0218,22.8771],[52.5831,22.9311],[52.5585,22.9386],[52.5385,22.9548],[52.4848,23.0183],[51.5935,24.0783],[51.5785,24.1018],[51.5732,24.1278],[51.5755,24.2177],[51.5693,24.2562],[51.5907,24.2844],[51.5916,24.3286],[51.574,24.3644],[51.5938,24.3849],[51.6238,24.3393],[51.6279,24.3197],[51.6279,24.262],[51.6345,24.2269],[51.6487,24.2186],[51.6629,24.2328],[51.6726,24.2781],[51.6893,24.2347],[51.7007,24.2219],[51.7183,24.2231],[51.7236,24.2278],[51.7209,24.2347],[51.7401,24.2775],[51.7588,24.2905],[51.7795,24.262],[51.7822,24.2404],[51.772,24.1763],[51.7734,24.1532],[51.7857,24.1037],[51.7878,24.0486],[51.8094,24.0007],[51.8936,23.9904],[51.9287,23.9647],[51.9391,23.9692],[51.9314,23.988],[51.9529,23.9909],[52.0169,23.9897],[52.0674,23.9634],[52.1179,23.9709],[52.1356,23.9665],[52.1455,23.972],[52.1555,23.9665],[52.1711,23.9734],[52.2244,23.974],[52.2791,24.0014],[52.3411,24.0075],[52.3781,24.038],[52.4281,24.0526],[52.4442,24.0627],[52.4566,24.0847],[52.487,24.0966],[52.5325,24.1318],[52.5746,24.1521],[52.5807,24.1994],[52.6003,24.2095],[52.6184,24.2037],[52.6701,24.1447],[52.6813,24.1408],[52.6974,24.1522],[52.7201,24.1515],[52.7827,24.1379],[52.8276,24.1522],[52.862,24.1447],[52.9471,24.1379],[52.9922,24.1522],[52.9998,24.1657],[53.0059,24.1658],[53.0488,24.13],[53.0672,24.1219],[53.1072,24.1379],[53.1465,24.1213],[53.1634,24.1248],[53.1497,24.1322],[53.1424,24.1658],[53.1653,24.1703],[53.1916,24.1594],[53.2156,24.1415],[53.2538,24.0988],[53.3091,24.0958],[53.4458,24.1198],[53.4788,24.0937],[53.5078,24.0915],[53.5193,24.0969],[53.5574,24.0764],[53.5744,24.0544],[53.5896,24.0471],[53.6121,24.049],[53.6292,24.057],[53.657,24.0485],[53.7028,24.0705],[53.7321,24.0627],[53.8789,24.0648],[53.9512,24.1037],[54.0143,24.1133],[54.0816,24.1379],[54.1226,24.1447],[54.1537,24.1653],[54.187,24.2036],[54.2528,24.2211],[54.3059,24.2568],[54.315,24.2582],[54.323,24.2707],[54.342,24.2698],[54.3826,24.2546],[54.3901,24.2659],[54.4273,24.2921],[54.446,24.3161],[54.4856,24.3883],[54.48,24.4134],[54.4832,24.4251],[54.4993,24.4327],[54.4856,24.4395],[54.4856,24.447],[54.5403,24.4327],[54.5169,24.4624],[54.5134,24.4743],[54.5586,24.4577],[54.5681,24.447],[54.5744,24.447],[54.5713,24.4733],[54.5525,24.4816],[54.4993,24.4879],[54.4407,24.5239],[54.4173,24.529],[54.4173,24.5351],[54.4417,24.5457],[54.4519,24.5565],[54.457,24.5419],[54.4651,24.5351],[54.4624,24.5454],[54.4658,24.5543],[54.4788,24.5699],[54.4856,24.5699],[54.4935,24.5423],[54.5129,24.5153],[54.5374,24.4984],[54.5613,24.5016],[54.5403,24.5159],[54.5818,24.5084],[54.5989,24.529],[54.6364,24.5978],[54.6198,24.6043],[54.6122,24.6132],[54.6159,24.6212],[54.6434,24.6306],[54.6521,24.6584],[54.6706,24.6661],[54.6706,24.6723],[54.6619,24.6781],[54.6502,24.7139],[54.6555,24.7211],[54.6405,24.7326],[54.6433,24.7487],[54.6917,24.7822],[54.707,24.8039],[54.7394,24.7896],[54.7542,24.7924],[54.7686,24.8015],[54.7736,24.8148],[54.76,24.8306],[54.8688,24.8887],[54.9681,24.9586],[55.0059,24.9699],[55.05,24.9934],[55.0446,25.0139],[55.0776,25.0203],[55.0823,25.0168],[55.259,25.2153],[55.2634,25.2449],[55.2824,25.2607],[55.2983,25.2585],[55.3184,25.2253],[55.3011,25.1937],[55.3289,25.2015],[55.3342,25.2192],[55.3037,25.283],[55.3394,25.3214],[55.3633,25.324],[55.3594,25.3486],[55.3655,25.3586],[55.377,25.365],[55.3871,25.3571],[55.4072,25.3727],[55.439,25.4128],[55.4452,25.4128],[55.4496,25.4006],[55.4553,25.3999],[55.4657,25.4196],[55.4725,25.4128],[55.4861,25.4499],[55.5066,25.4748],[55.4942,25.4808],[55.5134,25.5089],[55.5357,25.5624],[55.551,25.5786],[55.5681,25.5847],[55.5422,25.5425],[55.5482,25.5295],[55.5637,25.5237],[55.6263,25.5363],[55.6569,25.5977],[55.6834,25.6235],[55.6995,25.6347],[55.7339,25.6468],[55.7595,25.6797],[55.7705,25.6872],[55.7922,25.692],[55.8128,25.7065],[55.8425,25.7138],[55.8781,25.7401],[55.9325,25.8026],[55.9597,25.8237],[55.9372,25.7767],[55.9413,25.7707],[55.9523,25.7721],[55.966,25.8342],[56.0144,25.8789],[56.0308,25.9009],[56.041,25.9335],[56.0342,25.9335],[56.0247,25.9164],[56.0076,25.9069],[56.0553,25.9888],[56.0774,26.061],[56.1627,26.0736],[56.1835,26.0145],[56.1747,25.9665],[56.1706,25.8768],[56.1445,25.8379],[56.1397,25.823],[56.1441,25.8059],[56.1674,25.7777],[56.172,25.7653],[56.1649,25.7522],[56.1412,25.7327],[56.1451,25.6708],[56.1508,25.6588],[56.1799,25.6521],[56.1888,25.6454],[56.2058,25.6178],[56.2215,25.6138],[56.2791,25.6274]],[[56.2606,25.3311],[56.2336,25.3125],[56.2389,25.2862],[56.2449,25.278],[56.2351,25.2675],[56.2084,25.2554],[56.2076,25.2208],[56.22,25.2153],[56.2358,25.2112],[56.2522,25.2176],[56.2931,25.2458],[56.3444,25.2665],[56.3491,25.294],[56.3094,25.3013],[56.2907,25.3275],[56.2606,25.3311]]],[[[56.263,25.2492],[56.2596,25.276],[56.2651,25.2812],[56.2738,25.2813],[56.2883,25.2719],[56.283,25.2555],[56.263,25.2492]]],[[[53.6843,24.1567],[53.6282,24.1642],[53.6278,24.1719],[53.6433,24.1863],[53.6912,24.2067],[53.7228,24.2299],[53.7483,24.2344],[53.7703,24.2272],[53.801,24.2477],[53.8396,24.2644],[53.8482,24.2751],[53.8535,24.2627],[53.8482,24.2546],[53.863,24.2347],[53.8923,24.2178],[53.9546,24.201],[53.9649,24.1726],[53.951,24.1497],[53.9204,24.1398],[53.8846,24.1412],[53.855,24.1522],[53.8571,24.1614],[53.8494,24.1742],[53.8374,24.1774],[53.827,24.1584],[53.8345,24.1522],[53.8073,24.136],[53.7747,24.1301],[53.7415,24.1335],[53.6843,24.1567]]],[[[54.1908,24.2272],[54.1808,24.2451],[54.1126,24.2717],[54.1016,24.2978],[54.1152,24.3185],[54.137,24.3269],[54.1883,24.2775],[54.1989,24.2531],[54.1908,24.2272]]],[[[52.5582,24.3268],[52.5872,24.3605],[52.6111,24.3732],[52.6345,24.3666],[52.6454,24.3507],[52.6509,24.3249],[52.6488,24.3095],[52.6272,24.2836],[52.5922,24.2534],[52.5791,24.2663],[52.5561,24.3069],[52.5582,24.3268]]],[[[53.3228,24.2627],[53.3087,24.2786],[53.2945,24.2797],[53.276,24.2887],[53.2661,24.2738],[53.2138,24.2809],[53.1865,24.2759],[53.1846,24.287],[53.1943,24.303],[53.2318,24.2956],[53.2419,24.2978],[53.3296,24.3361],[53.3383,24.3361],[53.3481,24.3202],[53.3578,24.3152],[53.3667,24.3192],[53.3677,24.3409],[53.3616,24.3507],[53.3991,24.4014],[53.4168,24.4128],[53.4236,24.3917],[53.447,24.3798],[53.4404,24.3413],[53.4276,24.3288],[53.3698,24.3012],[53.3458,24.2983],[53.3316,24.2885],[53.3315,24.2775],[53.3228,24.2627]]],[[[54.4567,24.4208],[54.3348,24.4532],[54.3348,24.4689],[54.3753,24.5036],[54.3894,24.5227],[54.3963,24.5227],[54.3894,24.5016],[54.3967,24.4835],[54.4514,24.4532],[54.4697,24.4365],[54.4706,24.425],[54.4567,24.4208]]],[[[54.2664,24.2945],[54.2393,24.2812],[54.2222,24.2845],[54.2051,24.3029],[54.1831,24.315],[54.1795,24.3214],[54.1846,24.3371],[54.2038,24.3537],[54.2324,24.3576],[54.2512,24.3266],[54.2734,24.3029],[54.2664,24.2945]]],[[[54.3049,24.3859],[54.3353,24.364],[54.3361,24.3503],[54.3254,24.3213],[54.3089,24.3139],[54.2791,24.3644],[54.2972,24.3629],[54.3114,24.3553],[54.3099,24.3652],[54.2952,24.3752],[54.292,24.3845],[54.3049,24.3859]]],[[[52.3097,24.5395],[52.3326,24.5254],[52.3392,24.5016],[52.3262,24.4806],[52.3142,24.4757],[52.2832,24.497],[52.2823,24.5104],[52.2986,24.5333],[52.3097,24.5395]]]]},"properties":{"name":"United Arab Emirates","note":"Formed in 1971.","source":"Natural Earth 1:10m"}}]}
     },
     {
-      "id": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+      "id": "e6fff17e-8515-493a-b667-1da6a03c0d38",
       "name": "Depth of the Gulf (Chapter 4's map)",
       "type": "xyz",
       "visible": true,
@@ -507,7 +507,7 @@
       }
     },
     {
-      "id": "0ae853e9-2343-43fa-8654-768efd05182b",
+      "id": "d2cce69c-db98-4e3b-be78-bb402077a059",
       "name": "Mangroves (green), from Chapter 7's map",
       "type": "xyz",
       "visible": true,
@@ -665,7 +665,7 @@
       }
     },
     {
-      "id": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+      "id": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
       "name": "Oyster habitats around the Gulf",
       "type": "geojson",
       "visible": true,
@@ -831,7 +831,7 @@
       }
     },
     {
-      "id": "3984e578-0f87-4350-99ae-58efb2567386",
+      "id": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
       "name": "Ancient pearls",
       "type": "geojson",
       "visible": true,
@@ -997,7 +997,7 @@
       }
     },
     {
-      "id": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+      "id": "fe00d026-a25d-4269-a297-348c6e18e3c8",
       "name": "Oysters as food and tools",
       "type": "geojson",
       "visible": true,
@@ -1163,7 +1163,7 @@
       }
     },
     {
-      "id": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+      "id": "16ed5887-e4e4-424f-9f63-c55ffd471240",
       "name": "Pearling towns",
       "type": "geojson",
       "visible": true,
@@ -1329,7 +1329,7 @@
       }
     },
     {
-      "id": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+      "id": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
       "name": "Pearl-era buildings",
       "type": "geojson",
       "visible": true,
@@ -1495,7 +1495,7 @@
       }
     },
     {
-      "id": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+      "id": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
       "name": "Oyster grounds of the northern emirates",
       "type": "geojson",
       "visible": true,
@@ -1661,7 +1661,7 @@
       }
     },
     {
-      "id": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+      "id": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
       "name": "Oyster habitats on both coasts",
       "type": "geojson",
       "visible": true,
@@ -1827,7 +1827,7 @@
       }
     },
     {
-      "id": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+      "id": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
       "name": "Historical oyster grounds (circle of equal area)",
       "type": "geojson",
       "visible": true,
@@ -1993,7 +1993,7 @@
       }
     },
     {
-      "id": "6464533d-2a66-4a78-b984-6f64e437bba8",
+      "id": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
       "name": "Oyster habitat mapped in 2019 (circle of equal area)",
       "type": "geojson",
       "visible": true,
@@ -2159,7 +2159,7 @@
       }
     },
     {
-      "id": "2a97133d-6e6b-490f-870a-4d9571872a54",
+      "id": "accff781-69dc-4511-b87f-d78c13398682",
       "name": "Mapped in 2019",
       "type": "geojson",
       "visible": true,
@@ -2325,7 +2325,7 @@
       }
     },
     {
-      "id": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+      "id": "6ee1e989-94eb-4543-aae0-c19beafc455c",
       "name": "Species decline to the southwest",
       "type": "geojson",
       "visible": true,
@@ -2475,7 +2475,7 @@
       "geojson": {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"LineString","coordinates":[[56.2,26.4],[55.0,25.6],[53.5,25.1],[51.8,24.9]]},"properties":{"name":"Fewer species to the southwest","what":"Species richness and density decrease from the Strait of Hormuz to the southwest.","location":"schematic","source":"Bejarano, I. et al. (2024) Oyster Beds and Reefs of the United Arab Emirates. Ch. 12 in A Natural History of the Emirates. Springer. CC BY 4.0"}}]}
     },
     {
-      "id": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+      "id": "814436ae-b9d8-4983-9aa6-32d239343c70",
       "name": "Bivalve richness",
       "type": "geojson",
       "visible": true,
@@ -2641,7 +2641,7 @@
       }
     },
     {
-      "id": "998cc186-5306-4055-90af-3ab670173367",
+      "id": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
       "name": "Oyster beds studied 2021\u20132022",
       "type": "geojson",
       "visible": true,
@@ -2807,7 +2807,7 @@
       }
     },
     {
-      "id": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+      "id": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
       "name": "Harmful algal bloom",
       "type": "geojson",
       "visible": true,
@@ -2973,7 +2973,7 @@
       }
     },
     {
-      "id": "79b9c150-acec-45ef-baf4-e4327c708784",
+      "id": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
       "name": "Oyster habitats lost or reduced",
       "type": "geojson",
       "visible": true,
@@ -3139,7 +3139,7 @@
       }
     },
     {
-      "id": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+      "id": "af3001e1-95a7-4494-b235-e6ede5456b95",
       "name": "Oyster and pearl farms",
       "type": "geojson",
       "visible": true,
@@ -3320,7 +3320,7 @@
     "endSlide": "global",
     "chapters": [
       {
-        "id": "fecccdbd-65af-4e86-bbb7-4c49d3478908",
+        "id": "f74a17aa-8c06-410b-9da8-d18ea48cecc9",
         "title": "Pearls of the Gulf",
         "description": "<p>Until the 1930s, <b>oyster beds and reefs</b> were central to the prosperity of the society that became the UAE. Pearls from the Gulf's oyster beds were among the finest in the world, and at its peak the Gulf's pearl fishery supplied about <b>80% of the world's pearls</b>.</p><br><p>The pearls were gathered from wooden <b>dhows</b> by <b>breath-hold divers</b> (statue). Oyster habitats still line the Gulf from Iran to Kuwait, the UAE and Oman, and the Gulf of Oman too.</p><br><p><small>Photo: pearl diver sculpture, Bahrain, by Denise Krebs, CC BY 2.0, Fig. 12.1 in Bejarano et al. (2024); cropped.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-01.jpg",
@@ -3340,122 +3340,122 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "2dfd679a-ca21-49db-9ea6-b205f8222f8a",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "31bad429-e0a9-4ebf-b104-bf76d5ea6fd5",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "8212e7cf-c6c5-465c-8d22-ff082fe67ac8",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "80a90d74-9c30-4e6b-9046-5987e4b1489e",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "8dad9808-390c-42ba-83aa-00dadb321eae",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "2311ed03-03e6-4a47-ad06-4f6cbb89aecf",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e29043cc-27c7-41a1-82d6-f896fc6460f7",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "0949f383-33e5-43e6-a53c-1a0c9eaf58bc",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b4c72816-a561-4369-bb8a-97a68c669910",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "a44b51a2-a67a-4aa9-9431-1d94e29cda9f",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "c736cb3b-d336-425a-9e46-ebec31400a41",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "a0ff56d9-5b99-4a27-b313-f51ad4f3785b",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d597985f-4daa-41e1-87de-3b413c30f778",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "ef050602-97e2-4c48-a29b-5bb0f9db8bf0",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "acfd18d9-ee72-43df-ae65-3d8392f8c2a5",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "61f17518-2963-437d-b27d-82cf0de06e1b",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8f398c43-2ef9-40e2-a849-56cc19fca5eb",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "fdfa7002-bce6-43f6-821f-b19571e5639e",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4f980003-2ed3-4089-ab3a-7cefa542727a",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "105f865f-92b4-4921-95ad-eeec439b08c0",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6434e111-40ec-48bf-b0e5-0fe9ab5ff449",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "1dfc4efb-9929-42ee-8c44-afe6e6444e76",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "53f35166-04a9-4957-9f57-82f6f77921f8",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "8e69dd98-5789-4553-ba69-0957adb30410",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "47718fbb-3637-4088-9598-f0f39c7c6286",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "8e99cc32-5eef-45d7-b426-2c6f19bdeea2",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d75d251e-a323-4827-9cb9-effeed0ab133",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "6c94ec33-4dd1-4836-ae2c-f16f7b7ff0b9",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e4256f34-e200-4d99-a719-5bc9110ba4eb",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "a7f10ede-1244-4ffc-9e97-e102b5aab7b1",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3550bddd-c1c3-4f9e-a82b-ef09699e2b20",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "d9d37c64-710e-416f-a9f5-6bc782d3efe2",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f1073d7d-d54c-43b2-9cf2-be31a372f88d",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "9d8fbdfd-5714-4730-bb05-7d2abd4b0166",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4b7de60e-51fe-46af-af9c-4949c53fee9e",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "defe4fe2-83e7-4de5-b0c5-0d018abf6a5d",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ea387137-0d4c-4752-9047-5d0246c9e107",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "ce2e42b5-2f9c-4799-8568-650f640b9ad6",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4799278d-6a37-4bfd-83e9-a2cb5eae06d1",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "1f651e75-1c7d-4c36-91cd-b59db1e9aff9",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -3463,7 +3463,7 @@
         "onChapterExit": []
       },
       {
-        "id": "a064f03d-f926-4af3-94d8-0bda0d7bad5e",
+        "id": "c8ff499d-6ea3-4e15-8ce7-b2432cd26c8b",
         "title": "8,000 years of pearls",
         "description": "<p>People here valued pearls long before the pearl trade. On <b>Marawah Island</b>, Abu Dhabi, archaeologists found that people lived there from about <b>8,000 years ago</b> and used pearls and oysters: the earliest known evidence of pearling.</p><br><p>In graves in <b>Umm Al Quwain</b>, pearls about <b>7,500 years</b> old lay on the faces and in the hands of the dead. Ancient pearls also come from <b>Jebel Buhais</b>, Sharjah, in settlements 7,200\u20136,000 years old (photo: a pearl on the upper lip of a man buried there).</p><br><p><small>Photo: Adelina Kutterer, Fig. 12.3 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-03.jpg",
@@ -3483,122 +3483,122 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "3d29b885-d7a0-47b7-8ef6-edbdad49af92",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "e17d34f1-e5f1-4c25-af79-0da16465dad9",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "787b112d-9b6d-4471-bbb0-629461f41541",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "91d87ad6-9317-4968-a64f-8dca6c32e8bb",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "83b5e428-0948-492e-80e5-225feb1ef25a",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "27501f1a-c133-4534-8fff-06753b4c631e",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9fb84d70-6e35-40a3-aa13-b55317891cf4",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "1ffbb3d2-9903-4899-b361-764dfe3d5f21",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4d9753f0-5af1-4408-bd89-f4479f8376a6",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "0c787b7c-464d-47fc-a124-1dc4e0ea0562",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0493c639-f417-4cda-9b8f-aefea6d4e935",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "54df606b-760a-4df5-a200-8006b2b081d8",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "394ac6d2-894f-4e2f-aab4-6405e8a4925c",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "fe63e5fd-c7bc-4279-9b7c-ebd0d4981eea",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a0be2f6a-daae-412d-88dc-1179eda960e1",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "4a1fea60-602a-47b0-a5d2-ba2f3d9f227e",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "76c9e6bc-11b7-43bc-9389-78c3f72fb0df",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "c7f1be7e-6651-431e-a9a1-7234bd1e7789",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a392ca9d-2cae-44b2-b192-4bbb4316b147",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "cfa399c0-da17-47f9-a0ae-91ef65247304",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b256ee3b-cbf4-48dd-9477-e11dfc9193ec",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "674e5c5b-3fd1-40e8-af39-396a31ccd410",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dcfb75ac-d50e-41d3-b6c0-06d891381322",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "a234f060-0565-4154-8bc5-32f71fb1d84e",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0fdf3ca9-05e7-421a-a969-724b8b1e2c93",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "fb46ac9c-27bd-4dec-be1a-eb41c6d2d215",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b398afb1-be90-4173-b7d7-592b282e05d0",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "0cf21898-21ff-4a30-8138-f94f94c26d48",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "556c93c6-921d-417c-b21a-c6e1ffa074ad",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "7677600f-d5c6-48c8-8eb4-47a33234a2e6",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3d4f08de-d303-4b20-a29a-87e5cc805208",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "eb6049da-64e1-40f5-9635-70e212e85f48",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "152836b9-e60b-42e6-b2cc-6ce9401219c5",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "9d55183c-c675-4db5-99cc-d5d27e73129d",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "017c2a9b-3df6-431a-8315-874b74ecece3",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "26b42414-fff9-442f-9d21-35adfc18b0fe",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4eae8694-ee7b-4eb7-a383-41421a2d7a35",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "730e27e3-db23-4d32-92e0-3c9eae64803c",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3fe63f11-a5cf-49e8-8e73-40b99a75ec6f",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "da8360dc-cf98-4561-97d4-8c71593c74b9",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -3606,7 +3606,7 @@
         "onChapterExit": []
       },
       {
-        "id": "c4e10d07-acb6-4424-b48e-8de5a660a97a",
+        "id": "52641b27-d6e6-432a-b0d2-b32dd7285b44",
         "title": "Food, hooks and jewellery",
         "description": "<p>Oysters were much more than pearls. Their shells became <b>beads, necklaces, pendants</b>, buttons and belt buckles, and piles of oyster shell turn up at coastal and inland sites. People ate the meat too.</p><br><p>Oyster shell made the earliest <b>fish-hooks</b> in southeast Arabia, such as these from Ras al-Hamra in Oman (6000\u20134000 BCE). Shiny enough to attract fish and strong enough to land big ones, they show that fishing and shellfish gathering have mattered here since the Neolithic.</p><br><p><small>Photos: Mark Beech, Fig. 12.4 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-04.jpg",
@@ -3626,122 +3626,122 @@
         "durationSeconds": 35,
         "onChapterEnter": [
           {
-            "id": "8891d77d-d129-4939-ae1e-cfd94843ae09",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "2e56b292-142e-437e-83eb-fca66642d9d9",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "e7ab2426-3933-4f1b-8089-9e36ac1a4297",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "b0c69f58-6583-43ce-8008-42dc0843e806",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "835ba5f0-17f4-4f96-a928-938c2ddf3a9a",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "a596da58-b0ff-44fc-b74b-8c77ad1676e4",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "466da3a3-fe2a-4bc9-83dd-3e1cfc1c76ca",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "8a671bf3-32d0-4479-a74d-66d0b82b56eb",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "edc1d81e-0626-43b6-be56-2130a2521823",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "af94aa62-b00f-41fc-aa1b-850e7e1ffac0",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f749b84c-0c85-4695-a910-73b5e1a06e5d",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "b0950afd-a711-4d01-bd4b-cd7bc8dd1730",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "afb58a4c-3801-4006-90c3-c3b51bfc4994",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "613714c8-b08a-4cef-a85c-74b61185d213",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "ec714175-4acb-4232-8239-0dbcbbbff07f",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "48777b2e-d3ca-4f93-a947-95ca5529067b",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "71f8cc6c-14c1-4006-8f43-f7b2129cd6b0",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "d1548c23-d7cc-45ee-90fc-d330d7a12532",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7acdf940-a9da-4738-939d-ed834daaffab",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "e4e02999-b33d-4c53-b6cd-b436fc964ac2",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bf9e647e-9873-43d3-b6c9-6efe8f54a477",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "175b1647-2b30-4c74-8cf6-2c182316b0ee",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "157123c8-2c70-419b-b6c4-67e16fbcc79f",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "d8264a0f-ceff-4002-af18-839b7c66a427",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fc884e7b-88e3-4454-9e4c-6ed5078eaa5a",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "e5f0b953-6909-492c-a186-5cc07348334d",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a8b14aa1-477b-4ee1-9215-988eb84b420f",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "72253401-aace-46bd-bc11-399ab1fe6b5d",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bf482ccb-8dee-4c7a-ae6d-0a83bb3f15c0",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "8d564f98-7716-4cc2-bd84-85261c27a613",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fe4f5490-edb6-4ad3-9596-cffa7552093a",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "3d1dbd9f-8b6a-448f-8042-7401f2258efa",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3f47f0e7-8d77-4736-8896-b38bdb33206c",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "1dd2c98c-8af8-4e2c-9359-52d549a5d7c0",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f2cf4b5a-1b2c-42b9-9e2e-230d756d0d6a",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "b06823e7-8699-49d3-8a64-a5ee93dbfa99",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f1f2e941-72e6-4c6e-8e65-83cdd9d77316",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "c64d59e3-aa01-4948-bda3-1f53d2cf2678",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9aa7a8f5-a309-498c-b6cf-7ec944d0affc",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "67d70826-4e0a-4ba6-8b19-01dd8cd07e61",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -3749,7 +3749,7 @@
         "onChapterExit": []
       },
       {
-        "id": "abb211cc-1ae3-4d41-9c6a-b1ce4a1cb38a",
+        "id": "8a124914-213d-4460-92b5-c938ffac5fce",
         "title": "A pearling economy",
         "description": "<p>From the 18th to the 20th centuries, pearling was the most profitable business in eastern Arabia. Men moved from inland to the coast to build and crew the boats, sailing for months at a time. <b>Sharjah</b> and <b>Ras Al Khaimah</b> were the first pearling ports; <b>Abu Dhabi</b>, founded in 1761, grew to 400 houses within two years, and Dubai grew fast too.</p><br><p>By the early 1900s pearling made up about <b>95%</b> of the economy of Abu Dhabi and other emirates. Many of today's ruling families owe their standing to it.</p>",
         "alignment": "left",
@@ -3768,122 +3768,122 @@
         "durationSeconds": 35,
         "onChapterEnter": [
           {
-            "id": "e27d99da-98d6-4b1d-a24b-f4643a3375dd",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "79fd6d8e-a6cc-4b6a-a50a-d2a999ac4053",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "09cb6864-1067-456e-8728-c5b6462de595",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "9e79c94b-cea5-4159-b881-12ec3933a71f",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "e9f0a6e7-f585-41c9-8878-cbb07801bb39",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "00c384b9-1c71-44e0-872a-480897dc9976",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a51a9a89-f00a-4349-adb1-d0f663f4ec2a",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "5abbaf96-89a6-4de1-b05a-6cc56ce00a0a",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2ff57fd5-099b-4003-8bf9-de17824c2e93",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "809e3371-43d0-4d95-b132-5b683c61cc33",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7095d800-e2ae-476c-b578-f95495cea4a7",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "c7d6832e-c28d-4b95-9226-06940bdea02a",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a3574be1-8307-4ec9-b93f-de1db58aec67",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "c076343e-08de-4bd6-a423-0885497e2338",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "33be014a-ed96-4626-a8e0-ff9df93f5724",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "364e82e4-dcde-4e4c-9893-5affd20239ed",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "9efc60f6-1334-405e-8ca7-321fbad71d19",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "a3efd9bf-d4b2-4c32-961c-7511c8b25f92",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0b9d8e48-3d4e-47e0-a11f-84a671bb2fd7",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "a2d66554-4403-460f-a61a-359e9c3df83b",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d7e19589-e236-4e55-a045-fe6b3bc7f97c",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "0e59a4f2-52a4-4c85-9018-835332e76212",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "11f76097-6f81-42e2-a72e-ff20ed805350",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "2d57b286-d3a3-4788-b0f7-c90de9b19fa1",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c6f01e39-359f-468e-8f77-72e95af2210a",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "b617062b-632c-4a61-bb6b-06f4cf6add2d",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "18510bf5-9c5f-4e75-815b-ff0f89a1314d",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "a81a1721-7c81-4899-89c1-9a139a7d3006",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3296c728-5b46-4bc4-b098-6a1e8f1392ae",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "f9c54122-76a2-492c-aafa-722fa2a39337",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1dad872f-1a98-47d6-ad9c-0611373f4053",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "3dbafd5d-d546-4126-b385-830a328a8090",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a761d6e2-0af0-4aaf-91eb-53fd38c0416c",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "513bba8d-48b5-4a54-be6c-5a03d273ac8b",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e6c95a24-f441-4065-a99e-0606b92b9ddd",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "6f24b8a8-e285-497f-ac7f-e41cba999a88",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ac95dbe3-5ba5-4692-a043-628469715c85",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "5dfc1d1b-089a-4dc1-83e3-933bfb773e6a",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2947cd1c-a99b-4c24-aaf5-b27e848ed102",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "08b9fea4-0881-4aa3-8d12-cd0d7a6dc782",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -3891,7 +3891,7 @@
         "onChapterExit": []
       },
       {
-        "id": "20c04f0c-e2b3-44a9-94c0-92107d3706e1",
+        "id": "0948caf7-5f42-4c60-b99e-353cf68ede5b",
         "title": "Houses of the pearl era",
         "description": "<p>Pearl wealth, and merchants arriving from Iran, Bahrain, India and Iraq, shaped the UAE's first architectural style in the 19th century. People settled in permanent coastal villages; the wealthy built taller houses for better airflow, and Iranian merchants built <b>wind towers</b> against the summer heat.</p><br><p>Homes of palm trunks and leaves (<i>areesh</i>) gave way to walls of <b>coral</b>, even coral wind towers (photo, from Chapter 11). Then the 'oil era' replaced the 'pearl era', though modern buildings now borrow its features again.</p><br><p><small>Photo: John Burt, Fig. 11.7 in Burt (2024), CC BY 4.0 (from Chapter 11): coral walls at Jezirat Al Hamra.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch11/fig11-07.jpg",
@@ -3911,122 +3911,122 @@
         "durationSeconds": 40,
         "onChapterEnter": [
           {
-            "id": "6c45707f-1559-4d67-8d0e-e602b160a0ba",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "f86525aa-4ab8-4cf2-be9d-8d46818628f6",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "a4e49f3f-545c-4b83-be6b-3fe7c1ce315e",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "978b290d-5781-4810-8a26-b7ba8b610e91",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "68a42b73-34e6-4e7d-afd4-06c4789e4385",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "59452674-c651-4944-a12b-6a4025487894",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7ae5c376-85a8-4461-97a0-c92379647d26",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "ce4132c5-65ff-49ad-9fbb-6af29e4ac2d7",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3fbf88e4-d0aa-4481-b905-035f4cea6b1a",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "715ba3a2-8cdf-48ef-a7c4-45168006a717",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "28abdcbc-8ebb-4f4e-b697-13472cc5f33f",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "109152c5-61b5-4600-a689-c3009c01d45f",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cd938f71-b929-4452-8a92-6c588fdd0f27",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "270334c0-f5f2-4e58-97b7-8ed9b93d8c8a",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "455f07d2-6832-4d29-8161-4528b6fa1220",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "310e36f3-fa64-491e-a57c-52cf64a89c2b",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "38d3b1d9-d9cb-4800-8600-4a9be344a621",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "e41502a9-04d2-414f-ac01-eb40cdf54a5c",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "08800ab8-1b60-4a27-b3d6-592a25b107fd",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "22df4262-2152-437c-8d5a-2cc98ddca040",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fd06119c-1848-4ae1-8e78-68306fd1579f",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "c9541c8d-874d-4e52-8607-a9f7109ba06d",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7d12bb2a-df3f-416a-bf16-307485d265b4",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "c3b125ca-b542-4361-befe-f52cd41c9cdc",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7d33dfb3-747a-464f-8d6a-b6e21b5ba139",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "3e0906b7-68d5-4c5b-a16f-b38583de9bc5",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9115037d-19e9-4c7d-832f-8e3d51ea5223",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "9b89b297-2799-45a5-a8a4-f3681eaa2300",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "323cddb9-e39d-4cf5-98e8-deb484a645bc",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "b095c751-11c7-45df-b3a0-38690059ccaa",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3533dbd9-76b0-44e4-a6e5-c792f14adf7c",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "d1eef10d-cefb-422b-857f-645ec71ce767",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b8b824d6-2f40-433c-914d-3ab11eb3d1d9",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "1df36865-067b-41c1-a375-c2e4eee23eb5",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2342fe94-b1d7-4921-9bd8-cce5a0da8740",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "5b9cbe6e-c136-4740-ad0b-94835984aeb5",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "81030b52-9b2e-48b4-a731-7bd200d3b4ff",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "98bb9e80-72aa-4850-ad0d-4cfe3d509fa2",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b78bc749-2751-46a9-89f5-d0842ab80374",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "17b320fc-b3c9-473c-b5d9-c116b69a9cd5",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4034,7 +4034,7 @@
         "onChapterExit": []
       },
       {
-        "id": "2d151df3-04db-4b6f-9f65-477922e6dd81",
+        "id": "0e103bdc-7bbc-40dd-a0cb-a90071de0ba5",
         "title": "The end of pearling",
         "description": "<p>Worries about overharvesting oyster beds go back to <b>1770</b>. Overfishing made pearls scarcer, prices rose, divers harvested more, and the spiral went on until pearling no longer paid.</p><br><p>From the 1930s, <b>cultured pearls</b>, an economic depression and the Second World War, then the discovery of <b>oil and gas</b>, ended the industry; it was almost gone by the 1950s. No one recorded whether the oyster populations recovered once the diving stopped.</p>",
         "alignment": "left",
@@ -4053,122 +4053,122 @@
         "durationSeconds": 28,
         "onChapterEnter": [
           {
-            "id": "2a58794d-9b7d-4b21-8361-c2b24a1f3fcb",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "4910cd19-01a3-4449-9bba-10a322fd18a4",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "4428bf21-6878-4b7b-9836-a2594e5314f9",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "0bfe2d5a-8b75-4269-b360-2a963723566d",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "8f61b5aa-4b97-4008-b65f-b5f45b9e8fce",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "ac641043-1d18-44d8-aa57-6843e51760e2",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8556f291-8b01-40c2-81e7-2c8641d1e123",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "43f0a192-0f6e-4fa1-85e3-f31d7f12b0e9",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4ad1e6f4-ddae-4abe-b6e9-fe848a488984",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "8f711031-b3f5-443e-980e-759bd8a61c79",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0.7,
             "duration": 1400
           },
           {
-            "id": "278c6a07-b63f-4d9f-87e1-1714dc632c0f",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "46f2dcb9-1029-4d46-8a26-c0aa33a20633",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8c2fefa1-31bb-450a-af36-3a629e22d623",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "41f104ca-0e5d-4baa-9870-947e616b09ae",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "af5d9a02-eaa5-4006-a696-4c53513c2769",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "0939e47c-343e-4f4c-a723-28e068d81906",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d792c3cd-916d-47f6-a20c-a2e2363b91dc",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "1a166965-c21f-4555-ad57-b03986418723",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dd0b10bc-6e9b-4706-abc7-a723e079bd6a",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "915363db-fa78-43c7-95c6-b9453d8effd6",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5006f5b5-40b2-4438-86a4-e4b8e2910e52",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "3b44f233-fb3b-421c-b8d6-c28addb88f8c",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "79b1f917-557e-41fb-8b2f-81037cdc6dd5",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "17697a5c-3809-4c81-ba5e-eff00f5c68c4",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "173d283b-f08a-48e8-8487-12716c2ff6ed",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "b9b4bf50-0649-4d3d-8037-260f4de3d33e",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c32cc0f2-d2ba-4d85-9395-a276b64c7a66",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "7646700e-4056-4edb-9f8f-c13610393d0c",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f801d04e-126b-413e-9040-77524e897111",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "fe915e19-b49c-4e77-9c83-eb60c0a1f3b2",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "216f12f7-f39e-4ee0-b086-61091c0b8a22",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "b7e7144a-01e7-4d74-ab9b-ba26b819ee2f",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e0128f33-0910-4c22-a02e-59a0a7255792",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "8ff06d73-19de-432a-bfd6-ebe6c9282596",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8685b6c4-5e43-442c-b18c-19a72267ea6b",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "1eb9a015-37bb-420a-bacd-82272e049c26",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f171d398-3793-40f4-b7c8-7fad9d99f34b",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "7b3d61a5-eed6-46b4-b680-4e103f9729ac",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "572fa08f-a18f-455f-aaa2-edc88e22558b",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "a9331f78-4725-44d1-99f7-fba852805457",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4176,7 +4176,7 @@
         "onChapterExit": []
       },
       {
-        "id": "805ad1fe-e933-4ca4-ab6a-3e15ff06eeb7",
+        "id": "d4f4ea2c-5067-4a0b-a790-2db0d062170c",
         "title": "The Gulf pearl oyster",
         "description": "<p>The oyster beds of Sharjah and Ajman are made up mostly of the <b>Gulf pearl oyster</b>, <i>Pinctada radiata</i>. Its square-ish shell grows to about 65 mm, with rows of sharp spines, mixed tan, brown and red outside and pearly inside. It clings to rock with threads called a byssus and filters food from the water.</p><br><p>At the pearl trade's peak, exports to London from Kuwait, Bahrain and today's UAE reached about <b>2,000 tons</b> a year, worth some \u00a3750,000.</p><br><p><small>Photo: Fadi Yaghmour, Fig. 12.8 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-08.jpg",
@@ -4196,122 +4196,122 @@
         "durationSeconds": 36,
         "onChapterEnter": [
           {
-            "id": "b3cadc63-4fbf-4288-9a60-eaef5e86353b",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "3337dd94-030e-496a-9f27-895392b2fde0",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "343bb5c9-05c9-45c0-8aee-255d4a496173",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "c12641f0-2abc-4aed-86a1-102d87240264",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9f2aec4b-ab49-47ac-9091-a6c79418808a",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "bfe09eb5-443c-4ec2-8362-e9bb3390b05e",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "100c5146-5d9d-408b-b2d0-f5dd78fb6d23",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "0e874fa0-1629-4e79-8975-3c9f417cb95d",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f48666fd-c4d7-4f63-b995-16317c72b684",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "5a6d569c-a844-4912-81ff-5b5e9e8b5112",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "32f1f9cb-24f4-4630-be56-cbf3a093cb28",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "b5b6bcce-67f1-4db2-8bd4-d82b88096400",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5e0611c1-975b-4c32-b8b9-be6c33da9f9f",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "61ccbdb5-4556-4b66-ab1b-bddb051db3b9",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "644f4add-8954-4cfa-b93d-dbddc8a600d5",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "f6a91837-76d4-47d5-a461-a6fe6c6d44a3",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5f380285-c535-420f-91bf-6d37d6789ee5",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "a97aaa07-b017-461a-945c-f78b3ea1ce83",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9e60de99-4c84-4332-9169-3e4c05d7a416",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "5d0297e3-37c6-4a8d-9889-376d4e4a2a21",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "cf3f75ff-b736-4e0c-8a5c-a2b5ecf445c4",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "f162b113-5c3e-458a-b695-44de8a8146ab",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8cb99a90-79bf-4926-85e6-690fcd265967",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "161157cb-a13f-4f97-a7fd-ad4a8180f485",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "22827fce-8803-4f01-9285-871a93e8552f",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "6e69de21-ad14-4dd8-be8a-972f4e5f9cc0",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "87efcd8a-6514-479a-a596-54ea980fd8c7",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "f6c0e4ac-d3d7-467f-a4d0-acf2ba2c1d33",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "53f12f9e-a3d4-4762-913e-08685b8fb15f",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "a1cdbb26-b77c-41a2-8cf9-6dd218bb0645",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "58f8e547-8b38-4e1e-b1fb-45ad233050b5",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "715c3489-dd78-4ae7-b67f-5f230d06c1f4",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d86583dc-c061-47b4-aabb-d87c59f10747",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "8616394e-501d-4faa-970b-ec5895dca1eb",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "644433f4-de58-4625-a135-3cb6ddb26d17",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "c7559c09-e76d-4307-a5b9-93922f400873",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ac2bbc5b-efa3-4167-b953-426e82ed42ef",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "9a133339-f397-4ab4-b818-8031f75690ac",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "69977aee-a4bc-44a2-b6cd-cc6eaf93f8fe",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "74cd1d39-d426-4313-8ae5-53988ee97a11",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4319,7 +4319,7 @@
         "onChapterExit": []
       },
       {
-        "id": "69dae90c-3758-4290-a9af-e1aad22a779f",
+        "id": "047b1036-0726-4d47-a0b6-fa702cffe732",
         "title": "Pen shells and black-lip oysters",
         "description": "<p>Among the pearl oysters live scallops and <b>pen shells</b>, <i>Pinna muricata</i> (photo): long, fan-shaped shells up to 30 cm, anchored in the sediment. Dead pen shells shelter small animals, and cuttlefish often lay their eggs inside.</p><br><p>The larger <b>black-lip pearl oyster</b>, <i>Pinctada margaritifera</i>, up to 20 cm, is scattered through oyster beds and rocky reefs. Around 1900, about <b>150 tons</b> of its mother-of-pearl went to London each year for cutlery handles and inlay.</p><br><p><small>Photo: Fadi Yaghmour, Fig. 12.9 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-09.jpg",
@@ -4339,122 +4339,122 @@
         "durationSeconds": 34,
         "onChapterEnter": [
           {
-            "id": "d6b73bca-c1da-4989-9bac-b9512a3b9563",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "bd6a4024-ca37-45b6-8a2b-286eea8ec38c",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "3643b3a4-dd7a-40a5-bea7-ec3da8d60a95",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "71535c15-46b6-4383-a37b-2f9dc7413e4e",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3b7cd6ce-e23e-4bee-8fc9-cf9ab43ead45",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "a2606587-8610-45dc-a9d9-ca20f6bdc1f4",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f0f2d24b-2084-4f6c-8536-485c6eed9642",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "f188e045-c59b-4c64-bb1a-bc01777f4593",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d4c7dcf5-c9dc-4368-b239-8c0373663fa2",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "41b1df01-2b80-419b-8fb0-89b79b61a608",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "89ca9451-056d-4d87-a55d-ffac6a586604",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "76442c09-cc32-40db-96b2-89ab771ac47e",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "55da1699-5546-466a-a1f9-c798705f5eef",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "0331f386-6368-4701-a041-bd12b11259df",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d849c244-d31b-44be-8592-2ca8473593e9",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "c1729868-b0ae-4687-893c-b51e96e34e1f",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f36dcfe0-bb80-4302-8bfe-2e24564971e4",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "1852609f-bf9c-4e04-a06e-82248387270e",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f7ad7c9f-7df4-4be4-be6f-be5cbf10d447",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "5e3bbb8b-4390-422d-84aa-8262b6598feb",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "2e3cde12-5ccf-4173-8a7f-aa286039687f",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "58e44165-2487-4eb4-a162-2a493852acde",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "14bad47e-d4c9-4554-b3da-e85aaf450125",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "ae4bff1c-00a3-4891-9c65-d367a6d2e068",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c393e12d-4400-4df8-ab16-2b585bdafe8d",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "0814b348-7fa4-45f1-bcca-0fc3d72cbbeb",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "93fece5e-70a7-417a-bc95-53161ef78893",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "e602b62b-f5e5-4c52-b857-048903960bd6",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9eb44651-cc8e-4f66-b510-79760909fe81",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "5c959b3a-c767-4788-a724-c8eb9ec44538",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d3ed5c6c-7a0f-43bf-ac75-cfc790f96036",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "6130e9ed-49bc-4b92-adf1-1dc104bd2ab5",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a2f30aa8-397c-46c5-bfac-85d06054973a",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "ae79087b-1797-42a4-ae22-5d9f3208cc3b",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5fd3d381-2651-4274-aa64-f384d7e7ad71",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "409f7fe4-05af-48a0-8b2f-929a6b8d4c4d",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8ec43bfd-de43-4958-917f-72bbe03da3c5",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "8a18971c-559b-42d6-bea9-8a575d241c5a",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "baea1507-2137-456d-a9de-430a7935cd17",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "1b5e93d1-a13e-42ec-b896-157ce84c95a4",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4462,7 +4462,7 @@
         "onChapterExit": []
       },
       {
-        "id": "987ff781-8e62-4471-951f-eff8d0e2a966",
+        "id": "24f755d3-204c-48a2-83f3-9c8cdcb0c1a2",
         "title": "Hooded oysters of the mangroves",
         "description": "<p>The sturdy <b>hooded oyster</b>, <i>Saccostrea cuccullata</i>, grows to about 7 cm, purple-black with pale streaks. It does not live in the submerged oyster beds; instead it cements itself to rocks and to mangrove trunks and breathing roots high on the shore, on both of the UAE's coasts (mangroves in green).</p><br><p>Edible but not eaten here, it filters the water and accumulates toxins such as heavy metals. Living beside highly protected mangroves gives it a great deal of protection.</p><br><p><small>Photo: Fadi Yaghmour, Fig. 12.11 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-11.jpg",
@@ -4482,122 +4482,122 @@
         "durationSeconds": 36,
         "onChapterEnter": [
           {
-            "id": "481dd03b-c3f0-4d5e-921e-da48bece1eb2",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "dbd4c719-e639-408d-8809-ee9cf20d69c5",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "a8dbfd34-0794-4774-a731-6c82007b4093",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "e8283fc5-6055-45e5-ab15-ec4cb7c825a2",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "60136d35-1e18-4d65-ad05-7e4b75db5b60",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "f66b7dc1-8fa0-4e93-835c-9b6e8dfb71fc",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "45f642ca-7848-49e0-8fb9-0f16c960db10",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "8b824059-5ffc-4964-8681-60c89ce550c4",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "da074b2a-85b9-4918-98c3-67c3ed2e7cf9",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "62a7acd7-7d14-41c0-b3b5-2dcb851c0ac1",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3cadf8c4-7370-42f1-91d3-6591b2cf0c58",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "a173361e-ee4c-4f02-a4fe-ea687c0458b3",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a0e7ce87-ef50-4fc1-b22a-8636f2c9c88b",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "0d7dcf24-8ce3-4b75-b428-1f6aabe4c466",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7cdfea0a-762e-44da-b2dc-56fbaeae4a4a",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "4d6815c2-4bbd-4739-bfe5-252895137669",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "007faa1b-6b6a-436b-b360-080eb0a67f49",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "dfadd043-b6d1-4a5f-aac7-a6bbb7b10e4a",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "978564bc-1cce-4635-944d-996b1a04d1c2",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "94355616-c077-4779-969b-939ae33003d3",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "df9f2669-02a0-4392-a06a-b5dd63a587e6",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "8082ab7f-9246-40c5-8dd1-486ed073894c",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3b094b98-3d1d-438c-84a3-1436089d4985",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "f2ff68f2-bff9-4e47-8b9b-3cc593d55f87",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fd1788f6-9561-4043-813e-4f82bb936948",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "e476dc7f-a2f7-4822-beb1-8f1c97215fe9",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "71180d70-a945-4a5d-a3b1-8ca7bf4fb0c0",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "1904b823-2f07-454c-8769-5ee6a60c97c7",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d8726ec3-ebbb-4515-b124-dc1ce84efbcd",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "c104d0bf-ca5a-44d6-bde8-458c48ec716a",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d60887eb-c30c-47f2-819f-1fe5bc2e1993",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "ad200db8-044d-43d1-a68d-981c5a7c4dd3",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a88c451a-90e1-43a1-832f-982443b64882",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "4ffc509e-a936-4307-aa57-5825276dea02",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bd676631-d041-4ae5-bb05-c488c82be096",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "d25127b3-c081-42cb-8022-fb09b8f2a4d3",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4bb8156f-5cba-40ba-9303-23a20e115f0d",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "eab20b2b-71dc-4ed7-9ae8-b467e8c7b4db",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ecb73638-a499-4f02-936a-86705586f54a",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "5e7672c3-b268-42ce-8c6d-1b3381d91744",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4605,7 +4605,7 @@
         "onChapterExit": []
       },
       {
-        "id": "cc69473d-510c-4f06-ab79-f7b257051079",
+        "id": "5eec7db3-7231-4b66-99b3-a572a078e07a",
         "title": "Oyster beds and oyster reefs",
         "description": "<p>Oyster habitats form where masses of live and dead oysters cluster and their shells fuse. They occur worldwide, from the shore down to 800 m, and in water from brackish to very salty; muddy water limits them. <b>Oyster beds</b> rise only about 0.2 m above the seabed (left), but <b>oyster reefs</b> can rise up to 6 m (right).</p><br><p>In the UAE they grow on both coasts, near shore and offshore, on <b>hard</b> bottoms such as submerged rock cliffs at Khor Kalba and on <b>soft</b> bottoms.</p><br><p><small>Photo: Daniel Mateos-Molina, Fig. 12.12 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-12.jpg",
@@ -4625,122 +4625,122 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "435e7c6c-223c-40f8-ae14-a0e7fbe818b8",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "d9c64cca-478d-4333-a9bb-e359cc3b6695",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "576ee868-e3a3-4584-9502-a44c71fac23e",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "b90e4aeb-d425-4f89-b9bb-2a7700f3ada7",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "36c15fad-083f-42fe-a0ba-70fb06484e55",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "9244d817-ea5f-42fa-a2d7-8854f7c578fb",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "838c6264-fe88-4dd8-89fb-3931a8f71810",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "bf424e9b-8dc2-424c-9603-a14d0737a946",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "acadd5f7-2a94-4e4b-81bd-6b15a6a397f1",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "308fa267-c657-4d9d-8ede-7c67b35c6c1a",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5a851723-9337-499e-a486-4465be82dc04",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "5bb88328-d132-460a-964f-19770412213e",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ca398e47-9399-4eb1-906f-c2743c99d4bb",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "a84979b7-7029-4429-a570-c2bee7f4b71a",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "aa9a384f-e674-4521-bc9c-a490edc589ea",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "dda10b2d-9e8d-4c6c-a99f-86be41aed123",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2b85ce23-a95f-4e00-a048-ad183ff6cfa1",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "7660defc-29ec-4155-a2f1-3b52dbd15167",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "dcdfbe5b-8fa0-4d47-9d91-79a1b9be3bf3",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "c19a8358-4c23-432a-9f71-da0ffd1d4084",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9be840cd-4330-47f0-8068-67d5f7ac2111",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "f06dba4e-358c-4cd5-b107-23d09f12a404",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "43239eb6-1ab0-4874-8fed-5d32cc7fc4fe",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "89dcbfed-f7fb-4c73-99fe-8cab854983a0",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fa717d9c-b45a-4738-9466-4b0456c8d65e",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "58582187-3fd3-4d2b-95e8-785c41a4e4a2",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3c1f42a9-6ea8-498e-8fb3-cd972c02ba9c",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "12346705-8354-434b-b137-7daefe15a91e",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5a53ea84-7f2d-4ee0-a603-89b2d8540535",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "caf4ad99-257f-49c5-9992-3b4130665eed",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c6c43cc6-ece4-40ef-a41b-8c933641e777",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "f8ba565b-956c-41c4-bdc9-4ddf58cbeba5",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3d5aab97-cf18-4565-bea4-159dc4620bd7",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "d60c185e-46fe-4f70-a1da-890a8b04eba6",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9d3650a6-4bb7-4c6d-8416-04b3965669f1",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "0e182bb2-859f-4df1-a46d-7ab8b03058f2",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9b193342-8574-4756-8f7c-31e14af6bd73",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "eef11150-9ce6-4c1f-b884-9b4712f189c7",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2a59b16f-5226-4c72-af82-1b01669ac554",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "bea0e56e-d748-4f76-8dfb-ab273fc8a4e2",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4748,7 +4748,7 @@
         "onChapterExit": []
       },
       {
-        "id": "7530e8d5-be05-439b-9e19-60189eeb2dd6",
+        "id": "13c2f720-8cca-41c2-9e0a-e3ac9e4bb331",
         "title": "Better mapped in the past",
         "description": "<p>Despite modern technology, the UAE's oyster beds were <b>better documented in the past</b> than today. Historical charts of pearl banks show about <b>3,000 km\u00b2</b> of oyster habitat in UAE Gulf waters, <b>80%</b> of it in Abu Dhabi (gold circle).</p><br><p>Development and heavy overfishing have reduced some Abu Dhabi beds, though large patches were seen recently. How far offshore beds extend today is essentially unknown, but plenty of young oysters in shallow seagrass and seaweed beds suggest offshore populations are still abundant.</p><br><p><small>The circle has the same area as the figure in the text; it is not the habitat's real outline. The historical chart itself (Fig. 12.6, British Library, Open Government Licence) is not reproduced here.</small></p>",
         "alignment": "left",
@@ -4767,122 +4767,122 @@
         "durationSeconds": 44,
         "onChapterEnter": [
           {
-            "id": "54c5f8f5-05f1-420f-abaa-b1a62c0718b5",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "9e4d8dbf-fdce-4726-82f0-a2b6668d5d62",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "9ae86abe-5149-4a49-99a1-68b3834356f6",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "fbca0ebf-7389-4f78-a07e-5d80399c9906",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "8b230678-8054-4ea4-85f2-54cf66f588ae",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "02605c05-9737-49e3-a74a-92227fcb7f77",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d8da26d6-6620-435a-86e1-64e36e356259",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "17c2661d-6b49-4ef4-9664-b12cbca21ff1",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e8c90e74-0ec8-4a44-bf43-101fb57e6003",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "cf90afa4-8717-47ff-a570-9f47221d88b3",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "17f9e87e-1b7c-4489-98f8-07787cf6bbb9",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "f0245557-dfd3-4243-a3b8-7153ea43004d",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "779de728-06b1-430a-8b09-5cec041146c4",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "76ddb8f6-2474-47ca-9d6b-167abd9d7fa8",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d585d5b1-7cc9-499a-8905-af7921e12a3a",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "ad46d552-32cc-4e7c-870d-2b514d8f9369",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cb581f12-20e5-4cc3-ba7c-7f3341a37532",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "c50b3795-e353-4b12-9f11-5cdee4071c7f",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "93e291cd-3a40-41e4-88b1-50833eb36df5",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "297c1f4c-e5e2-455c-8ed7-d2df2f502aa7",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "04173df4-af34-428c-8c03-3847ab97a40d",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "977dad8c-3342-437d-a17b-99c87c6ca248",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1c955639-f787-446a-a11e-e6290c244612",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "9af370a0-910c-4fce-b742-b4f6e2af645c",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "dac040ab-a406-43fd-9162-d16303b88daa",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "d9e1510d-983b-4df2-a981-ed585cd7220a",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f2e7edaa-73a3-43ca-a48a-fd91bd1b4880",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "48462212-df85-4708-94b9-c80a1b3cedbd",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f9a830d3-cb4c-49d1-83eb-814a3bb990a0",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "d0d910cf-d7a2-4b38-8c45-a8e12ad18687",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f8f889c0-7da2-4f8a-b46d-57e8308d716d",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "ecd9c20b-f640-425d-9431-9ec9c9a3f80a",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f12f3297-bc94-4bbf-8aeb-8ef7235f840e",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "dd4798f9-99b4-4d4d-a938-8872c97114f8",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "394fd861-3730-46f0-9a19-9cf75400ccb8",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "b81e0460-85af-49e1-a5ab-dfbcd52bbc91",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "da1c7dac-ddeb-4687-87ce-1d2b41bb0f5d",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "71f7e414-4f9e-4941-80f0-f21f7208c031",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "40b403c1-860e-48ac-bcae-9c63e4320923",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "dc5d1825-38df-4aad-8ed6-2cd15dec76c4",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -4890,17 +4890,17 @@
         "onChapterExit": []
       },
       {
-        "id": "be083367-631d-4bb0-a2a0-ee0cfb4f5401",
+        "id": "f2debe8b-cf1e-46d9-994a-b1c5ce4ebba2",
         "title": "Mapping the beds again",
         "description": "<p>In 2019, scientists mapped oyster habitat down to <b>12 m</b> deep along the Gulf coasts of Dubai, Sharjah, Ajman, Umm Al Quwain and Ras Al Khaimah. They charted <b>40 km\u00b2</b> (teal circle), with the largest patches off Dubai, Sharjah and Ajman. They combined satellite images, fishers' local knowledge and drop-down underwater cameras.</p><br><p>This is a baseline for spotting change. The 3,000 km\u00b2 and 40 km\u00b2 figures cover different areas and depths, so they cannot be compared directly. The biggest gap is water <b>deeper than 7 m</b> (map: depth).</p><br><p><small>The circle has the same area as the figure in the text; it is not the habitat's real outline.</small></p>",
         "alignment": "left",
         "hidden": false,
         "location": {
           "center": [
-            55.0129,
-            25.45
+            54.3258,
+            25.3
           ],
-          "zoom": 8.4,
+          "zoom": 7.4,
           "pitch": 0,
           "bearing": 0
         },
@@ -4909,122 +4909,122 @@
         "durationSeconds": 41,
         "onChapterEnter": [
           {
-            "id": "8bc8c053-0c7b-4a82-aead-b528a3ae06ed",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "72f4ed72-5df4-4946-88a0-0f5dbdfb177e",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "a45f7f07-13cc-4445-8d65-e60337e7ebc1",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "99451cb7-cb4e-454a-8aa6-cc56e3c243bd",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ba6741b7-a446-47e0-a6ba-b10a59c7a02b",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
-            "opacity": 0.55,
+            "id": "ba82aea3-8140-4c64-9c87-b23f633d182f",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
+            "opacity": 0.6,
             "duration": 1400
           },
           {
-            "id": "5e36f059-351e-4efa-b6fa-9c399926e9c1",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "41dfc442-e42b-4e16-b3f4-5b65c712f3c3",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "649808d3-36c4-4df6-92b3-5a8c40dbbae8",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "f7d10424-5730-4899-b0d1-8ab8621d66c9",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8efb690c-4d79-4fac-ba28-a17ce62594ae",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "300d9852-057b-44a2-8fd7-dcfd30fdad86",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fcd0126e-db67-4079-8d1f-4a2576b46eec",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "69ce0773-28ea-4af9-8c38-32302b717330",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bb521bd8-b62d-440e-bda5-88408bf5ae55",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "351a11ae-54b8-41fe-9cea-5c55a1612830",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3b59810e-beb8-4179-ba69-a3e4f054191e",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "9f032438-6d4b-4569-9a2d-9dab6d90d871",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7461d3ac-a455-4714-8f57-343a134d008c",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "bc0bf535-3455-43f8-bf9e-c4d6073d6215",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "eec93b86-b8dc-4641-b1ea-36599320d981",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "4a86210d-59e3-4e87-b9dc-70d465a9da29",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "70e992a1-d094-45d3-828a-2d118609bbb2",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "c77df896-df93-4616-b89b-2ac28b1aab40",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d3c2bbb2-8419-4973-b1cc-996f567baf19",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "56b2b9ee-2917-4038-86ba-a58b13ab76cd",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "0fb6de00-cc6d-4430-96eb-badf23b38ddf",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "7ce3ec19-1df7-4884-b1e3-722d74b34ba0",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "1a5700e6-b2ee-4561-ae22-7941b4195714",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "418a8810-82d9-4867-a372-16bcc6a8e6d8",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d4c54d6b-0324-463d-ab03-63241d6401d6",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "14c356cd-b080-46b6-ae34-a44df9918f97",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "07a677b6-d777-41cd-a9f5-fd99e93d01f7",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "7af1f64c-d077-4257-8871-8b66d414069c",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1fe5a75a-8536-4c02-a8b8-f89f02b436e7",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "a5f020ad-1a18-4d94-aad9-b4577caea7a6",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2b39d994-4059-4d36-bccc-c1fb692cc91f",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "90ce3fc2-07b4-4c26-aa17-1cf66afc4e9a",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c2fe6d5e-a722-4340-bdbd-d8ae8f6f558d",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "5c803fc2-1034-4c26-8a2b-8377e5500cfe",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5032,7 +5032,7 @@
         "onChapterExit": []
       },
       {
-        "id": "d4e41c1a-00f9-4118-9841-b288a6a86279",
+        "id": "1a57e3b3-019d-4695-8956-554bf48af449",
         "title": "Few species, many uses",
         "description": "<p>The UAE has at least <b>80 species of bivalves</b> (two-shelled molluscs) in 20 families, including at least 11 oysters. That is only about 2% of the Indo-Pacific's 3,300 bivalve species and under 1% of the world's 8,500, though the true count here is likely higher.</p><br><p>Extreme heat, cold and salt, plus the Gulf's isolation and young age, keep diversity low. As in corals and fish, species richness and density fall from the <b>Strait of Hormuz</b> towards the southwest (dashed line).</p>",
         "alignment": "left",
@@ -5051,122 +5051,122 @@
         "durationSeconds": 31,
         "onChapterEnter": [
           {
-            "id": "24462dde-1934-4f2d-a907-5ad371f44a6a",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "a9bcdf0b-00d7-4848-8167-60761c65f858",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "3f968680-fc36-432a-aeeb-233aec970f68",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "cead4bad-b77c-4a9b-bd96-13aefc41e9fa",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "78fefdcd-b725-4405-aae9-287fa0200321",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "9206d5a0-7dcf-4564-8aa4-d24ece706a5f",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "079c7090-ea98-4a40-b364-62a2298f658f",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "03e34891-f698-4a7e-9e4a-5b7fb754aeb5",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d8c77a5b-6fad-4d60-b6c3-f6d39473ca4c",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "d7c424a1-4296-4ebf-b975-3129c8bd2269",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5dda9b16-92d1-43b0-8e51-18c80e592206",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "981cf405-ddc6-4c6d-87b6-b4343429cf84",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "358148da-d9be-46bd-8509-e6596441445d",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "24c75fb3-bfb1-45df-b602-24db76dc54cf",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3e09a445-8e6f-405b-a0be-b6f771304d21",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "95703d71-90e0-467f-ab4b-aec3c2c147a7",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "348d6d3d-dd2a-4f64-8b24-e2c6f72c76f0",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "1dbe9b67-17f9-495f-a521-0c6a15194b87",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5f9d089b-b1de-422f-b3d5-9004c9e09bdb",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "987d094e-4e6a-4d36-aa03-450e022929a7",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5cb2c1b8-eb8e-4bd0-8293-d3684bf79a93",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "526e490e-ca1b-4e15-a0ee-604fad39d1b6",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "618dde66-7c25-44cd-bdc2-73d34427dd0f",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "b45ff20f-ba6c-4be1-8274-8f91736785bd",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7bbc679d-4e53-4279-aa93-623321c4655d",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "33f83b66-c91b-4a81-9acb-36f74cc450c0",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0069c606-c932-4555-9cc3-9e062fa55b8d",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "cf1413ad-b345-4af8-908d-c64ad985f664",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "163c96c4-f503-4ed5-aa58-e00e263af733",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "8abf464d-5db9-45d0-8802-9ba43c4a3b3d",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "b13f8af2-ceef-486a-8cd9-8e3f200c3c6b",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "e5ffc83c-e04a-4b44-ba78-75eaf433a0e7",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "2461dee9-70e3-4709-92a6-ca383a80c432",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "b8dc46de-0ca9-40d8-b76b-143047887be8",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "97b57760-6785-4b08-b235-dc0db553a2e0",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "8c16e3c2-b9b6-4e30-8669-86117371f843",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "245ff7e2-65ec-4ac5-9cdc-c8d0dd47b74b",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "6419ecef-82ca-4173-89d5-3eb099b3e110",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1811ac56-5032-4ab5-a3e2-37966b4d29b6",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "e9347a50-c39c-450a-8df9-8869ab326639",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5174,7 +5174,7 @@
         "onChapterExit": []
       },
       {
-        "id": "589ee363-80bc-40e7-8607-86ab185b6059",
+        "id": "eb608848-4dbc-4995-b6f0-988125dde719",
         "title": "Fishing grounds and fish nurseries",
         "description": "<p>Fish, sharks, rays, molluscs and crustaceans spawn, feed and grow up in oyster habitats, making them <b>essential fish habitat</b>. Fishers use mostly <b>handlines (46%)</b> and <b>gargoor traps (41%)</b> to catch favourites such as rabbitfish, mackerel, emperors, groupers and snappers, for food and household income.</p><br><p>Fishers in Sharjah and Ajman, interviewed in 2021, said the beds were healthier and more productive in the past. Over two decades they have seen the beds shrink and catches fall by <b>over half</b>, blaming overfishing, coastal development and pollution.</p><br><p><small>Photos: Daniel Mateos-Molina (boat) and Ivonne Bejarano (fish); chart from Rita Bento, unpublished data; Fig. 12.5 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-05.jpg",
@@ -5194,122 +5194,122 @@
         "durationSeconds": 42,
         "onChapterEnter": [
           {
-            "id": "0027f64e-210a-4d88-968a-a0db81d9d60e",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "69d52553-7d14-47fd-bf15-cd3e2ec34e71",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "52cf9c86-f5e6-4f99-ae1f-d470b4391394",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "0bd20c63-3a04-47fa-a8d7-db1122295b8b",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a66f9a87-f72f-4f1f-98f5-29489d3d62c7",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "f6d886da-2026-474a-aebb-36fb6062c53a",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "49b4e1d8-501d-482b-8c19-2e03cc51961a",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "1769e581-2988-47fe-aba5-736552088a9d",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9fe8038d-3ffe-40b6-92eb-4cb3b6eb8568",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "eeba29cf-4af6-41d8-b04a-9284c0fd93b3",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "884be355-b9d3-40f8-a485-2215a32d6653",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "6db18e5e-7af5-42e4-9f85-c55ad3cf9866",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d1d0b658-d5d3-4345-848d-8df829c0f6c4",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "095b5bf1-6d59-4072-8ee2-b2cd083aaadf",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7790ca4e-5278-4878-9399-7c5afe3078dc",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "7de98999-035e-478f-9d1a-8d5f303c2f5e",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "42c64a2a-fbf2-4985-b803-e254082c810b",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "bf246420-2604-41ae-a477-171e66c591b8",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "36c184a4-9b48-431d-be4d-c97bf2c70d2a",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "465ef13e-a4e8-45fe-8c3f-c9cc011f7a9b",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "d04b5d1f-2102-4eea-a994-0983716a45e8",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "c4a6f5d3-e03a-49a4-ad27-ce6d3399ae69",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6fc66a60-bbe6-4d66-97aa-fe1ee6e698e2",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "4a58751c-b314-4c39-96e4-c7c39ffb3121",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b9a1b0f8-ba20-49ac-b36a-cc28df93c4c2",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "af3c06aa-6bad-4cc2-aabb-120719bcaeb2",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "574cb510-0c49-4191-a4b2-49e40f11dfca",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "6abb4691-88b1-4d01-b20d-6f0699da773e",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "194d93a6-ddc9-4ba8-8514-d65c7f2c4008",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "c882cc2b-56ad-411a-a98b-f8cc53eff82f",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "79adaba9-c034-4184-995a-09f34b81e7a7",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "a7ae51fe-0722-4a41-8cad-7022a1bdd511",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c60089a0-5d5c-4fc2-ad6c-9139a68bb272",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "72c4c3c7-e565-4d34-b13c-478a4e6fbbbb",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "801d5ed4-487d-48d1-ab30-03ccffaf3795",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "f08d65b5-b84e-401f-aa63-a6a81dfbf1b4",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2c06da56-6f2a-4045-aeff-58c2389aa4fb",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "4419d6b9-443f-445e-b676-d72482fccee1",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4f5faa48-6224-404f-ab7b-611ec7519bb0",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "c16a8c70-f383-4e86-b186-4cd1db56df9e",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5317,7 +5317,7 @@
         "onChapterExit": []
       },
       {
-        "id": "2583fbee-1b12-4c80-8289-74255f5cf700",
+        "id": "474a5578-5bbf-4ebc-9ad6-47dc8c46eb86",
         "title": "Life on an oyster bed",
         "description": "<p>Surveys in 2021\u20132022 found UAE oyster beds busy with <b>pearl oysters, groupers, emperors and snappers</b>, plus catfish, cuttlefish and repeatedly sea snakes (photos).</p><br><p>Oysters thrive in crowds. They spawn together, releasing eggs and sperm at the same time, and their drifting larvae settle on clean, hard surfaces, guided by chemical cues from other oysters and films of microbes. The more mature oysters an area holds, the more larvae it produces, so a healthy bed keeps itself going.</p><br><p><small>Photo: Ivonne Bejarano, Fig. 12.13 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-13.jpg",
@@ -5337,122 +5337,122 @@
         "durationSeconds": 35,
         "onChapterEnter": [
           {
-            "id": "59b132bc-4b99-4a79-82be-a08927c9018f",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "efdccbe2-ec7a-445c-a714-7ee0a54f63af",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "6a7c1b71-3fb4-4c83-82fb-24b00b8f26c1",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "e3153d13-99da-4cde-ad7e-edd08360fc2f",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1d9de16b-7eb3-4ee3-a3f2-a8329306c54c",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "0baf8248-8d78-4efc-8bc6-a8f3295645b5",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "28ef9e8f-d8da-4c6f-a01d-e302f838f0ac",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "7db0c658-d1fa-4409-9118-efe0eedeb003",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c7931a5e-d8ef-4d96-bbb9-26b32fa0dc7a",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "c926b553-859a-4211-adad-4441218a55d5",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c9199350-5247-4c22-8d57-3c9753fae062",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "15c78886-df18-4654-970d-a12c6f84eca8",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c91d6553-dd34-49fd-8212-93158cdfe714",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "997490ae-97cb-44c2-969d-b8244b74e61c",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f8643e0d-e63b-4d65-a4d3-63d82666a95a",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "16cd5f78-b204-4863-bda3-5cd7dc775155",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7db4e726-314c-41ff-be11-94a8e6d1782a",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "dbb7fa18-aa48-4907-ab7e-6749e5c1880e",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b971db65-5cdb-4fc6-97a6-3247181a2ccf",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "38129cab-e86e-4bce-8f8f-93e2f4e3949f",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6248b92e-312e-415c-8a7e-8f5cf058281d",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "2dd307be-4e7e-4269-baee-494ae9fec248",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "348a37a0-c67d-42f1-8598-210dfdbe4679",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "a09574bd-d6a6-45e4-98ac-6e5f5a215216",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9cc978ad-2acd-47e7-a16c-8230e15d089c",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "c1973f1b-d0bb-4636-af7c-275ff428cb71",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "deb0456f-324b-45f3-845b-715413efe539",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "8f46a435-c5fb-4701-a549-c187868e7aea",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "378eeaa2-6199-441c-ae5d-fdaa5ba91959",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "3c326c67-f0ed-4926-a989-8c22a62899ad",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "eb8f6360-af7e-431a-97a9-7b5f8d454028",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "dff7dbd5-d560-4559-8437-febca9febc42",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ff6a4851-f358-4d6c-9195-11a4b14726a6",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "909d0b10-59a3-421d-996b-ee9eaa699959",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "4c02bdbb-3cc2-4769-9003-566edcf23f0e",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "2eb0bcba-ab0b-48c6-be2f-1951977e977f",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "02651d43-b16d-4123-8c7e-2d0fcf6e8670",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "86abfed2-41ee-4cc2-a03e-76bb75491ed1",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "84271837-a32d-4af9-b7b3-0e54994e1737",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "a620deeb-647b-431b-b360-e04ab180482d",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5460,7 +5460,7 @@
         "onChapterExit": []
       },
       {
-        "id": "77716002-4c02-4a17-a868-deccea734389",
+        "id": "93e1a636-9ff3-49a9-b8d2-f800a67f3565",
         "title": "Filters, buffers and plankton",
         "description": "<p>Dense oysters <b>filter</b> the water, cutting murkiness, nutrients and toxins. Their structure also <b>buffers the shore</b> against waves and currents, helping saltmarsh, seagrass and mangroves grow, which matters where over 85% of people live near the coast.</p><br><p>Since 2021, a study of oyster beds off Sharjah, Ajman and Umm Al Quwain has found <b>117 kinds of phytoplankton</b>, the microscopic algae at the base of the food chain: mostly <b>diatoms</b> (57%) and <b>dinoflagellates</b> (38%), present in every season (chart).</p><br><p><small>Chart and micrographs: Nadia Solovieva, Fig. 12.14 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-14.jpg",
@@ -5480,122 +5480,122 @@
         "durationSeconds": 36,
         "onChapterEnter": [
           {
-            "id": "9ba49dd4-234f-4d6c-939b-37f009d98132",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "83787e29-4969-4004-b6ef-1c9aaa6ce3b9",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "64008ca6-3b25-4048-b56c-3ff8535aef0e",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "a8823562-b0fb-4e4f-a9a7-b988e39c2e02",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3b509f33-d955-4f18-b4f3-d525dd19beee",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "d8c43306-8196-4e9b-a0b9-ed5296478a87",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "bddb2729-eb2e-4625-bef9-9eaff5884958",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "ce1f0ca9-e124-4f20-8c3a-dd471b4997ff",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7e46b097-2ad8-4ea8-a845-774933552186",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "0c5680b8-6c82-42f2-8648-35837367d917",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b9ce1af2-2787-426f-b65c-ffd42546a0c5",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "cc8032b0-4e16-4c2d-a31b-a59494927b63",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6c5b51ae-dd2b-4f00-a410-c5b5005e8cc1",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "dd636ab8-73d9-41cc-9896-88d108ea15bc",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "336e2c71-3615-461c-97c4-4738daf65065",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "dd8d5d9c-0094-4031-aa54-35bcc1b8252a",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "53055e9d-e71d-477b-be8a-47b52e4cd77e",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "0be23548-0c81-4849-bd69-664829ac14cb",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3a9434f6-5bdd-4360-8a13-8620482c515d",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "7e69c715-85fd-4350-903f-2e6b892ec08a",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "94ddcf7a-8b28-4117-9674-7e98bcf1f19e",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "cc9e7354-a985-4a57-8d70-631c8a7228d1",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "49a950d7-2124-489e-acde-6dd196861c6a",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "0a26da25-1594-47ff-90a6-2665d879ea9b",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4b0b5848-2152-4dc5-8558-17836593f9ed",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "6cac303d-ab00-4936-86fa-22656dbf3cc6",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "87dfa0c8-c97a-4884-b7ef-f7459615eae9",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "f2d46ae7-f2d1-40f1-881e-5fc7a336e390",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4bffe6b9-5030-4532-a675-03f5525ba6f8",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "cca7fe65-8452-44ef-a21d-d4492ccebf4e",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9040d2ff-fd18-4ad4-a2b2-909d11fd54e0",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "7530e084-3da7-4f0f-8385-cd358d800b96",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "088fe483-8057-453b-ab2c-18de6bc2fdaf",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "8edf4fdf-b50c-4706-be83-f54a0d78b5b3",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "909184f7-c06d-40a8-8939-f5372aca4e55",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "79862500-884c-4f3e-b4b1-a37108bbc83f",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8a5eb7e4-0186-4ea3-a4ff-2b60cd82ef4d",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "940161c3-e4cf-433a-9a59-5e5c716e7739",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ebcfbcab-93fe-4bb8-88c8-e2d5cbe34457",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "106c400e-e755-4ac2-9f7b-62af6a6c365d",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5603,7 +5603,7 @@
         "onChapterExit": []
       },
       {
-        "id": "1db044d5-205e-414d-aa44-e773a2208b4b",
+        "id": "12fadcf5-5857-4b14-879e-dd75f0b943d7",
         "title": "Sentinels of pollution",
         "description": "<p>Because they filter so much water, oysters store pollutants and make good <b>bioindicators</b>. Gulf pearl oysters and hooded oysters have been used to track heavy metals and other chemical pollution, and in 2007 the regional body ROPME proposed a 'Mussel Watch' programme for the Gulf.</p><br><p>Five oyster patches off Sharjah, Ajman and Umm Al Quwain had <b>good water quality</b>. But <b>microplastics</b>, mostly black and blue fibres, turned up in both the sediment and the oysters' flesh.</p>",
         "alignment": "left",
@@ -5622,122 +5622,122 @@
         "durationSeconds": 30,
         "onChapterEnter": [
           {
-            "id": "f0c008fd-3feb-4cf0-bca7-8e1af14bc0ba",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "c9328ed5-4f8b-42ad-b22b-e3091a332d9d",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "4055e426-17ab-4412-a41c-e24cd0cf3747",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "52dfb610-f3d9-401e-a54d-03367f4578d4",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0a697480-c52b-4602-9ceb-24f340bdb138",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "1eb262bf-c892-4f7a-a82c-614f39b2d0a0",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "61b9695f-081e-4ed2-922c-0a5a338e8856",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "b3a47b60-0c7d-42c9-9dbd-4da4f5952aae",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "264514ef-bdd8-401e-b42f-d2e372ea0cf6",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "e0c1951d-08e4-4637-a322-b10b83e4eb4d",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d5192e67-5509-4850-943f-0d18c81c65a6",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "4f23e693-25a6-49ea-8e43-d2ca6d5909a3",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "289476b8-e2ab-47ae-89fa-abc086c07dc7",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "dd388163-def0-4f42-b3d2-09efe91accd7",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1fe3f975-b4d6-4336-87f9-6fcfd2d5c449",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "bd592d52-4cf3-4e81-9276-0ed3848c7bf6",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c359a5f6-2a33-4118-bca1-75b417e78912",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "9ca38dee-eff3-4b33-a530-96b027accbb5",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "61bd3073-b99e-4363-a378-8bc14caf5c4e",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "62e02493-d7a2-4f30-8806-908674b94b81",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a86f05d4-f7f8-4b84-8100-11a234755742",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "c0987bb2-97d4-4448-88cf-18779a71614a",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fa3195ab-48f0-4309-a9de-b625e2fcf779",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "3d3f0bad-4c12-46bc-b08c-bde2d352ae01",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9f1d5a10-8377-42b4-91e6-24793c7fab45",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "efb9d7b8-666e-4f80-b2a1-ab92bbd2bd25",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7f693561-d512-44ae-a5ef-8e88357a0082",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "66cfad53-34a0-4467-b1a4-fbe1c2f7d1a4",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "61b4a7ee-4d5a-41ea-b2ab-651520dbb60a",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "22a9f68c-4d0e-4db5-b864-8ec344d6b538",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "afde471b-17bf-488e-a966-f2cf42d9d084",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "ce332d01-549c-4cef-9a5d-23f27e5b8a20",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2abfdbc4-47fc-4664-a742-db8ecadf0601",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "349bacd8-96ce-4b78-89cd-12280fbe24ef",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "aeefebee-7490-4fb9-86e2-e99dc64928a2",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "34271bd0-56eb-4743-aedd-5c4a2ccf9609",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3d43305a-6cc8-4667-9708-e7673dd2705d",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "3456499c-d2fd-4f6b-9408-781560968cfb",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e3ff5e51-1c16-4332-87d4-149c7997b2ba",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "d7260f40-aad0-4369-a719-bea72eb04751",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5745,7 +5745,7 @@
         "onChapterExit": []
       },
       {
-        "id": "4b967df5-094f-4d0d-9640-47038d321c7f",
+        "id": "975c1e44-e10d-461c-ad13-7dd8cf0d88fc",
         "title": "Red tides",
         "description": "<p>In 2008\u20132009, a bloom of the fish-killing dinoflagellate <i>Cochlodinium polykrikoides</i> killed thousands of fish and mammals along about <b>1,200 km</b> of coastline in the Gulf and Gulf of Oman, causing mass die-offs of molluscs and forcing desalination plants to close. More blooms followed in 2010 and 2011.</p><br><p>A bloom of <i>Noctiluca</i>, which can strip oxygen from the water, appeared off <b>Dubai</b> in January 2017. Several potentially harmful species already live in the waters over the northern oyster beds (photos), and blooms may become more frequent.</p><br><p><small>Photos: Nadia Solovieva, Fig. 12.16 in Bejarano et al. (2024), CC BY 4.0.</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-16.jpg",
@@ -5765,122 +5765,122 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "72090c25-411c-4884-b9ca-27244c638ca0",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "a26c60a2-48e5-43aa-b4f8-3a66d1adfe13",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "80eead5c-8339-4f49-bfb8-a06b70e0e6ce",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "016b532d-d88c-4d91-8a76-202cfba0d93e",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "cc23a458-ad34-4b26-ad43-0803b76f3372",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "e56072b4-7f02-40dc-b9bf-04736754ec18",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4cdc4b25-e99d-45ce-8af2-2957baeb2fb3",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "fbf6f1a3-f05f-43cf-8bf5-bdceb96142cb",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "1349e6f4-5200-4532-b439-beade888e792",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "64399418-0751-4fd9-94c3-67201b2bc345",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "181d1a81-7361-4cef-8f86-fd050811162b",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "f026318a-4cde-4c37-bdb4-74e0d29040fb",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0ce56913-fae9-44b3-8f51-d4d12cb41221",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "e7c9a406-6124-4933-857b-b21a79023d9b",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "18183730-7147-4a30-9ba4-d29c979a4b47",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "8752de99-6da0-4c34-8443-19cf4d158d1c",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e735da59-b1b3-462b-a6b4-34d96ca844bc",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "eb67d9c5-f13f-4e7c-8c9d-48d835bcd94a",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f0963068-6fd1-4847-89fc-ad912123a11f",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "5401ffba-488f-43d3-9533-2fd49f05acaf",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "30092c09-3868-4938-b411-cc78a64c952d",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "8faf9d08-88d3-478b-a2c4-96377ad4fbe2",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7f274c47-a096-4f30-a6d2-cd6230099eaf",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "ee3e34d1-585e-4fdb-a5d9-9ec8f3ed765e",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fe264c17-e398-42f6-8fd1-1ea4fd204b1b",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "dedd720d-ca26-4c03-9371-4d746d8230aa",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4aa847db-0a1e-44c0-8e0c-c07a6769e326",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "093f45c8-3d53-483d-9904-eace1fc16af4",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "96e51272-04fa-4346-85e4-67c6fd09b593",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "6ea6f196-e367-43c9-9b4a-79d23c82c3e7",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6c54c7c5-c7b5-4fca-ada5-5168421a9859",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "8112ec74-c0f8-4139-90db-fa12ab8d6467",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f5965b63-9293-44a0-9061-300fb625663e",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "69d96bfb-a0a1-4cd1-b1d8-83f85080a745",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "95777ac6-2b15-4be2-844a-580b491be88e",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "f7416dea-e7f1-4f65-b354-326c156ab9da",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "d2326ca6-fedf-4ec5-b522-9e68f1715ecf",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "51e9a6e4-5552-4c79-95d5-2e51b4452a5c",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9da99404-3e03-41de-8b58-fa1b9b59be26",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "1e3a4651-3d4e-49aa-8e51-c614075f0cc6",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -5888,7 +5888,7 @@
         "onChapterExit": []
       },
       {
-        "id": "721e6d62-e4eb-4c70-964a-b814d0c96990",
+        "id": "67947303-cf4f-40b7-ba79-29de1da414fd",
         "title": "85% lost worldwide",
         "description": "<p>A few centuries ago oyster habitats were extensive around the world; today they are among the <b>most endangered marine ecosystems</b>. About <b>85%</b> were lost in the last century, more than coral reefs, mangroves or seagrasses (chart).</p><br><p>Overharvesting, habitat loss, disease, climate change, ocean acidification and invasive species are to blame. In the Gulf, <b>Qatar</b>'s extensive beds have suffered dramatic loss, and patches off <b>Abu Dhabi</b> have shrunk.</p><br><p><small>Chart: Fig. 12.15 in Bejarano et al. (2024), CC BY 4.0, from Beck et al. (2011), Eddy et al. (2021), Polidoro et al. (2010) and Waycott et al. (2009).</small></p>",
         "image": "https://maps.edgeoinnovations.com/assets/nhe/ch12/fig12-15.jpg",
@@ -5908,122 +5908,122 @@
         "durationSeconds": 38,
         "onChapterEnter": [
           {
-            "id": "2aae2817-f347-4644-b23d-20050cbfde64",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "7f23f74c-d2a3-4729-97eb-0998d4127bed",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "628b08b8-69f4-4035-9ac3-715881804104",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "77d53ed9-dac0-4377-898f-82b1227a5548",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "67a23dd5-600e-49d1-82c6-3bab7edabf7a",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "a6ecd8f1-dc94-4cb5-8ff0-68f51257c61d",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "3e95d46d-74eb-45e4-88c0-c95b09fa4d08",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "3e4f18d1-961a-496e-ba6d-e779c3309661",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "2e5cb3a2-5880-4200-924d-a9b180d71a3a",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "906fd89c-4a7b-4e51-9f3f-0d1936254adb",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d91d784a-dbc6-4883-a287-be82570c919d",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "96b23883-2b69-435b-ab7c-e09183602739",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b6ce27f5-2bf9-45ed-88a2-7f8ad4ba4d6e",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "b0d09cbe-865a-4bfd-96e5-6a7cefaa0c13",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e6271918-173a-4d0d-a05d-2993a01e6d79",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "73d90233-8a97-4512-8e3d-083fc1dff3b9",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "6b66ac52-29c3-4d81-b178-873fae2bb9b5",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "7791f03b-731b-4e2c-8583-ba7ad46addf6",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "cd9652c5-d6af-4a1f-a1ba-0975c4b62e86",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "52d2fd1c-2f27-4f56-94f3-294c90087d87",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "802117d6-523c-41ab-a238-46864c9eab34",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "37a9dbc7-e902-424a-a8ce-f66fac47bf84",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "05476db7-7d00-47a2-b344-5741ce379a30",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "8d8041d3-50bd-4859-9445-e72cba744ded",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4e35dbb0-1249-438c-9372-c671a9b6a052",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "22b5ca10-f7bd-4914-84e9-54078c3d2891",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "645632df-0841-4bdf-aba0-dd292de766c4",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "af2ed027-3e61-4578-a799-76fefbc4da81",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f263bf28-394f-4035-944a-b57db1e03799",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "55180c66-7adb-4c53-b168-adbe0cacd5ab",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "17df73fd-403b-4907-ac3d-fe065041f2ac",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "e3d3e76a-87ab-4dd0-8f4f-376139a52bf5",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "d1c76d8f-7f7b-40f0-a394-6e4425dd18d9",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "ab7dc71b-c6d5-485a-83ae-c0ce43f50d26",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "c86c8e9d-acbb-45c3-b8ac-8e0fa972e07c",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "1aeb214a-a75d-4014-a2c7-0bfe44d11419",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a243ab09-1676-4a66-af99-fb77436cde9b",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "b104e6cf-de6c-4ca2-8655-9098c2d050b1",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "57cd1f2a-253a-48ca-ae3e-33a928ddb779",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "a337b2b2-f8d2-4a14-8c7f-6196c947dc0c",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -6031,7 +6031,7 @@
         "onChapterExit": []
       },
       {
-        "id": "f7524bd3-ab24-490a-b350-7d03224ffb27",
+        "id": "2eaa235e-751a-45f0-8b67-5ce913e5261f",
         "title": "Treasures left unprotected",
         "description": "<p>Oyster beds are among the UAE's <b>least studied</b> ecosystems, and up-to-date maps of where they are, and their condition, are scarce. Experts agree that <b>80%</b> of the known oyster habitat should be protected, yet the beds mapped so far do not overlap the UAE's marine protected areas.</p><br><p>Apart from general marine laws, little protects the pearl-oyster beds. Fishers and scientists suggest extending protected areas or creating new ones, in line with the UAE's commitment to protect <b>30%</b> of land and sea by 2030.</p>",
         "alignment": "left",
@@ -6050,122 +6050,122 @@
         "durationSeconds": 32,
         "onChapterEnter": [
           {
-            "id": "3a0cc2c5-fb38-40f8-8f83-49566646ad6f",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "c0472d96-5977-4fb1-9d32-4e816aff3361",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "976e4d80-222d-4293-a140-cf138b6f4a51",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "74d16f7f-9fb4-4a0b-a07c-3b4e9175ff74",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "f62aa74f-9efe-4abe-97fe-2dc57f3799fa",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "fa3a2cf5-8874-48ef-be65-2cb0a53d5f1e",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "de2451d5-a8cd-4e09-87e5-364b7b88c5ad",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "b0cadbe0-2b0f-4f1a-9883-86be3410d42a",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f943f6fa-a0e8-43bf-bb61-72ca67182e83",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "dcce311f-cae0-42cc-a308-e35bbc68f609",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9b717c8f-b590-4ac8-8112-28dde3888ff0",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "04f086e8-6aad-43e6-9847-fd282d4d99a7",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7bc6b8b6-1eda-46c6-9c6d-c202234a9980",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "e40b4ab7-e250-4325-a980-a08ae61f3dd1",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e65807a8-c8b5-4012-9339-a6bf2342b065",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "8828f327-1df2-4890-88fd-d9a387c0d01a",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "f1913e2d-19d1-4471-8271-98c2776afdb2",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "2174496d-375c-4ac1-a5fb-447019e3739b",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "e410b952-57ed-46bb-96da-9513ca00f4c9",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "a03e0160-3376-4101-9207-265a0cc066b0",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "55cdab03-f890-4218-a1ca-ffce1578f41d",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "93d48aa7-3b05-48f5-8962-5faa424bfa8c",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4b2d26cf-2453-44e3-886c-6a663881f82b",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "e1429ff6-b74a-4099-a994-8403321fd890",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0.6,
             "duration": 1400
           },
           {
-            "id": "9bdb5fe9-76a5-4317-a9aa-92e667e9ced8",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "eb04650b-a369-4008-94a7-ae7ddb586af7",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "99cd5529-af4f-4349-8fed-3a5bdc2cfb06",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "f0e83509-edf1-45d8-9061-fb62d66ad987",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "07578af2-b664-4934-9abd-ec14a24d87ba",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "b7f3f435-64ef-4a10-8219-b093654c7d5b",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ed294ff7-0c53-45c5-a8d4-ea5c6b27b59c",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "07da05f9-5798-4310-af3d-cc555f57d7e4",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4b490acc-8125-40b1-9ae8-a5a10e868e44",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "ebcbe1f3-335c-40fd-80e0-6ce03b58c4f6",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a579be62-a3a7-4842-b1a7-a5a21adb2522",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "32c7e85a-0320-4cb7-8646-231c80c68fc8",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7f52998f-5e19-438f-ab3b-eef1e85c8406",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "b878e73c-9b7d-4e3c-b3b8-7fc4695e5324",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ea8ba537-c973-4310-b50d-f4d2f7eba680",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "e004d81f-27c1-47ad-a90b-7c66c332a5ee",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }
@@ -6173,7 +6173,7 @@
         "onChapterExit": []
       },
       {
-        "id": "e37f250d-c50b-4c00-9244-7442878f44be",
+        "id": "7c7fe8ce-7ba7-403d-adaf-2f27ce17872f",
         "title": "Oyster farms and restoration",
         "description": "<p>The taste for oysters lives on. A farm in <b>Fujairah</b>, running since 2016, raises gourmet oysters to eat, and a farm at <b>Al Rams</b> in Ras Al Khaimah cultivates pearl oysters, aiming to bring pearling back to the UAE.</p><br><p>Scientists have identified sites where <b>restoring</b> oyster beds would be a nature-based solution: more food, better coastal protection and cleaner water. They call for scientists, fishers and policymakers to pool what they know, locally and across the Gulf.</p>",
         "alignment": "left",
@@ -6192,122 +6192,122 @@
         "durationSeconds": 30,
         "onChapterEnter": [
           {
-            "id": "2cd0b08c-6a6d-4ec9-97c8-9571fdb1f985",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "cc1650ad-b662-4252-bd16-a287b036f5ea",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "90e916de-10b2-4267-9304-7e6ff42fcbde",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "c6ca839a-06ed-43d4-93bd-cda1414b13e4",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8485f259-1518-49b6-864e-d91e087b87b4",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "70dd94a2-e479-4df0-b377-674906d12666",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b0d19ae1-9ec3-49ec-a067-afc4cd37d5aa",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "91cf1fd3-d137-4ec5-925a-2641c4c324bf",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "222826d8-703c-43fe-92ca-257685567577",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "0f04394f-b300-4f86-bb62-ce7d98e814e0",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4685a4bf-2964-4347-85e6-0800f70210db",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "e4cb800e-f684-4414-9223-d52c21c72d7e",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "82ec9d13-15a4-4e7d-9ad9-c6036bd0759c",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "8dfbe99a-ddf7-4d43-ba93-5040241db795",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "de2352de-eb18-4b65-bda4-5f6e0da6a8d7",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "a85ab282-7b62-4383-9fbb-a61540ea6865",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "9b241715-6a80-4f62-9192-1da422cc1a5d",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "b2f6d717-96ab-4c09-9ea5-e1d34d7c0609",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "043bd5a1-c5c1-4938-aa3f-69318ca9c9d9",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "6a9a51f6-4f75-4e05-a977-94ba0d110c7c",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "5fb011bf-b5f6-450f-a510-872b2c287fcd",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "576dd65f-2f4a-490d-b29e-62410c7e0027",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "573d7837-3f4d-480f-89e9-a31b8fdd7fc2",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "85a79b84-8a46-4a0c-9fb3-e8a9d747a7c6",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "50f97d71-8c45-4274-8479-6532ae3ac391",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "c7b9e8fa-efcd-4c88-8fdc-60a729207ba0",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "814bc917-6bf3-44be-925b-36eeb606f259",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "55c16789-521c-4a13-a139-3e1a45098c7f",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "24f922bc-8ae2-474c-988b-7e590a5ac238",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "78924b33-ffca-424b-8af3-f05fe0ef2151",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0a2e31ce-2916-49c4-b7ea-623246bc0aed",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "18a89672-bfc2-4cef-8662-ae5e91e8bd70",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "121eba2c-737e-463d-a239-db2b8776872a",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "fc41df72-ad29-4565-a7b1-394648f39e30",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "81fa1bb0-92dd-4d2f-82f3-c457d42b8872",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "c5c5e1a4-b1b9-473d-9275-0b16a1d89656",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "14238ef0-4b5a-44a7-899c-34d7de820e41",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "8a245284-38df-4d21-9552-afff4795d275",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "4fc1cf8e-d5a7-4254-b25b-b2d77464f3cf",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "5cd7c5e7-af3b-45cb-96f0-56c755ad6047",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 1,
             "duration": 1400
           }
@@ -6315,7 +6315,7 @@
         "onChapterExit": []
       },
       {
-        "id": "48a9802f-fa85-47fd-8cae-fbabbb687d8f",
+        "id": "86254ada-9ea2-4809-9512-ab3fe3098498",
         "title": "Your turn: read the oyster beds",
         "description": "<p>The UAE's oyster beds built its first economy, and they still feed, filter and protect.</p><ol><li>Why were oyster beds better mapped a century ago than today?</li><li>Name three services oyster beds provide besides pearls.</li><li>If you could protect one area of oyster beds, where would you choose? Why?</li></ol><p><small><b>Sources and credits.</b> Text adapted for students from Bejarano, I., Mateos-Molina, D., Knuteson, S.L., Solovieva, N., Yaghmour, F. and Samara, F. (2024), Oyster Beds and Reefs of the United Arab Emirates, in J.A. Burt (ed.), <i>A Natural History of the Emirates</i>, pp. 353\u2013384, Springer, <a href='https://doi.org/10.1007/978-3-031-37397-8_12' target='_blank' rel='noopener'>doi:10.1007/978-3-031-37397-8_12</a>, open access under <a href='http://creativecommons.org/licenses/by/4.0/' target='_blank' rel='noopener'>CC BY 4.0</a>. Photos: Denise Krebs (CC BY 2.0), Adelina Kutterer, Mark Beech, Fadi Yaghmour, Daniel Mateos-Molina, Ivonne Bejarano and Nadia Solovieva, as credited in the chapter (CC BY 4.0), and John Burt (Chapter 11); some cropped. Left out: the wind tower (Fig. 12.2, CC BY-SA), the historical pearl-bank chart (Fig. 12.6, Open Government Licence), the 2019 habitat map (Fig. 12.7, Elsevier licence) and the black-lip pearl oyster (Fig. 12.10, CC BY-NC-SA). Circles show areas from the text, not real outlines. Depth and mangrove maps from Chapters 4 and 7. Places approximate, some from Wikipedia and archaeological records. Coastline: Natural Earth. Satellite imagery: Esri and partners.</small></p>",
         "alignment": "left",
@@ -6334,122 +6334,122 @@
         "durationSeconds": 79,
         "onChapterEnter": [
           {
-            "id": "54ddc2fe-6dee-4afb-a570-492524e0176e",
-            "layerId": "562f9c45-f84e-4f13-809b-f8202d494e94",
+            "id": "b1fff5d1-5910-4935-bc56-ba5bd82b2951",
+            "layerId": "0899c55e-df49-40d1-b08c-4e6dc9142146",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "ab302dfe-6f6b-4f65-9828-0f97d2252385",
-            "layerId": "b4e57c23-8624-40dc-9b7d-a6418ff4d407",
+            "id": "38221b84-1996-4065-9c55-4dd2fd4fdfd1",
+            "layerId": "fd186fc5-8d02-41ab-b79e-4ed3b7930dbe",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "d57f5751-535b-4a85-828b-738880965d96",
-            "layerId": "6183b2b0-9b63-4944-bf10-f963fa8f51d3",
+            "id": "ee60584c-9a23-499b-a288-ccc57384dc0b",
+            "layerId": "e6fff17e-8515-493a-b667-1da6a03c0d38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7f9f733a-bdb4-4ef6-92f6-aa273bfb935b",
-            "layerId": "0ae853e9-2343-43fa-8654-768efd05182b",
+            "id": "485043ee-7acc-467b-a6ad-ce8391e0c626",
+            "layerId": "d2cce69c-db98-4e3b-be78-bb402077a059",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b6380c0a-fcb9-4d3a-ab68-4bff872ff9a4",
-            "layerId": "83a6cce6-7d67-4471-b0d0-23d29f13e562",
+            "id": "c712a28a-5d12-465f-b104-9ed0190a0da7",
+            "layerId": "aaf3d38b-9e7b-4c16-adaf-13344d21eb38",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "14c072a4-6dfe-4742-84a6-e96f03f7e6d9",
-            "layerId": "3984e578-0f87-4350-99ae-58efb2567386",
+            "id": "87996852-08e1-4b2c-9734-522fd41baa58",
+            "layerId": "33bd0971-40f1-48c9-b97c-ccdd210c216c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "639726a3-efb0-4102-aca6-a1fe0e55b5d1",
-            "layerId": "622cdbee-03d5-4275-b643-225abdb8b1c3",
+            "id": "c3287394-23c2-4ffe-bb48-5eff7d9b938e",
+            "layerId": "fe00d026-a25d-4269-a297-348c6e18e3c8",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "ca3b9cc8-3882-4edb-b547-5cc57fe2b955",
-            "layerId": "81b55bbe-b102-4e1a-a2b7-c75602dcbf82",
+            "id": "082520ff-7f6d-42f3-87c9-088be7ff910d",
+            "layerId": "16ed5887-e4e4-424f-9f63-c55ffd471240",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "0c46c866-8088-410e-aa3d-130036874df1",
-            "layerId": "80e3e331-5841-4dd8-a63c-900753d1f8c7",
+            "id": "5e854b9b-6ee6-46a0-909f-dda75b67125e",
+            "layerId": "8821bfdc-c4ae-4c6c-9df9-90fe55b31e03",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b9591d67-7130-4dcb-b9d3-8614306aff9f",
-            "layerId": "75ced142-4828-4fc1-947e-9e6b62c6c061",
+            "id": "bec73243-3b37-404d-a1cd-4d095f9cfe1e",
+            "layerId": "4f6e60c5-a837-4eba-a8f4-902140e8f5f3",
             "opacity": 1,
             "duration": 1400
           },
           {
-            "id": "09f1a0e4-7fab-4d6e-9edb-9d25fff0c873",
-            "layerId": "fd79e6ca-e3bf-49f1-b556-75d9ded8959a",
+            "id": "7f8b7391-9c77-44a1-9f44-832aef38ae31",
+            "layerId": "d6796fc3-254b-46bf-a3af-758a9bc4652c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "afd0442c-29bd-4b9f-8ae1-6146de42fff2",
-            "layerId": "b97275a3-461c-489e-a7e6-b0ff8169d1d0",
+            "id": "1b8a9b65-6a35-480d-855c-9b834ba748a6",
+            "layerId": "1eeca93f-857c-4f72-877f-a9b6d210b1d1",
             "opacity": 0.5,
             "duration": 1400
           },
           {
-            "id": "31fcbf11-0dcc-4cad-8850-f380fb5a0afb",
-            "layerId": "6464533d-2a66-4a78-b984-6f64e437bba8",
+            "id": "0ee93092-8c18-41f7-a8a4-605b98f410a6",
+            "layerId": "e1a09bc2-5f72-490c-a6da-5fed84d6f76e",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "7dc45988-cd62-4da8-bc8e-7c0ee435992b",
-            "layerId": "2a97133d-6e6b-490f-870a-4d9571872a54",
+            "id": "863c8880-c233-4038-b85b-a2b70932264d",
+            "layerId": "accff781-69dc-4511-b87f-d78c13398682",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "8adac4ba-09cd-4bfb-b591-4c82d6c1bf53",
-            "layerId": "b6292e47-d7a4-4da8-83c9-909da3844ff9",
+            "id": "904262ca-7aa9-42ce-adca-7171215f6595",
+            "layerId": "6ee1e989-94eb-4543-aae0-c19beafc455c",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fc14897b-12f6-4211-8177-2795c2b44079",
-            "layerId": "6d4c8630-fde5-4c16-9976-f6893cdc8cdd",
+            "id": "4c1c85ae-828e-4633-86d3-acfd0e754a41",
+            "layerId": "814436ae-b9d8-4983-9aa6-32d239343c70",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "fb2767e3-a079-490d-9e5d-8b88d3a24557",
-            "layerId": "998cc186-5306-4055-90af-3ab670173367",
+            "id": "1b94b4c1-b989-457b-9b63-9e3f2760fc99",
+            "layerId": "c0c095fd-3011-4d44-a9bf-725e166f5cb2",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "b636e86a-f06f-4346-9ce7-e5b0cf7ef632",
-            "layerId": "8e2ea1ad-2e5e-4c0d-9d0f-c07be8c309b9",
+            "id": "d0d897ea-315b-4643-abf7-714b3999cc8d",
+            "layerId": "fcc83606-6e22-42ac-8cc1-d646c5f3496f",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "065838e0-8cfc-40a4-a924-9499e8e467e8",
-            "layerId": "79b9c150-acec-45ef-baf4-e4327c708784",
+            "id": "2efe5ebd-a18e-4092-9f5e-58b578aeaecc",
+            "layerId": "0c9ae1ef-792a-4981-b72d-c75c0954b3fa",
             "opacity": 0,
             "duration": 1400
           },
           {
-            "id": "a0f6ad06-7737-4c96-9630-883c00f6670f",
-            "layerId": "4b2c532d-69e1-4179-aa2a-c75ca85058ad",
+            "id": "973c78e2-2ee6-4ab6-b783-3d0dbc8818de",
+            "layerId": "af3001e1-95a7-4494-b235-e6ede5456b95",
             "opacity": 0,
             "duration": 1400
           }

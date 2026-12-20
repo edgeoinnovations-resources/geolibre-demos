@@ -101,6 +101,15 @@
    "blurb": "The world's hottest reefs: east-coast reefs after cyclone and red tide, coral-stone houses, reefs lost to the growing coast, Sir Bu Nair, record heat tolerance, bleaching and the push to restore.",
    "project": "projects/natural-history-emirates-ch11.geolibre.json",
    "geolibre": "natural-history-emirates-ch11.html"
+  },
+  {
+   "key": "ch12",
+   "eyebrow": "Chapter 12",
+   "title": "Oyster Beds and Reefs",
+   "author": "Ivonne Bejarano et al.",
+   "blurb": "The habitat that built a pearl economy: 8,000 years of pearls, pearl-era houses, pearl and hooded oysters, fishing grounds, filters and sentinels, red tides, and beds left unprotected.",
+   "project": "projects/natural-history-emirates-ch12.geolibre.json",
+   "geolibre": "natural-history-emirates-ch12.html"
   }
  ]
 }

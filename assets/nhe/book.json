@@ -173,6 +173,15 @@
    "blurb": "Five sea turtles and nine sea snakes: nesting hawksbills, green turtles' coastal highway, loggerheads, olive ridleys and leatherbacks, sea snakes at their western edge, threats and rescue.",
    "project": "projects/natural-history-emirates-ch19.geolibre.json",
    "geolibre": "natural-history-emirates-ch19.html"
+  },
+  {
+   "key": "ch20",
+   "eyebrow": "Chapter 20",
+   "title": "Sharks and Rays",
+   "author": "Aaron C. Henderson & Shamsa Al Hameli",
+   "blurb": "Skin of tiny teeth, mermaid's purses and nurseries; reef sharks, rays and cryptic species; whale sharks and tagged lemon sharks on the move; Emirati fishing traditions, the fin trade, lost sawfish and new rules.",
+   "project": "projects/natural-history-emirates-ch20.geolibre.json",
+   "geolibre": "natural-history-emirates-ch20.html"
   }
  ]
 }

@@ -155,6 +155,15 @@
    "blurb": "Over 4,000 arthropods, many new to science: night-flower moths, beeflies, springtails, velvet mites, camel spiders, wasps, dragonflies, Arabia's biggest beetle, and the threats they face.",
    "project": "projects/natural-history-emirates-ch17.geolibre.json",
    "geolibre": "natural-history-emirates-ch17.html"
+  },
+  {
+   "key": "ch18",
+   "eyebrow": "Chapter 18",
+   "title": "Marine Mammals",
+   "author": "Ada Natoli & Shamsa Al Hameli",
+   "blurb": "Whales, dolphins, porpoises and dugongs: how they returned to the sea, two seas with different faunas, dugong country, coastal dolphins, migrating whales, threats and citizen science.",
+   "project": "projects/natural-history-emirates-ch18.geolibre.json",
+   "geolibre": "natural-history-emirates-ch18.html"
   }
  ]
 }

@@ -128,6 +128,15 @@
    "blurb": "58 species and counting: rodents, a surprise porcupine, little-known bats, foxes and cats, lost leopards, tahr, gazelles and oryx, newcomers and ferals, threats, protected areas and how to study hidden mammals.",
    "project": "projects/natural-history-emirates-ch14.geolibre.json",
    "geolibre": "natural-history-emirates-ch14.html"
+  },
+  {
+   "key": "ch15",
+   "eyebrow": "Chapter 15",
+   "title": "Birds",
+   "author": "Oscar Campbell",
+   "blurb": "468 species at a biogeographic crossroads: mountain owls, desert larks, mudflat shorebirds, island seabirds, farms and wetlands, desert adaptations, migration timing and Important Bird Areas.",
+   "project": "projects/natural-history-emirates-ch15.geolibre.json",
+   "geolibre": "natural-history-emirates-ch15.html"
   }
  ]
 }

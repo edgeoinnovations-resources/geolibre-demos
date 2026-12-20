@@ -119,6 +119,15 @@
    "blurb": "Some 600 native plants: families and names, floral regions, ghaf and acacias, mountain endemics, and how plants beat drought, heat, salt and moving sand, then pollinate and spread their seeds.",
    "project": "projects/natural-history-emirates-ch13.geolibre.json",
    "geolibre": "natural-history-emirates-ch13.html"
+  },
+  {
+   "key": "ch14",
+   "eyebrow": "Chapter 14",
+   "title": "Terrestrial Mammals",
+   "author": "Jacky Judas",
+   "blurb": "58 species and counting: rodents, a surprise porcupine, little-known bats, foxes and cats, lost leopards, tahr, gazelles and oryx, newcomers and ferals, threats, protected areas and how to study hidden mammals.",
+   "project": "projects/natural-history-emirates-ch14.geolibre.json",
+   "geolibre": "natural-history-emirates-ch14.html"
   }
  ]
 }

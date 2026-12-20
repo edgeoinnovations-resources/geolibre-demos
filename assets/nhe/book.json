@@ -191,6 +191,15 @@
    "blurb": "Nearly 500 species, from gobies to sunfish; why the Gulf of Oman is richer; fishes of mountain pools; mangroves, seagrass, reefs and oil rigs; smaller fish on the world's hottest reefs; 8,000 years of fishing, threats and protection.",
    "project": "projects/natural-history-emirates-ch21.geolibre.json",
    "geolibre": "natural-history-emirates-ch21.html"
+  },
+  {
+   "key": "ch22",
+   "eyebrow": "Chapter 22",
+   "title": "Human–Environment Interactions: An Archaeological Perspective",
+   "author": "Timothy Power",
+   "blurb": "Six landscapes and how people lived in them; 200,000 years from Jebel Faya to the fertile coast; herders, the first farms, aflaj and oases; camels and caravans; pearls, dates and the slavery behind them; refuges and booms.",
+   "project": "projects/natural-history-emirates-ch22.geolibre.json",
+   "geolibre": "natural-history-emirates-ch22.html"
   }
  ]
 }

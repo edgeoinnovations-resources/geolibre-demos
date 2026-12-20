@@ -164,6 +164,15 @@
    "blurb": "Whales, dolphins, porpoises and dugongs: how they returned to the sea, two seas with different faunas, dugong country, coastal dolphins, migrating whales, threats and citizen science.",
    "project": "projects/natural-history-emirates-ch18.geolibre.json",
    "geolibre": "natural-history-emirates-ch18.html"
+  },
+  {
+   "key": "ch19",
+   "eyebrow": "Chapter 19",
+   "title": "Marine Reptiles",
+   "author": "Fadi Yaghmour, Johannes Els, Clara Jimena Rodríguez-Zarate & Brendan Whittington-Jones",
+   "blurb": "Five sea turtles and nine sea snakes: nesting hawksbills, green turtles' coastal highway, loggerheads, olive ridleys and leatherbacks, sea snakes at their western edge, threats and rescue.",
+   "project": "projects/natural-history-emirates-ch19.geolibre.json",
+   "geolibre": "natural-history-emirates-ch19.html"
   }
  ]
 }

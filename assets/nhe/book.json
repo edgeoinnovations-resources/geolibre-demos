@@ -92,6 +92,15 @@
    "blurb": "Seasonal underwater forests: rocky shores and tidepools, living mats of the sabkha, the shift from corals to seaweeds, summer die-back and a stowaway Caulerpa.",
    "project": "projects/natural-history-emirates-ch10.geolibre.json",
    "geolibre": "natural-history-emirates-ch10.html"
+  },
+  {
+   "key": "ch11",
+   "eyebrow": "Chapter 11",
+   "title": "Coral Reefs",
+   "author": "John A. Burt",
+   "blurb": "The world's hottest reefs: east-coast reefs after cyclone and red tide, coral-stone houses, reefs lost to the growing coast, Sir Bu Nair, record heat tolerance, bleaching and the push to restore.",
+   "project": "projects/natural-history-emirates-ch11.geolibre.json",
+   "geolibre": "natural-history-emirates-ch11.html"
   }
  ]
 }

@@ -110,6 +110,15 @@
    "blurb": "The habitat that built a pearl economy: 8,000 years of pearls, pearl-era houses, pearl and hooded oysters, fishing grounds, filters and sentinels, red tides, and beds left unprotected.",
    "project": "projects/natural-history-emirates-ch12.geolibre.json",
    "geolibre": "natural-history-emirates-ch12.html"
+  },
+  {
+   "key": "ch13",
+   "eyebrow": "Chapter 13",
+   "title": "The Vascular Flora",
+   "author": "Gary Brown & Gary R. Feulner",
+   "blurb": "Some 600 native plants: families and names, floral regions, ghaf and acacias, mountain endemics, and how plants beat drought, heat, salt and moving sand, then pollinate and spread their seeds.",
+   "project": "projects/natural-history-emirates-ch13.geolibre.json",
+   "geolibre": "natural-history-emirates-ch13.html"
   }
  ]
 }

@@ -137,6 +137,15 @@
    "blurb": "468 species at a biogeographic crossroads: mountain owls, desert larks, mudflat shorebirds, island seabirds, farms and wetlands, desert adaptations, migration timing and Important Bird Areas.",
    "project": "projects/natural-history-emirates-ch15.geolibre.json",
    "geolibre": "natural-history-emirates-ch15.html"
+  },
+  {
+   "key": "ch16",
+   "eyebrow": "Chapter 16",
+   "title": "Reptiles and Amphibians",
+   "author": "Johannes Els, Salvador Carranza & Andrew Gardner",
+   "blurb": "60 land reptiles and two toads: sand-swimming agamas and skinks, Hajar endemics, the UAE's only endemic vertebrate, the Wonder Gecko, four vipers and how to protect them.",
+   "project": "projects/natural-history-emirates-ch16.geolibre.json",
+   "geolibre": "natural-history-emirates-ch16.html"
   }
  ]
 }

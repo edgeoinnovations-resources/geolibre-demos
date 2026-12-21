@@ -330,7 +330,7 @@
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#3b82f6",
+        "fillColor": "#ffd400",
         "strokeColor": "#ffd400",
         "strokeWidth": 2.5,
         "strokeWidthUnit": "pixels",
@@ -477,7 +477,7 @@
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#3b82f6",
+        "fillColor": "#00e5ff",
         "strokeColor": "#00e5ff",
         "strokeWidth": 2.5,
         "strokeWidthUnit": "pixels",
@@ -624,7 +624,7 @@
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#3b82f6",
+        "fillColor": "#ffffff",
         "strokeColor": "#ffffff",
         "strokeWidth": 1.8,
         "strokeWidthUnit": "pixels",
@@ -774,7 +774,7 @@
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#3b82f6",
+        "fillColor": "#ff9f1c",
         "strokeColor": "#ff9f1c",
         "strokeWidth": 2,
         "strokeWidthUnit": "pixels",
@@ -924,7 +924,7 @@
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#3b82f6",
+        "fillColor": "#ff4fd8",
         "strokeColor": "#ff4fd8",
         "strokeWidth": 2.2,
         "strokeWidthUnit": "pixels",
@@ -1071,7 +1071,7 @@
       "style": {
         "minZoom": 0,
         "maxZoom": 24,
-        "fillColor": "#3b82f6",
+        "fillColor": "#b100ff",
         "strokeColor": "#b100ff",
         "strokeWidth": 2.2,
         "strokeWidthUnit": "pixels",

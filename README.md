@@ -1,6 +1,6 @@
 # GeoLibre Demo Maps
 
-Four classroom-ready web maps built with [GeoLibre](https://geolibre.app), the free, open-source browser GIS.
+Five classroom-ready web maps built with [GeoLibre](https://geolibre.app), the free, open-source browser GIS.
 
 **Live site:** https://maps.edgeoinnovations.com/ (Cloudflare Pages, auto-deployed from `main`)
 Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pages)
@@ -35,6 +35,7 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | Natural History of the Emirates, Ch. 22 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch22 |
 | Natural History of the Emirates, Ch. 23 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch23 |
 | Natural History of the Emirates, Ch. 24 (GeoLibre player) | https://maps.edgeoinnovations.com/natural-history-emirates-ch24 |
+| Sunset Cliffs erosion, 1934 → 1998 → 2100 | https://maps.edgeoinnovations.com/sunset-cliffs-erosion |
 
 (Cloudflare serves clean URLs, so the `.html` suffix is optional there.)
 
@@ -45,7 +46,9 @@ Mirror: https://edgeoinnovations-resources.github.io/geolibre-demos/ (GitHub Pag
 | 3 · Story map | *Roads Across Afro-Eurasia* — nine-chapter Silk Roads scroll story for AP World History Unit 2 | `demo-3-silk-roads-story.html` | `projects/demo-3-silk-roads-story.geolibre.json` |
 | 4 · Story map | *A Natural History of the Emirates* — sidebar map story, one GeoLibre project per book chapter (Ch. 1 Burt, Ch. 2 Feulner, Ch. 3 Paparella & Burt, Ch. 4 Burt & Paparella, Ch. 5 Brown & Feulner, Ch. 6 Feulner, Ch. 7 Friis & Killilea, Ch. 8 Mateos-Molina et al., Ch. 9 Al-Mansoori & Das, Ch. 10 John, Ch. 11 Burt, Ch. 12 Bejarano et al., Ch. 13 Brown & Feulner, Ch. 14 Judas, Ch. 15 Campbell, Ch. 16 Els, Carranza & Gardner, Ch. 17 Howarth, Ch. 18 Natoli & Al Hameli, Ch. 19 Yaghmour et al., Ch. 20 Henderson & Al Hameli, Ch. 21 Mitchell, Els & Seraphim, Ch. 22 Power, Ch. 23 Burt, Campbell & Judas, Ch. 24 Burt et al.; complete) | `natural-history-emirates.html`, `natural-history-emirates-ch*.html` | `projects/natural-history-emirates-ch*.geolibre.json` |
 
-`index.html` is a launcher that links all four.
+| 5 · Change over time | Sunset Cliffs, San Diego: cliff-edge retreat 1934–1998 (land lost in red) and projections to 2050/2100 from the historical rate and the USGS CoSMoS sea-level-rise model | `sunset-cliffs-erosion.html` | `projects/sunset-cliffs-erosion.geolibre.json` |
+
+`index.html` is a launcher that links all five.
 
 ## How the files work
 
@@ -90,5 +93,7 @@ The projects are authored on a local machine with the [geolibre-mcp](https://git
 - Natural History of the Emirates, Ch. 24: text adapted from Burt, J.A. et al. (2024), The Emirates at 2050, [doi:10.1007/978-3-031-37397-8_24](https://doi.org/10.1007/978-3-031-37397-8_24), CC BY 4.0; poster Oliver Farrel (Fig. 24.1); layers from Chapters 2, 4, 7, 9 and 11; night lights NASA Black Marble 2016 via GIBS; solar park and Barakah positions from Wikipedia; other labels general.
 - Natural History of the Emirates, Ch. 2: text adapted from Feulner, G.R. (2024), [doi:10.1007/978-3-031-37397-8_2](https://doi.org/10.1007/978-3-031-37397-8_2), CC BY 4.0; photos by Gary Feulner and Binish Roobas, Fig. 2.3 by Gary Brown, Fig. 2.1 from The Met (Open Access); landscape and rock areas traced from Figs. 2.3 and 2.30 (approximate); plate boundaries from Bird (2003) PB2002; terrain from AWS Terrain Tiles.
 - Natural History of the Emirates, Ch. 1: text adapted from Burt, J.A. (2024), [doi:10.1007/978-3-031-37397-8_1](https://doi.org/10.1007/978-3-031-37397-8_1), CC BY 4.0; chapter figures by Falvialoner (CC BY-SA 4.0, cropped), Gary Brown and Simon Nadim; satellite imagery and ocean basemap © Esri and partners; Natural Earth 1:10m regions and marine areas. Places marked approximate are not exact.
+
+- Sunset Cliffs: historical (1934) and 1998 lidar cliff edges and end-point retreat rates from Hapke, C.J. & Reid, D. (2007), USGS Open-File Reports 2007-1112 and 2007-1133 (public domain); projected cliff positions from USGS CoSMoS Southern California v3.0 Phase 2 (Barnard et al. 2018, [doi:10.5066/F7T151Q4](https://doi.org/10.5066/F7T151Q4), public domain); sea-level amounts matched to years with the California 2024 Sea Level Rise Guidance scenarios for La Jolla (approximate); "past rate continues" lines are a linear extension of the 1934–1998 rates, not a forecast; imagery © Esri and partners.
 
 Made by [EdGeoInnovations](https://edgeoinnovations.com) · American School of Dubai, Social Sciences.
